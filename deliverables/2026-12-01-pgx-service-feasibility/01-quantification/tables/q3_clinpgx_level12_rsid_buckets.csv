@@ -1,0 +1,8 @@
+bucket,level 1A/1B,level 2A/2B,All
+UTR,1,1,2
+coding/splice,112,15,127
+deep intronic (>50 bp),6,9,15
+near-exon intronic (9-50 bp),0,1,1
+unresolved (in gene body),2,0,2
+upstream/downstream/intergenic,6,1,7
+All,127,27,154

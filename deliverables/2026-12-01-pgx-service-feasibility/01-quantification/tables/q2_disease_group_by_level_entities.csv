@@ -1,0 +1,21 @@
+disease_group,1A,1B,2A,2B,3,4
+Cardiovascular (incl. lipids and thrombosis),53,8,28,5,517,38
+Dermatology,3,0,0,0,75,3
+Gastroenterology/hepatology,19,0,7,0,74,1
+Haematology,1,0,0,2,49,0
+Immunology/inflammatory/rheumatology,25,0,2,3,225,28
+Infectious disease,27,10,18,7,276,23
+Metabolic/endocrine,2,0,1,2,182,6
+Musculoskeletal/other,0,0,0,0,25,1
+Neurology,24,0,5,2,197,22
+Oncology,68,1,2,3,810,52
+Ophthalmology/ENT,7,0,1,1,85,4
+Other/various,2,0,0,0,33,0
+Pain and anaesthesia,59,0,9,0,263,23
+Psychiatry,27,0,12,0,536,37
+Renal/urology,0,0,1,0,40,2
+Reproductive/obstetric,3,0,0,0,45,4
+Respiratory,63,29,2,1,161,3
+Substance use,6,26,4,2,368,28
+Transplantation,4,2,9,0,79,14
+Unmapped,5,1,0,0,199,1

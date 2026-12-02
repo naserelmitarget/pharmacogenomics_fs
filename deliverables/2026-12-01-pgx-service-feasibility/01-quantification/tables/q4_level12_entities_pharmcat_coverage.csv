@@ -1,0 +1,341 @@
+entity,etype,genes,best_level,gene_status,entity_defined_by,core_allele_only_in_pharmcat,n_level12_drugs,drugs_in_pharmcat,drugs_not_in_pharmcat,T1_gene,T2_entity,T3_entity_and_drug,T2_from_VCF_without_outside_caller,type
+HLA-B*15:11,star_allele,HLA-B,1A,outside-call gene,,False,1,carbamazepine,,True,False,False,False,haplotype
+rs113993960,rsID,CFTR,1A,VCF-matched gene,GRCh38 position,False,2,,ivacaftor / lumacaftor;ivacaftor / tezacaftor,True,True,False,True,variant
+rs121434568,rsID,EGFR,1A,not a PharmCAT gene,,False,1,gefitinib,,False,False,False,False,variant
+rs121908751,rsID,CFTR,1A,VCF-matched gene,,False,1,,elexacaftor / tezacaftor / ivacaftor,True,False,False,False,variant
+rs36210737,rsID,CFTR,1A,VCF-matched gene,,False,1,,elexacaftor / tezacaftor / ivacaftor,True,False,False,False,variant
+CYP2A6*1,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*10,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*11,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*12,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*13,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*14,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*15,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*17,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*19,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*2,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*20,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*23,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*24,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*25,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*26,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*27,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*28,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*35,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*38,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*39,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*4,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*41,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*46,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*55,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*7,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2A6*9,star_allele,CYP2A6,1B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,haplotype
+CYP2D6*100,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*101,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*13,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*15,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,2,,debrisoquine;dextromethorphan,True,True,False,False,haplotype
+CYP2D6*18,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,2,,debrisoquine;dextromethorphan,True,True,False,False,haplotype
+CYP2D6*42,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*44,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*49,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*52,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*55,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*56,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*59,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*69,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+CYP2D6*84,star_allele,CYP2D6,1B,outside-call gene,PharmCAT named allele,False,1,,dextromethorphan,True,True,False,False,haplotype
+rs11322783,rsID,IFNL4,1B,not a PharmCAT gene,,False,3,peginterferon alfa-2a;peginterferon alfa-2b;ribavirin,,False,False,False,False,variant
+rs2359612,rsID,VKORC1,1B,VCF-matched gene,,False,1,warfarin,,True,False,False,False,variant
+rs7294,rsID,VKORC1,1B,VCF-matched gene,,False,1,warfarin,,True,False,False,False,variant
+rs8050894,rsID,VKORC1,1B,VCF-matched gene,,False,1,warfarin,,True,False,False,False,variant
+rs8099917,rsID,IFNL3,1B,VCF-matched gene,,False,5,peginterferon alfa-2a;peginterferon alfa-2b;ribavirin,interferons;telaprevir,True,False,False,False,variant
+rs9934438,rsID,VKORC1,1B,VCF-matched gene,,False,3,acenocoumarol;phenprocoumon;warfarin,,True,False,False,False,variant
+CYP2B6*22,star_allele,CYP2B6,2A,VCF-matched gene,PharmCAT named allele,False,1,,bupropion,True,True,False,True,haplotype
+CYP2B6*30,star_allele,CYP2B6,2A,VCF-matched gene,,False,1,,bupropion,True,False,False,False,haplotype
+CYP2B6*5,star_allele,CYP2B6,2A,VCF-matched gene,PharmCAT named allele,False,1,,bupropion,True,True,False,True,haplotype
+CYP2D6*38,star_allele,CYP2D6,2A,outside-call gene,PharmCAT named allele,False,1,,debrisoquine,True,True,False,False,haplotype
+CYP2D6*8,star_allele,CYP2D6,2A,outside-call gene,PharmCAT named allele,False,1,,debrisoquine,True,True,False,False,haplotype
+HLA-B*13:01,star_allele,HLA-B,2A,outside-call gene,,False,2,dapsone;sulfamethoxazole / trimethoprim,,True,False,False,False,haplotype
+HLA-B*38:02,star_allele,HLA-B,2A,outside-call gene,,False,1,sulfamethoxazole / trimethoprim,,True,False,False,False,haplotype
+HLA-B*40:01,star_allele,HLA-B,2A,outside-call gene,,False,1,carbamazepine,,True,False,False,False,haplotype
+HLA-B*59:01,star_allele,HLA-B,2A,outside-call gene,,False,1,,methazolamide,True,False,False,False,haplotype
+NAT2*6J,star_allele,NAT2,2A,VCF-matched gene,,True,1,isoniazid,,True,False,False,False,haplotype
+NAT2*7G,star_allele,NAT2,2A,VCF-matched gene,,True,1,isoniazid,,True,False,False,False,haplotype
+rs1042713,rsID,ADRB2,2A,not a PharmCAT gene,,False,1,,salmeterol,False,False,False,False,variant
+rs1051266,rsID,SLC19A1,2A,not a PharmCAT gene,,False,1,,methotrexate,False,False,False,False,variant
+rs10929302,rsID,UGT1A1,2A,VCF-matched gene,,False,1,irinotecan,,True,False,False,False,variant
+rs11881222,rsID,IFNL3,2A,VCF-matched gene,,False,3,peginterferon alfa-2a;peginterferon alfa-2b;ribavirin,,True,False,False,False,variant
+rs1799752,rsID,ACE,2A,not a PharmCAT gene,,False,1,,captopril,False,False,False,False,variant
+rs1801133,rsID,MTHFR,2A,not a PharmCAT gene,,False,1,,methotrexate,False,False,False,False,variant
+rs2242480,rsID,CYP3A4,2A,VCF-matched gene,,False,2,tacrolimus,fentanyl,True,False,False,False,variant
+rs28399499,rsID,CYP2B6,2A,VCF-matched gene,VCF ID,False,1,,nevirapine,True,True,False,True,variant
+rs2884737,rsID,VKORC1,2A,VCF-matched gene,,False,1,warfarin,,True,False,False,False,variant
+rs4646437,rsID,CYP3A4,2A,VCF-matched gene,,False,1,tacrolimus,,True,False,False,False,variant
+rs61742245,rsID,VKORC1,2A,VCF-matched gene,,False,1,warfarin,,True,False,False,False,variant
+HLA-A*33:03,star_allele,HLA-A,2B,outside-call gene,,False,1,allopurinol,,True,False,False,False,haplotype
+HLA-C*01:02,star_allele,HLA-C,2B,not a PharmCAT gene,,False,1,,methazolamide,False,False,False,False,haplotype
+HLA-C*03:02,star_allele,HLA-C,2B,not a PharmCAT gene,,False,1,allopurinol,,False,False,False,False,haplotype
+HLA-C*04:01,star_allele,HLA-C,2B,not a PharmCAT gene,,False,1,,nevirapine,False,False,False,False,haplotype
+HLA-C*06:02,star_allele,HLA-C,2B,not a PharmCAT gene,,False,1,sulfamethoxazole / trimethoprim,,False,False,False,False,haplotype
+HLA-C*07:27,star_allele,HLA-C,2B,not a PharmCAT gene,,False,1,sulfamethoxazole / trimethoprim,,False,False,False,False,haplotype
+HLA-C*08:01,star_allele,HLA-C,2B,not a PharmCAT gene,,False,1,sulfamethoxazole / trimethoprim,,False,False,False,False,haplotype
+HLA-DPB1*03:01,star_allele,HLA-DPB1,2B,not a PharmCAT gene,,False,1,,aspirin,False,False,False,False,haplotype
+HLA-DRB1*01:01,star_allele,HLA-DRB1,2B,not a PharmCAT gene,,False,1,,nevirapine,False,False,False,False,haplotype
+rs1127354,rsID,ITPA,2B,not a PharmCAT gene,,False,2,peginterferon alfa-2b;ribavirin,,False,False,False,False,variant
+rs121434569,rsID,EGFR,2B,not a PharmCAT gene,,False,2,gefitinib,erlotinib,False,False,False,False,variant
+rs16969968,rsID,CHRNA5,2B,not a PharmCAT gene,,False,1,,nicotine,False,False,False,False,variant
+rs1799963,rsID,F2,2B,VCF-matched gene,VCF ID,False,1,,hormonal contraceptives for systemic use,True,True,False,True,variant
+rs1800629,rsID,TNF,2B,not a PharmCAT gene,,False,1,,etanercept,False,False,False,False,variant
+rs25487,rsID,XRCC1,2B,not a PharmCAT gene,,False,1,,platinum compounds,False,False,False,False,variant
+rs3812718,rsID,SCN1A,2B,not a PharmCAT gene,,False,1,carbamazepine,,False,False,False,False,variant
+rs396991,rsID,FCGR3A,2B,not a PharmCAT gene,,False,1,,rituximab,False,False,False,False,variant
+rs4673993,rsID,ATIC,2B,not a PharmCAT gene,,False,1,,methotrexate,False,False,False,False,variant
+rs4961,rsID,ADD1,2B,not a PharmCAT gene,,False,1,,hydrochlorothiazide,False,False,False,False,variant
+rs6025,rsID,F5,2B,VCF-matched gene,VCF ID,False,1,,hormonal contraceptives for systemic use,True,True,False,True,variant
+rs671,rsID,ALDH2,2B,not a PharmCAT gene,,False,1,,ethanol,False,False,False,False,variant
+rs71647871,rsID,CES1,2B,not a PharmCAT gene,,False,1,clopidogrel,,False,False,False,False,variant
+rs7270101,rsID,ITPA,2B,not a PharmCAT gene,,False,2,peginterferon alfa-2b;ribavirin,,False,False,False,False,variant
+rs7412,rsID,APOE,2B,not a PharmCAT gene,,False,1,atorvastatin,,False,False,False,False,variant
+rs7853758,rsID,SLC28A3,2B,not a PharmCAT gene,,False,3,,anthracyclines and related substances;daunorubicin;doxorubicin,False,False,False,False,variant
+CYP2B6*1,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,4,efavirenz;sertraline,bupropion;methadone,True,True,True,True,haplotype
+CYP2B6*18,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,3,efavirenz,bupropion;methadone,True,True,True,True,haplotype
+CYP2B6*2,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,1,efavirenz,,True,True,True,True,haplotype
+CYP2B6*26,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,1,efavirenz,,True,True,True,True,haplotype
+CYP2B6*28,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,1,efavirenz,,True,True,True,True,haplotype
+CYP2B6*38,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,1,efavirenz,,True,True,True,True,haplotype
+CYP2B6*4,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,4,efavirenz;sertraline,bupropion;methadone,True,True,True,True,haplotype
+CYP2B6*6,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,4,efavirenz;sertraline,bupropion;methadone,True,True,True,True,haplotype
+CYP2B6*9,star_allele,CYP2B6,1A,VCF-matched gene,PharmCAT named allele,False,2,efavirenz;sertraline,,True,True,True,True,haplotype
+CYP2C19*1,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,17,amitriptyline;citalopram;clobazam;clomipramine;clopidogrel;dexlansoprazole;doxepin;escitalopram;imipramine;lansoprazole;omeprazole;pantoprazole;rabeprazole;sertraline;trimipramine;voriconazole,norclobazam,True,True,True,True,haplotype
+CYP2C19*10,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,2,clopidogrel;omeprazole,,True,True,True,True,haplotype
+CYP2C19*17,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,11,amitriptyline;citalopram;clomipramine;clopidogrel;escitalopram;imipramine;lansoprazole;omeprazole;pantoprazole;sertraline;voriconazole,,True,True,True,True,haplotype
+CYP2C19*19,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,1,clopidogrel,,True,True,True,True,haplotype
+CYP2C19*2,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,17,amitriptyline;citalopram;clobazam;clomipramine;clopidogrel;dexlansoprazole;doxepin;escitalopram;imipramine;lansoprazole;omeprazole;pantoprazole;rabeprazole;sertraline;trimipramine;voriconazole,norclobazam,True,True,True,True,haplotype
+CYP2C19*24,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,1,omeprazole,,True,True,True,True,haplotype
+CYP2C19*25,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,1,clopidogrel,,True,True,True,True,haplotype
+CYP2C19*26,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,2,clopidogrel;omeprazole,,True,True,True,True,haplotype
+CYP2C19*3,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,15,amitriptyline;citalopram;clobazam;clomipramine;clopidogrel;dexlansoprazole;escitalopram;imipramine;lansoprazole;omeprazole;pantoprazole;rabeprazole;sertraline;voriconazole,norclobazam,True,True,True,True,haplotype
+CYP2C19*4,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,2,citalopram;clopidogrel,,True,True,True,True,haplotype
+CYP2C19*5,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,1,clopidogrel,,True,True,True,True,haplotype
+CYP2C19*6,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,1,clopidogrel,,True,True,True,True,haplotype
+CYP2C19*8,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,2,clopidogrel;lansoprazole,,True,True,True,True,haplotype
+CYP2C19*9,star_allele,CYP2C19,1A,VCF-matched gene,PharmCAT named allele,False,2,lansoprazole;omeprazole,,True,True,True,True,haplotype
+CYP2C9*1,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,12,acenocoumarol;celecoxib;flurbiprofen;fluvastatin;ibuprofen;lornoxicam;meloxicam;phenytoin;piroxicam;siponimod;tenoxicam;warfarin,,True,True,True,True,haplotype
+CYP2C9*11,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,2,phenytoin;warfarin,,True,True,True,True,haplotype
+CYP2C9*13,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,5,celecoxib;lornoxicam;meloxicam;phenytoin;warfarin,,True,True,True,True,haplotype
+CYP2C9*14,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,2,phenytoin;warfarin,,True,True,True,True,haplotype
+CYP2C9*16,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*2,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,11,acenocoumarol;celecoxib;flurbiprofen;fluvastatin;ibuprofen;meloxicam;phenytoin;piroxicam;siponimod;tenoxicam;warfarin,,True,True,True,True,haplotype
+CYP2C9*29,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,2,flurbiprofen;phenytoin,,True,True,True,True,haplotype
+CYP2C9*3,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,12,acenocoumarol;celecoxib;flurbiprofen;fluvastatin;ibuprofen;lornoxicam;meloxicam;phenytoin;piroxicam;siponimod;tenoxicam;warfarin,,True,True,True,True,haplotype
+CYP2C9*31,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*33,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*37,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*39,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*4,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,warfarin,,True,True,True,True,haplotype
+CYP2C9*42,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*43,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*45,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*5,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,2,phenytoin;warfarin,,True,True,True,True,haplotype
+CYP2C9*50,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*52,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*55,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,1,phenytoin,,True,True,True,True,haplotype
+CYP2C9*6,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,2,phenytoin;warfarin,,True,True,True,True,haplotype
+CYP2C9*8,star_allele,CYP2C9,1A,VCF-matched gene,PharmCAT named allele,False,2,phenytoin;warfarin,,True,True,True,True,haplotype
+CYP2D6*1,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,30,amitriptyline;aripiprazole;atomoxetine;clomipramine;codeine;desipramine;doxepin;flecainide;fluvoxamine;haloperidol;hydrocodone;imipramine;metoprolol;nortriptyline;ondansetron;paroxetine;primaquine;propafenone;risperidone;tamoxifen;tramadol;trimipramine;tropisetron;venlafaxine;vortioxetine;zuclopenthixol,debrisoquine;dextromethorphan;mirtazapine;oxycodone,True,True,True,False,haplotype
+CYP2D6*10,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,24,amitriptyline;aripiprazole;atomoxetine;clomipramine;codeine;desipramine;doxepin;flecainide;fluvoxamine;haloperidol;metoprolol;nortriptyline;ondansetron;paroxetine;primaquine;propafenone;risperidone;tamoxifen;tramadol;tropisetron;venlafaxine;vortioxetine,debrisoquine;dextromethorphan,True,True,True,False,haplotype
+CYP2D6*11,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,1,tamoxifen,,True,True,True,False,haplotype
+CYP2D6*14,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,4,fluvoxamine;paroxetine;risperidone,dextromethorphan,True,True,True,False,haplotype
+CYP2D6*17,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,10,atomoxetine;codeine;haloperidol;hydrocodone;metoprolol;nortriptyline;tamoxifen;tramadol,debrisoquine;dextromethorphan,True,True,True,False,haplotype
+CYP2D6*2,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,17,amitriptyline;clomipramine;codeine;desipramine;haloperidol;hydrocodone;metoprolol;nortriptyline;ondansetron;paroxetine;primaquine;propafenone;tamoxifen;tramadol,debrisoquine;dextromethorphan;oxycodone,True,True,True,False,haplotype
+CYP2D6*21,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,4,flecainide;tamoxifen,debrisoquine;dextromethorphan,True,True,True,False,haplotype
+CYP2D6*29,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,5,codeine;metoprolol;tamoxifen,debrisoquine;dextromethorphan,True,True,True,False,haplotype
+CYP2D6*3,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,22,amitriptyline;atomoxetine;clomipramine;codeine;desipramine;doxepin;haloperidol;imipramine;metoprolol;nortriptyline;paroxetine;risperidone;tamoxifen;tramadol;trimipramine;tropisetron;venlafaxine;zuclopenthixol,debrisoquine;dextromethorphan;mirtazapine;oxycodone,True,True,True,False,haplotype
+CYP2D6*31,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,2,metoprolol,dextromethorphan,True,True,True,False,haplotype
+CYP2D6*35,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,3,doxepin;metoprolol;tamoxifen,,True,True,True,False,haplotype
+CYP2D6*36,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,5,codeine;flecainide;propafenone;tamoxifen,dextromethorphan,True,True,True,False,haplotype
+CYP2D6*4,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,29,amitriptyline;aripiprazole;atomoxetine;clomipramine;codeine;desipramine;doxepin;flecainide;fluvoxamine;haloperidol;hydrocodone;imipramine;metoprolol;nortriptyline;ondansetron;paroxetine;primaquine;risperidone;tamoxifen;tramadol;trimipramine;tropisetron;venlafaxine;vortioxetine;zuclopenthixol,debrisoquine;dextromethorphan;mirtazapine;oxycodone,True,True,True,False,haplotype
+CYP2D6*40,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,2,codeine,dextromethorphan,True,True,True,False,haplotype
+CYP2D6*41,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,12,amitriptyline;aripiprazole;clomipramine;codeine;doxepin;hydrocodone;metoprolol;paroxetine;primaquine;tamoxifen;tramadol,dextromethorphan,True,True,True,False,haplotype
+CYP2D6*5,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,28,amitriptyline;aripiprazole;atomoxetine;clomipramine;codeine;desipramine;doxepin;flecainide;fluvoxamine;haloperidol;hydrocodone;imipramine;metoprolol;nortriptyline;ondansetron;paroxetine;primaquine;propafenone;risperidone;tamoxifen;tramadol;trimipramine;tropisetron;venlafaxine,debrisoquine;dextromethorphan;mirtazapine;oxycodone,True,True,True,False,haplotype
+CYP2D6*6,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,21,amitriptyline;aripiprazole;atomoxetine;clomipramine;codeine;desipramine;fluvoxamine;imipramine;metoprolol;nortriptyline;primaquine;risperidone;tamoxifen;tramadol;trimipramine;tropisetron;venlafaxine,debrisoquine;dextromethorphan;mirtazapine;oxycodone,True,True,True,False,haplotype
+CYP2D6*7,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,2,tamoxifen,oxycodone,True,True,True,False,haplotype
+CYP2D6*81,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,1,venlafaxine,,True,True,True,False,haplotype
+CYP2D6*9,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,8,desipramine;doxepin;metoprolol;paroxetine;primaquine;tamoxifen;tramadol,debrisoquine,True,True,True,False,haplotype
+CYP2D6*92,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,1,atomoxetine,,True,True,True,False,haplotype
+CYP2D6*96,star_allele,CYP2D6,1A,outside-call gene,PharmCAT named allele,False,1,atomoxetine,,True,True,True,False,haplotype
+CYP3A4*1,star_allele,CYP3A4,1A,VCF-matched gene,PharmCAT named allele,False,2,quetiapine;tacrolimus,,True,True,True,True,haplotype
+CYP3A4*20,star_allele,CYP3A4,1A,VCF-matched gene,PharmCAT named allele,False,2,quetiapine;tacrolimus,,True,True,True,True,haplotype
+CYP3A4*22,star_allele,CYP3A4,1A,VCF-matched gene,PharmCAT named allele,False,2,quetiapine;tacrolimus,,True,True,True,True,haplotype
+CYP3A5*1,star_allele,CYP3A5,1A,VCF-matched gene,PharmCAT named allele,False,1,tacrolimus,,True,True,True,True,haplotype
+CYP3A5*3,star_allele,CYP3A5,1A,VCF-matched gene,PharmCAT named allele,False,1,tacrolimus,,True,True,True,True,haplotype
+CYP3A5*6,star_allele,CYP3A5,1A,VCF-matched gene,PharmCAT named allele,False,1,tacrolimus,,True,True,True,True,haplotype
+CYP3A5*7,star_allele,CYP3A5,1A,VCF-matched gene,PharmCAT named allele,False,1,tacrolimus,,True,True,True,True,haplotype
+G6PD A- 202A_376G,named_haplotype,G6PD,1A,VCF-matched gene,PharmCAT named allele,False,1,rasburicase,,True,True,True,True,haplotype
+G6PD B (reference),named_haplotype,G6PD,1A,VCF-matched gene,PharmCAT named allele,False,1,rasburicase,,True,True,True,True,haplotype
+HLA-A*31:01,star_allele,HLA-A,1A,outside-call gene,PharmCAT named allele,False,1,carbamazepine,,True,True,True,False,haplotype
+HLA-B*15:02,star_allele,HLA-B,1A,outside-call gene,PharmCAT named allele,False,6,carbamazepine;lamotrigine;oxcarbazepine;phenytoin;sulfamethoxazole / trimethoprim,antiepileptics,True,True,True,False,haplotype
+HLA-B*57:01,star_allele,HLA-B,1A,outside-call gene,PharmCAT named allele,False,2,abacavir;flucloxacillin,,True,True,True,False,haplotype
+HLA-B*58:01,star_allele,HLA-B,1A,outside-call gene,PharmCAT named allele,False,1,allopurinol,,True,True,True,False,haplotype
+NAT2*1,star_allele,NAT2,1A,VCF-matched gene,PharmCAT named allele,False,3,hydralazine;isoniazid,drugs for treatment of tuberculosis,True,True,True,True,haplotype
+NAT2*14,star_allele,NAT2,1A,VCF-matched gene,PharmCAT named allele,False,3,hydralazine;isoniazid,drugs for treatment of tuberculosis,True,True,True,True,haplotype
+NAT2*16,star_allele,NAT2,1A,VCF-matched gene,PharmCAT named allele,False,3,hydralazine;isoniazid,drugs for treatment of tuberculosis,True,True,True,True,haplotype
+NAT2*4,star_allele,NAT2,1A,VCF-matched gene,PharmCAT named allele,False,3,hydralazine;isoniazid,drugs for treatment of tuberculosis,True,True,True,True,haplotype
+NAT2*5,star_allele,NAT2,1A,VCF-matched gene,PharmCAT named allele,False,3,hydralazine;isoniazid,drugs for treatment of tuberculosis,True,True,True,True,haplotype
+NAT2*6,star_allele,NAT2,1A,VCF-matched gene,PharmCAT named allele,False,3,hydralazine;isoniazid,drugs for treatment of tuberculosis,True,True,True,True,haplotype
+NAT2*7,star_allele,NAT2,1A,VCF-matched gene,PharmCAT named allele,False,3,hydralazine;isoniazid,drugs for treatment of tuberculosis,True,True,True,True,haplotype
+NUDT15*1,star_allele,NUDT15,1A,VCF-matched gene,PharmCAT named allele,False,2,azathioprine;mercaptopurine,,True,True,True,True,haplotype
+NUDT15*3,star_allele,NUDT15,1A,VCF-matched gene,PharmCAT named allele,False,2,azathioprine;mercaptopurine,,True,True,True,True,haplotype
+NUDT15*4,star_allele,NUDT15,1A,VCF-matched gene,PharmCAT named allele,False,2,azathioprine;mercaptopurine,,True,True,True,True,haplotype
+NUDT15*5,star_allele,NUDT15,1A,VCF-matched gene,PharmCAT named allele,False,2,azathioprine;mercaptopurine,,True,True,True,True,haplotype
+NUDT15*6,star_allele,NUDT15,1A,VCF-matched gene,PharmCAT named allele,False,2,azathioprine;mercaptopurine,,True,True,True,True,haplotype
+NUDT15*7,star_allele,NUDT15,1A,VCF-matched gene,PharmCAT named allele,False,1,mercaptopurine,,True,True,True,True,haplotype
+NUDT15*8,star_allele,NUDT15,1A,VCF-matched gene,PharmCAT named allele,False,1,mercaptopurine,,True,True,True,True,haplotype
+NUDT15*9,star_allele,NUDT15,1A,VCF-matched gene,PharmCAT named allele,False,2,azathioprine;mercaptopurine,,True,True,True,True,haplotype
+SLCO1B1*1,star_allele,SLCO1B1,1A,VCF-matched gene,PharmCAT named allele,False,9,atorvastatin;fluvastatin;lovastatin;pitavastatin;pravastatin;rosuvastatin;simvastatin,lovastatin acid;simvastatin acid,True,True,True,True,haplotype
+SLCO1B1*14,star_allele,SLCO1B1,1A,VCF-matched gene,PharmCAT named allele,False,1,rosuvastatin,,True,True,True,True,haplotype
+SLCO1B1*15,star_allele,SLCO1B1,1A,VCF-matched gene,PharmCAT named allele,False,9,atorvastatin;fluvastatin;lovastatin;pitavastatin;pravastatin;rosuvastatin;simvastatin,lovastatin acid;simvastatin acid,True,True,True,True,haplotype
+SLCO1B1*37,star_allele,SLCO1B1,1A,VCF-matched gene,PharmCAT named allele,False,3,atorvastatin;pitavastatin;rosuvastatin,,True,True,True,True,haplotype
+SLCO1B1*5,star_allele,SLCO1B1,1A,VCF-matched gene,PharmCAT named allele,False,9,atorvastatin;fluvastatin;lovastatin;pitavastatin;pravastatin;rosuvastatin;simvastatin,lovastatin acid;simvastatin acid,True,True,True,True,haplotype
+SLCO1B1*9,star_allele,SLCO1B1,1A,VCF-matched gene,PharmCAT named allele,False,1,rosuvastatin,,True,True,True,True,haplotype
+TPMT*1,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,3,azathioprine;mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*10,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,thioguanine,,True,True,True,True,haplotype
+TPMT*12,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,2,mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*13,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,thioguanine,,True,True,True,True,haplotype
+TPMT*14,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,mercaptopurine,,True,True,True,True,haplotype
+TPMT*15,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,mercaptopurine,,True,True,True,True,haplotype
+TPMT*16,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,2,mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*17,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,thioguanine,,True,True,True,True,haplotype
+TPMT*18,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,thioguanine,,True,True,True,True,haplotype
+TPMT*2,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,3,azathioprine;mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*23,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,2,mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*3A,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,3,azathioprine;mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*3B,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,3,azathioprine;mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*3C,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,3,azathioprine;mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*4,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,mercaptopurine,,True,True,True,True,haplotype
+TPMT*5,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,mercaptopurine,,True,True,True,True,haplotype
+TPMT*6,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,2,azathioprine;mercaptopurine,,True,True,True,True,haplotype
+TPMT*7,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,2,mercaptopurine;thioguanine,,True,True,True,True,haplotype
+TPMT*8,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,1,mercaptopurine,,True,True,True,True,haplotype
+TPMT*9,star_allele,TPMT,1A,VCF-matched gene,PharmCAT named allele,False,2,mercaptopurine;thioguanine,,True,True,True,True,haplotype
+UGT1A1*1,star_allele,UGT1A1,1A,VCF-matched gene,PharmCAT named allele,False,6,atazanavir;irinotecan;sacituzumab govitecan,atazanavir / ritonavir;folfiri;sn-38,True,True,True,True,haplotype
+rs111888148,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs112563513,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs113993958,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs115232898,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs115545701,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs116855232,rsID,NUDT15,1A,VCF-matched gene,VCF ID,False,1,mercaptopurine,,True,True,True,True,variant
+rs118192122,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192124,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192161,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192162,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192163,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192168,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192172,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192175,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192176,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192177,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs118192178,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs11971167,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121908752,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121908753,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121908755,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121908757,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121909005,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121909013,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121909020,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121909041,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs121918592,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs121918593,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs121918594,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs121918595,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs121918596,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs12777823,rsID,,1A,no gene in SA; PharmCAT position,VCF ID,False,1,warfarin,,True,True,True,True,variant
+rs141033578,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs148994843,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs150212784,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs17376848,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,2,capecitabine;fluorouracil,,True,True,True,True,variant
+rs1800076,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,2,ivacaftor,elexacaftor / tezacaftor / ivacaftor,True,True,True,True,variant
+rs1800100,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs1800111,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs1800559,rsID,CACNA1S,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs1801086,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs1801158,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,2,capecitabine;fluorouracil,,True,True,True,True,variant
+rs1801159,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,2,capecitabine;fluorouracil,,True,True,True,True,variant
+rs1801160,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,2,capecitabine;fluorouracil,,True,True,True,True,variant
+rs1801265,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,2,capecitabine;fluorouracil,,True,True,True,True,variant
+rs1801266,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs1801268,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs186045772,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs186089140,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,2,ivacaftor,elexacaftor / tezacaftor / ivacaftor,True,True,True,True,variant
+rs193922525,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs193922747,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922748,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922753,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922762,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922764,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922768,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922770,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922772,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922802,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922803,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922807,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922809,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922816,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922818,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922832,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922843,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922876,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs193922878,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs202179988,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs2108622,rsID,CYP4F2,1A,VCF-matched gene,VCF ID,False,2,acenocoumarol;warfarin,,True,True,True,True,variant
+rs2231142,rsID,ABCG2,1A,VCF-matched gene,VCF ID,False,2,allopurinol;rosuvastatin,,True,True,True,True,variant
+rs2297595,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,2,capecitabine;fluorouracil,,True,True,True,True,variant
+rs267606617,rsID,MT-RNR1,1A,outside-call gene,PharmCAT allele name equals HGVS synonym,False,7,amikacin;gentamicin;kanamycin;neomycin;streptomycin;tobramycin,aminoglycoside antibacterials,True,True,True,False,variant
+rs267606618,rsID,MT-RNR1,1A,outside-call gene,PharmCAT allele name equals HGVS synonym,False,4,gentamicin;kanamycin;streptomycin,aminoglycoside antibacterials,True,True,True,False,variant
+rs267606619,rsID,MT-RNR1,1A,outside-call gene,PharmCAT allele name equals HGVS synonym,False,5,gentamicin;kanamycin;streptomycin;tobramycin,aminoglycoside antibacterials,True,True,True,False,variant
+rs267606723,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs28933396,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs28933397,rsID,RYR1,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs35516286,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,2,ivacaftor,elexacaftor / tezacaftor / ivacaftor,True,True,True,True,variant
+rs368505753,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs3745274,rsID,CYP2B6,1A,VCF-matched gene,VCF ID,False,2,efavirenz,nevirapine,True,True,True,True,variant
+rs3918290,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,3,capecitabine;fluorouracil;tegafur,,True,True,True,True,variant
+rs397508256,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs397508288,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs397508442,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs397508513,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs397508537,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs397508572,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,2,ivacaftor,elexacaftor / tezacaftor / ivacaftor,True,True,True,True,variant
+rs397508573,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,2,ivacaftor,elexacaftor / tezacaftor / ivacaftor,True,True,True,True,variant
+rs397508602,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs397508759,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs4149056,rsID,SLCO1B1,1A,VCF-matched gene,VCF ID,False,10,atorvastatin;fluvastatin;lovastatin;pitavastatin;pravastatin;rosuvastatin;simvastatin,hmg-coa reductase inhibitors;lovastatin acid;simvastatin acid,True,True,True,True,variant
+rs55886062,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,3,capecitabine;fluorouracil;tegafur,,True,True,True,True,variant
+rs56005131,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs56038477,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,2,capecitabine;fluorouracil,,True,True,True,True,variant
+rs59086055,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs67376798,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,3,capecitabine;fluorouracil;tegafur,,True,True,True,True,variant
+rs72549303,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs72549306,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs72549309,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs74503330,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs74551128,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs75017182,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,2,capecitabine;fluorouracil,,True,True,True,True,variant
+rs75039782,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,2,ivacaftor,elexacaftor / tezacaftor / ivacaftor,True,True,True,True,variant
+rs75527207,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs75541969,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs772226819,rsID,CACNA1S,1A,VCF-matched gene,VCF ID,False,7,desflurane;enflurane;halothane;isoflurane;methoxyflurane;sevoflurane;succinylcholine,,True,True,True,True,variant
+rs77409459,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs77834169,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs77932196,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,2,ivacaftor,elexacaftor / tezacaftor / ivacaftor,True,True,True,True,variant
+rs78060119,rsID,DPYD,1A,VCF-matched gene,VCF ID,False,1,fluorouracil,,True,True,True,True,variant
+rs78655421,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs78769542,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs80224560,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,2,ivacaftor,elexacaftor / tezacaftor / ivacaftor,True,True,True,True,variant
+rs80282562,rsID,CFTR,1A,VCF-matched gene,VCF ID,False,1,ivacaftor,,True,True,True,True,variant
+rs9923231,rsID,VKORC1,1A,VCF-matched gene,VCF ID,False,3,acenocoumarol;phenprocoumon;warfarin,,True,True,True,True,variant
+rs12979860,rsID,IFNL3;IFNL4,1B,VCF-matched gene,VCF ID,False,5,peginterferon alfa-2a;peginterferon alfa-2b;ribavirin,boceprevir;telaprevir,True,True,True,True,variant
+CYP3A4*18,star_allele,CYP3A4,2A,VCF-matched gene,PharmCAT named allele,False,1,tacrolimus,,True,True,True,True,haplotype
+CYP3A4*3,star_allele,CYP3A4,2A,VCF-matched gene,PharmCAT named allele,False,1,tacrolimus,,True,True,True,True,haplotype
+NAT2*39,star_allele,NAT2,2A,VCF-matched gene,PharmCAT named allele,False,1,isoniazid,,True,True,True,True,haplotype

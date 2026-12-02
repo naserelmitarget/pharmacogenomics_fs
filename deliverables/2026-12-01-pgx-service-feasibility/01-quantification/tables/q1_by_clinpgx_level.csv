@@ -1,0 +1,8 @@
+level,n_summary_annotations,n_rsID,n_HGVS/positional,n_star_allele,n_named_haplotype,n_gene_phenotype_group,n_gene_level_placeholder,n_variants(rsID+HGVS),n_haplotypes(star+named),n_genes,n_drugs,n_gene_drug_pairs,n_variants_best_level,n_haplotypes_best_level
+1A,314,120,0,121,2,0,0,120,123,23,97,119,120,123
+1B,18,8,0,68,0,0,0,8,68,9,14,17,7,40
+2A,46,19,0,53,0,0,0,19,53,19,32,42,11,14
+2B,25,16,0,9,0,0,0,16,9,19,23,26,16,9
+3,4479,2656,0,371,5,0,3,2656,376,1073,626,3494,2617,252
+4,310,164,0,40,5,0,2,164,45,113,122,267,74,0
+all levels,5192,2845,0,433,5,0,3,2845,438,1089,659,3687,2845,438

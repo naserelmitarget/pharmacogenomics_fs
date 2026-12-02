@@ -1,0 +1,106 @@
+drug,n_sa_rows,in_vocabulary,type
+radiotherapy,23,True,Drug Class
+cotinine,22,True,Metabolite
+leucovorin,21,True,"Drug, Biological Intermediate"
+mycophenolate mofetil,20,True,Drug
+tapentadol,17,True,Drug
+o-desmethyltramadol,14,True,Metabolite
+sn-38,10,True,Metabolite
+desmethylnaproxen,9,True,Metabolite
+carbocisteine,8,True,Drug
+lopinavir,8,True,Drug
+l-phenylalanine,7,True,Drug
+pitrakinra,6,True,Drug
+bufuralol,6,True,Drug
+"3,4-methylenedioxymethamphetamine",6,True,Drug
+tenofovir disoproxil fumarate,5,True,Drug
+rocuronium,5,True,Drug
+folfiri,5,True,Drug
+acetaldehyde,4,True,Metabolite
+lumefantrine,4,True,Drug
+platinum,4,True,Drug
+sulfadoxine,3,True,Drug
+volatile anesthetics,3,True,Drug Class
+menotropins,3,True,Drug
+lovastatin acid,3,True,Metabolite
+muraglitazar,3,True,Drug
+ledipasvir,3,True,Drug
+folfox,3,True,Drug
+coumarin,3,True,Drug
+clodronate,3,True,Drug
+cangrelor,2,True,Drug
+vitamin e,2,True,Drug
+simvastatin acid,2,True,Metabolite
+tipiracil hydrochloride,2,True,Drug
+folfirinox,2,True,Drug
+nemonapride,2,True,Drug
+clavulanate,2,True,Drug
+doxorubicinol,2,True,Metabolite
+loxoprofen,2,True,Drug
+catecholamines,2,True,Drug Class
+photodynamic therapy,2,True,Drug Class
+n-desmethyltamoxifen,2,True,Metabolite
+abt-751,2,True,Drug
+hdl cholesterol,2,True,Biological Intermediate
+bucindolol,2,True,Drug
+medroxyprogesterone,2,True,Drug
+fec100,2,True,Drug
+l-methylfolate,2,True,"Drug, Metabolite, Biological Intermediate"
+highly active antiretroviral therapy (haart),2,True,Drug Class
+flupirtine,2,True,Drug
+artesunate,2,True,Drug
+triglycerides,2,True,Biological Intermediate
+xelox,2,True,Drug
+velpatasvir,1,True,Drug
+berberine,1,True,Drug
+voxilaprevir,1,True,Drug
+endoxifen,1,True,"Drug, Metabolite"
+coptisine,1,True,Drug
+angiotensin ii,1,True,Biological Intermediate
+curcumin,1,True,Drug
+difluorodeoxyuridine,1,True,Metabolite
+s-eddp,1,True,Metabolite
+dimethyl fumarate,1,True,Drug
+tezacaftor,1,True,Drug
+ethylmorphine,1,True,Drug
+tianeptine,1,True,Drug
+vitamin k1,1,True,Drug
+creatine,1,True,Drug
+dihydrocodeine,1,True,"Drug, Metabolite"
+qt-prolonging drugs,1,True,Drug Class
+deleobuvir,1,True,Drug
+faldaprevir,1,True,Drug
+bromperidol,1,True,Drug
+regadenoson,1,True,Drug
+chlorproguanil,1,True,Drug
+tipifarnib,1,True,Drug
+cotinine glucuronide,1,True,Metabolite
+egfr inhibitors,1,True,Drug Class
+rhodamine 123,1,True,Drug
+liothyronine,1,True,Drug
+xk469,1,True,Drug
+mizolastine,1,True,Drug
+chlorocresol,1,True,Drug
+sacubitril,1,True,Prodrug
+icotinib,1,True,Drug
+calcein,1,True,Drug
+methylene blue,1,True,Drug
+sipoglitazar,1,True,Drug
+calcium,1,True,"Drug, Ion"
+methacholine,1,True,Drug
+geldanamycin,1,True,Drug
+phenazepam,1,True,Drug
+dihydrostreptomycin,1,True,Drug
+salvianolic acid b,1,True,Drug
+bilirubin,1,True,Biological Intermediate
+farglitazar,1,True,Drug
+dalcetrapib,1,True,Drug
+silibinin,1,True,Drug
+cavosonstat,1,True,Drug
+deferiprone,1,True,Drug
+atrasentan,1,True,Drug
+etravirine,1,True,Drug
+antithymocyte globulin,1,True,Drug
+insulin recombinant,1,True,Drug
+trichloroethylene,1,True,Drug
+norclobazam,1,True,Metabolite

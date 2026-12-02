@@ -1,0 +1,7 @@
+file,record,issue
+pharmcat_phenotypes_tsv,1,field count 4 != header 5
+pharmcat_phenotypes_tsv,2,field count 4 != header 5
+pharmcat_phenotypes_tsv,3,field count 4 != header 5
+pharmcat_phenotypes_tsv,4,field count 4 != header 5
+pharmcat_phenotypes_tsv,5,field count 4 != header 5
+pharmcat_phenotypes_tsv,,23 records with wrong field count (ragged trailing empty fields; pandas pads with empty values)

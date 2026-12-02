@@ -1,0 +1,8 @@
+raw_category	bucket	tag	note
+Toxicity	toxicity	[file]	ClinPGx category used as is
+Efficacy	efficacy	[file]	ClinPGx category used as is
+Dosage	dosage	[file]	ClinPGx category used as is
+Metabolism/PK	metabolism/PK	[file]	ClinPGx category used as is
+PD	other	[med]	brief asks for 5 buckets; PD folded into other (raw PD count still reported)
+Other	other	[file]	ClinPGx category used as is
+	unspecified	[file]	blank Phenotype Category in the source row

@@ -1,0 +1,18 @@
+disease_area,n_gene_drug_pairs,n_genes,n_drugs,n_level_A,genes
+Nervous system,46,14,31,19,ABL2;ASL;ASS1;CPS1;CYP2B6;CYP2C19;CYP2C9;CYP2D6;G6PD;HLA-B;NAGS;OTC;POLG;SCN1A
+Anaesthesia (ADR risk: malignant hyperthermia),14,2,7,14,CACNA1S;RYR1
+Cardiovascular,12,6,10,11,ABCG2;CYP2C19;CYP2C9;CYP2D6;NAT2;SLCO1B1
+Gastrointestinal & metabolism,11,4,11,9,CYP2C19;CYP2D6;MT-RNR1;NAGS
+Oncology & immunomodulation,11,7,9,9,CYP2D6;DPYD;G6PD;HPRT1;NUDT15;TPMT;UGT1A1
+Infection (systemic),9,5,9,9,CYP2B6;CYP2C19;HLA-B;MT-RNR1;UGT1A1
+Musculoskeletal & analgesia (NSAID),7,1,7,7,CYP2C9
+Blood & clotting,6,3,3,3,CYP2C9;CYP4F2;VKORC1
+Nervous system (ADR risk: severe skin reaction),4,3,2,3,HLA-A;HLA-B;SCN1A
+Respiratory,3,2,3,2,CFTR;CYP2D6
+Immunosuppression & autoimmune,2,2,1,2,NUDT15;TPMT
+Infection (ADR risk: haemolysis),2,1,2,2,G6PD
+Antiparasitic (ADR risk: haemolysis),2,1,2,2,G6PD
+Metabolic (inherited disease),2,2,2,0,CYP2D6;GBA
+Dermatology,2,1,2,2,MT-RNR1
+Rheumatology (ADR risk: severe skin reaction),1,1,1,1,HLA-B
+Transplantation,1,1,1,1,CYP3A5

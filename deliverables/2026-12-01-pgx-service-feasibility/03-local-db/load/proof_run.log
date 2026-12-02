@@ -1,0 +1,1737 @@
+cluster dir: <scratch>/proofrun/pg  (port 55434)
+schema.sql applied
+[    0.0s] genes
+[    0.6s]   gene: 25041 rows
+[    0.6s]   check OK   gene rows == file rows: expected 25041 observed 25041
+[    0.7s] chemicals / drugs
+[    0.7s]   check OK   every drugs.tsv id is in chemicals.tsv: expected 0 missing observed 0 missing
+[    0.8s]   chemical: 5329 rows
+[    0.8s]   check OK   chemical rows == file rows: expected 5329 observed 5329
+[    0.8s] conditions (phenotypes.tsv)
+[    0.8s]   condition: 1622 rows
+[    0.8s] variants
+[    1.0s]   variant: 7706 rows
+[    1.1s]   variant_gene: 7998 rows
+[    1.8s]   variant_synonym: 142497 rows
+[    1.8s]   check OK   variant locations are GRCh38 RefSeq accessions (non-GRCh38 / empty kept without coordinates): expected >= 7691 observed {'GRCh38': 7696, None: 9, 'unknown': 1}
+[    1.8s]   check OK   variant ranges <= 1000 bp (position lookup window): expected 0 observed 0
+[    1.8s]   check OK   variants.Gene IDs all resolve to gene: expected 0 observed 0
+[    1.8s] PharmCAT allele definitions / phenotypes
+[    1.8s]   allele_locus: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   allele_locus: 2 rows
+[    1.8s]   named_allele_base: 2 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   allele_locus: 93 rows
+[    1.8s]   named_allele_base: 93 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 2 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.8s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   allele_locus: 48 rows
+[    1.9s]   named_allele_base: 48 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 6 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   allele_locus: 35 rows
+[    1.9s]   named_allele_base: 35 rows
+[    1.9s]   named_allele_base: 35 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   allele_locus: 88 rows
+[    1.9s]   named_allele_base: 88 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   allele_locus: 157 rows
+[    1.9s]   named_allele_base: 157 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 21 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 3 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 5 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 6 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 5 rows
+[    1.9s]   named_allele_base: 5 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 5 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 18 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 5 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 5 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 1 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 2 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 4 rows
+[    1.9s]   named_allele_base: 5 rows
+[    1.9s]   named_allele_base: 5 rows
+[    1.9s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 3 rows
+[    2.0s]   named_allele_base: 6 rows
+[    2.0s]   named_allele_base: 14 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 3 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 3 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 6 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 18 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 6 rows
+[    2.0s]   named_allele_base: 7 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 6 rows
+[    2.0s]   named_allele_base: 6 rows
+[    2.0s]   named_allele_base: 6 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 3 rows
+[    2.0s]   named_allele_base: 6 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 6 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 5 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 4 rows
+[    2.0s]   named_allele_base: 3 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   allele_locus: 46 rows
+[    2.0s]   named_allele_base: 46 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   allele_locus: 7 rows
+[    2.0s]   named_allele_base: 7 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   allele_locus: 20 rows
+[    2.0s]   named_allele_base: 20 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   allele_locus: 83 rows
+[    2.0s]   named_allele_base: 83 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 2 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.0s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   allele_locus: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   allele_locus: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   allele_locus: 171 rows
+[    2.1s]   named_allele_base: 171 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 4 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   allele_locus: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   allele_locus: 47 rows
+[    2.1s]   named_allele_base: 47 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 3 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   allele_locus: 20 rows
+[    2.1s]   named_allele_base: 20 rows
+[    2.1s]   named_allele_base: 2 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   allele_locus: 319 rows
+[    2.1s]   named_allele_base: 319 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.1s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   allele_locus: 35 rows
+[    2.2s]   named_allele_base: 35 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 4 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 3 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 3 rows
+[    2.2s]   named_allele_base: 4 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 4 rows
+[    2.2s]   named_allele_base: 3 rows
+[    2.2s]   named_allele_base: 3 rows
+[    2.2s]   named_allele_base: 3 rows
+[    2.2s]   named_allele_base: 3 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 3 rows
+[    2.2s]   named_allele_base: 4 rows
+[    2.2s]   named_allele_base: 4 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   allele_locus: 45 rows
+[    2.2s]   named_allele_base: 45 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   allele_locus: 4 rows
+[    2.2s]   named_allele_base: 4 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   named_allele_base: 2 rows
+[    2.2s]   allele_locus: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   named_allele_base: 1 rows
+[    2.2s]   allele_definition_set 22, named_allele 1346
+[    2.4s]   allele_function: 1294 rows
+[    2.8s]   diplotype_phenotype: 112868 rows
+[    2.8s] clinical annotations
+[    2.8s]   clinical_annotation: 5192 rows
+[    2.9s]   clinical_annotation_gene: 5116 rows
+[    2.9s]   clinical_annotation_chemical: 7024 rows
+[    3.0s]   clinical_annotation_condition: 5427 rows
+[    3.0s]   clinical_annotation_variant: 6611 rows
+[    3.0s]   check OK   annotation drug names resolve to chemical: expected 0 observed 0
+[    3.0s]   check OK   annotation gene symbols resolve to gene: expected 0 observed 0
+[    3.0s]   check OK   annotation rsIDs resolve to variant: expected 0 observed 0
+[    3.0s]   check OK   annotation condition names resolve to condition (informational): expected n/a observed 0 of 5427 unresolved (kept as text)
+[    3.1s]   clinical_annotation_allele: 16122 rows
+[    3.2s]   clinical_annotation_evidence: 15542 rows
+[    3.3s]   clinical_annotation_history: 14057 rows
+[    3.4s]   clinical_variant_flat: 5192 rows
+[    3.4s]   check OK   clinicalVariants.tsv rows == summary_annotations rows: expected 5192 observed 5192
+[    3.4s]   check OK   clinicalVariants.tsv rows without any matching annotation: expected 0 observed 0
+[    3.4s]   check OK   clinicalVariants.tsv rows with ambiguous natural key (id left NULL): expected informational observed 158
+[    3.4s] variant annotations
+[    3.8s]   variant_annotation: 29834 rows
+[    4.1s]   variant_annotation_gene: 29662 rows
+[    4.4s]   variant_annotation_chemical: 37008 rows
+[    4.6s]   variant_annotation_variant: 37451 rows
+[    4.6s]   check OK   variant-annotation drug tokens unresolved (informational; text kept in drugs_text): expected informational observed {'drug': 144, 'phenotype': 315, 'functional': 0}
+[    4.9s]   study_parameter: 36133 rows
+[    4.9s]   check OK   variant_annotation rows == sum of 3 files: expected 29834 observed 29834
+[    4.9s]   check OK   clinical_annotation_evidence (variant types) -> variant_annotation: expected 0 observed 0
+[    4.9s] guidelines (ClinPGx JSON + PharmCAT recommendations)
+[    5.0s]   guideline: 451 rows
+[    5.0s]   guideline_gene: 524 rows
+[    5.0s]   guideline_chemical: 611 rows
+[    5.0s]   guideline_literature: 273 rows
+[    5.1s]   guideline_recommendation: 3808 rows
+[    5.1s]   recommendation_lookup: 5576 rows
+[    5.1s]   check OK   guideline JSON files loaded == files: expected 451 observed 451
+[    5.1s]   check OK   guideline chemicals missing from chemical table (informational): expected informational observed 0
+[    5.1s] CPIC gene-drug pairs
+[    5.1s]   cpic_gene_drug_pair: 319 rows
+[    5.1s]   check OK   CPIC pairs: drug name resolves to chemical (informational: mepacrine, nitrofural, sulfadimidine are INN synonyms): expected <= 3 observed 3
+[    5.1s]   check OK   CPIC pairs: gene symbol resolves to gene: expected 0 observed 0
+[    5.1s] drug labels
+[    5.1s]   drug_label: 1447 rows
+[    5.1s]   drug_label_gene: 2024 rows
+[    5.2s]   drug_label_chemical: 1455 rows
+[    5.2s]   drug_label_variant: 601 rows
+[    5.2s]   check OK   drug label chemicals unresolved (informational): expected informational observed 0
+[    5.2s] pathways
+[    5.3s]   pathway: 286 rows
+[    5.3s]   pathway_gene: 2947 rows
+[    5.4s]   pathway_chemical: 1548 rows
+[    5.4s]   pathway_condition: 67 rows
+[    5.4s] relationships
+[    6.6s]   relationship: 129042 rows
+[    6.6s]   check OK   relationship canonical rows == file rows / 2 (+ self edges): expected ~129041 observed 129042
+[    6.7s] text-mined annotations
+[    6.9s]   text_mined_annotation: 20223 rows
+[    6.9s]   check OK   text-mined rows whose chemical id is not a ClinPGx chemical (loaded with chemical_id NULL): expected informational observed 354
+[    6.9s] haplotype frequencies
+[    7.0s]   allele_frequency: 5983 rows
+[    7.0s]   phenotype_frequency: 490 rows
+[    7.0s]   check OK   clinical_annotation_evidence (guideline type) -> guideline (<= 1 orphan tolerated): expected <= 1 observed 1
+[    7.0s]   check OK   clinical_annotation_evidence (label type) -> drug_label (<= 1 orphan tolerated): expected <= 1 observed 0
+[    7.0s] refresh annotation_search + analyze
+[    8.1s] hashing 329 input files
+[    8.3s] release 1 (ref_20261105) is now ACTIVE
+[    8.3s] done; row counts:
+    gene                                         25041
+    chemical                                      5329
+    condition                                     1622
+    variant                                       7706
+    variant_gene                                  7998
+    variant_synonym                             142497
+    allele_locus                                  1225
+    named_allele_base                             3217
+    allele_definition_set                           22
+    named_allele                                  1346
+    allele_function                               1294
+    diplotype_phenotype                         112868
+    clinical_annotation                           5192
+    clinical_annotation_gene                      5116
+    clinical_annotation_chemical                  7024
+    clinical_annotation_condition                 5427
+    clinical_annotation_variant                   6611
+    clinical_annotation_allele                   16122
+    clinical_annotation_evidence                 15542
+    clinical_annotation_history                  14057
+    clinical_variant_flat                         5192
+    variant_annotation                           29834
+    variant_annotation_gene                      29662
+    variant_annotation_chemical                  37008
+    variant_annotation_variant                   37451
+    study_parameter                              36133
+    guideline                                      451
+    guideline_gene                                 524
+    guideline_chemical                             611
+    guideline_literature                           273
+    guideline_recommendation                      3808
+    recommendation_lookup                         5576
+    cpic_gene_drug_pair                            319
+    drug_label                                    1447
+    drug_label_gene                               2024
+    drug_label_chemical                           1455
+    drug_label_variant                             601
+    pathway                                        286
+    pathway_gene                                  2947
+    pathway_chemical                              1548
+    pathway_condition                               67
+    relationship                                129042
+    text_mined_annotation                        20223
+    allele_frequency                              5983
+    phenotype_frequency                            490
+    annotation_search                            12325
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:08.38
+	Maximum resident set size (kbytes): 431108
+Pager usage is off.
+Null display is "(null)".
+== 1. row counts: live tables vs prov.load_batch.row_counts (expect 0 mismatches)
+ mismatching_tables | tables_compared 
+--------------------+-----------------
+                  0 |              46
+(1 row)
+
+== 2. constraints: every FK / check / unique is validated (expect 0 not validated)
+ not_validated 
+---------------
+             0
+(1 row)
+
+== 3. provenance of the active release
+ release_id | schema_name  | status |                label                | loader_version | batch_status | files_hashed | failed_checks | checks 
+------------+--------------+--------+-------------------------------------+----------------+--------------+--------------+---------------+--------
+          1 | ref_20261105 | active | ClinPGx 2026-11-05 + PharmCAT 3.4.0 | 1.0.0          | succeeded    |          329 |             0 |     25
+(1 row)
+
+      code       | licence_spdx | share_alike | files | earliest_created | latest_created 
+-----------------+--------------+-------------+-------+------------------+----------------
+ clinpgx_bulk    | CC-BY-SA-4.0 | t           |   286 | 2025-07-05       | 2026-11-05
+ pharmcat_bundle | MPL-2.0      | f           |    43 | (null)           | (null)
+(2 rows)
+
+== 4. content sanity (numbers must equal the profile of the source files)
+ genes | genes_with_var_ann | chemicals | drugs | variants | clinical_annotations | clinicalvariants_rows 
+-------+--------------------+-----------+-------+----------+----------------------+-----------------------
+ 25041 |               2067 |      5329 |  3770 |     7706 |                 5192 |                  5192
+(1 row)
+
+ level_of_evidence | count 
+-------------------+-------
+ 1A                |   314
+ 1B                |    18
+ 2A                |    46
+ 2B                |    25
+ 3                 |  4479
+ 4                 |   310
+(6 rows)
+
+== 5. clinicalVariants.tsv is the same content as summary annotations (expect equal = true)
+ equal 
+-------
+ t
+(1 row)
+
+== 6. MAIN QUERY: rsIDs + position + gene -> drugs ranked by evidence (top 12 rows)
+ drug_rank | chemical_name | lvl |  score  |     match_basis     |    matched_on    | gene_symbols | cpic 
+-----------+---------------+-----+---------+---------------------+------------------+--------------+------
+         1 | warfarin      | 1A  | 484.375 | {rsid}              | {rs9923231}      | {VKORC1}     | A
+         1 | warfarin      | 1B  |  26.000 | {rsid}              | {rs9923231}      | {VKORC1}     | A
+         1 | warfarin      | 2A  |  17.750 | {rsid}              | {rs9923231}      | {VKORC1}     | A
+         1 | warfarin      | 2A  |  11.750 | {rsid}              | {rs9923231}      | {VKORC1}     | A
+         1 | warfarin      | 2A  |   9.000 | {rsid}              | {rs9923231}      | {VKORC1}     | A
+         2 | clopidogrel   | 1A  | 482.625 | {star_allele_locus} | {chr10:94781859} | {CYP2C19}    | A
+         2 | clopidogrel   | 1A  | 378.000 | {star_allele_locus} | {chr10:94781859} | {CYP2C19}    | A
+         2 | clopidogrel   | 1A  | 220.875 | {star_allele_locus} | {chr10:94781859} | {CYP2C19}    | A
+         3 | voriconazole  | 1A  | 266.813 | {star_allele_locus} | {chr10:94781859} | {CYP2C19}    | A
+         4 | omeprazole    | 1A  | 263.500 | {star_allele_locus} | {chr10:94781859} | {CYP2C19}    | A
+         4 | omeprazole    | 1A  | 228.313 | {star_allele_locus} | {chr10:94781859} | {CYP2C19}    | A
+         5 | lansoprazole  | 1A  | 256.250 | {star_allele_locus} | {chr10:94781859} | {CYP2C19}    | A
+(12 rows)
+
+== 7. expected answers (each must be true)
+                                      expectation                                      | ok 
+---------------------------------------------------------------------------------------+----
+ rs9923231 -> warfarin level 1A                                                        | t
+ rs4149056 -> simvastatin level 1A                                                     | t
+ CYP2C19*2 (called allele) -> clopidogrel level 1A                                     | t
+ chr10:94781859 (GRCh38, defines CYP2C19*2) -> clopidogrel via allele-definition locus | t
+ gene CYP2D6 -> codeine present                                                        | t
+ result is ordered: best level never worse than a later drug                           | t
+ unknown input returns nothing                                                         | t
+ star allele in definitions: CYP2C19*2 has core position 94781859                      | t
+ CYP2C19 *1/*2 -> Intermediate Metabolizer (CPIC table)                                | t
+ CYP2C19 *2 = No function                                                              | t
+(10 rows)
+
+== 8. index use (plan of the rsID and the position probe, rows/time)
+                                                 QUERY PLAN                                                 
+------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on annotation_search (actual time=0.016..0.041 rows=89.00 loops=1)
+   Recheck Cond: ((rsid = ANY ('{rs9923231,rs4149056,rs1801133}'::text[])) AND (match_kind = 'rsid'::text))
+   Heap Blocks: exact=41
+   Buffers: shared hit=47
+   ->  Bitmap Index Scan on annotation_search_rsid_idx (actual time=0.009..0.009 rows=89.00 loops=1)
+         Index Cond: (rsid = ANY ('{rs9923231,rs4149056,rs1801133}'::text[]))
+         Index Searches: 3
+         Buffers: shared hit=6
+ Planning:
+   Buffers: shared hit=3
+ Planning Time: 0.048 ms
+ Execution Time: 0.047 ms
+(12 rows)
+
+                                              QUERY PLAN                                               
+-------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on annotation_search (actual time=0.011..0.041 rows=112.00 loops=1)
+   Recheck Cond: ((chrom = 'chr10'::text) AND (pos_start >= 94780859) AND (pos_start <= 94781859))
+   Filter: (pos_end >= 94781859)
+   Rows Removed by Filter: 56
+   Heap Blocks: exact=42
+   Buffers: shared hit=45
+   ->  Bitmap Index Scan on annotation_search_locus_idx (actual time=0.007..0.007 rows=168.00 loops=1)
+         Index Cond: ((chrom = 'chr10'::text) AND (pos_start >= 94780859) AND (pos_start <= 94781859))
+         Index Searches: 1
+         Buffers: shared hit=3
+ Planning Time: 0.030 ms
+ Execution Time: 0.046 ms
+(12 rows)
+
+                                    QUERY PLAN                                    
+----------------------------------------------------------------------------------
+ Function Scan on find_annotations (actual time=5.221..5.228 rows=308.00 loops=1)
+   Buffers: shared hit=3327
+ Planning Time: 0.030 ms
+ Execution Time: 5.237 ms
+(4 rows)
+
+== 9. size on disk per table (top 12) and total
+             tbl              |  total  |  heap   | approx_rows 
+------------------------------+---------+---------+-------------
+ relationship                 | 38 MB   | 26 MB   |      129042
+ variant_synonym              | 30 MB   | 10 MB   |      142497
+ diplotype_phenotype          | 26 MB   | 15 MB   |      112868
+ gene                         | 21 MB   | 17 MB   |       25041
+ variant_annotation           | 20 MB   | 19 MB   |       29834
+ text_mined_annotation        | 12 MB   | 11 MB   |       20223
+ study_parameter              | 9368 kB | 7296 kB |       36133
+ clinical_annotation_allele   | 7024 kB | 6272 kB |       16122
+ variant_annotation_variant   | 5296 kB | 2560 kB |       37451
+ clinical_annotation_evidence | 5200 kB | 3712 kB |       15542
+ chemical                     | 4984 kB | 3840 kB |        5329
+ variant_annotation_gene      | 3896 kB | 1920 kB |       29662
+(12 rows)
+
+ release_schema_total_incl_indexes 
+-----------------------------------
+ 214 MB
+(1 row)
+
+ database_total 
+----------------
+ 225 MB
+(1 row)
+
+=== main-query latency (pgbench, 1 client, 5 s, warm cache): 3 rsIDs + 1 position + 2 genes ===
+latency average = 5.191 ms
+tps = 192.637526 (without initial connection time)
+Pager usage is off.
+ n  | result |                                              name                                              |  detail  
+----+--------+------------------------------------------------------------------------------------------------+----------
+  1 | PASS   | T1 project A sees only its 2 samples, 2 genotype rows, 2 subjects                              | 2/2/2
+  2 | PASS   | T2 project B sees only its 1 sample                                                            | 1
+  3 | PASS   | T3 no tenant set -> zero rows (fail closed)                                                    | 0
+  4 | PASS   | T4 insert of a project-B row while tenant = A is rejected (42501)                              | 
+  5 | PASS   | T4b tenant A cannot UPDATE tenant B rows (0 rows affected)                                     | 
+  6 | PASS   | T5 setting does not leak out of the transaction (SET LOCAL)                                    | 
+  7 | PASS   | T6 cross-project link impossible: sample of project B pointing at subject of project A (23503) | 
+  8 | PASS   | T7 human-subject project requires an ethics reference (23514)                                  | 
+  9 | PASS   | T8 invalid genome build rejected (23514)                                                       | 
+ 10 | PASS   | T9 final report needs a reviewer (23514)                                                       | 
+ 11 | PASS   | T10 only one final report per run (23505)                                                      | 
+ 12 | PASS   | T11 service role cannot DELETE genotype calls (42501)                                          | 
+ 13 | PASS   | T12 service role cannot UPDATE genotype calls (42501)                                          | 
+ 14 | PASS   | T13 service role cannot read audit.event directly (42501)                                      | 
+ 15 | PASS   | T13b service role cannot write ref tables (42501)                                              | 
+ 16 | PASS   | T14 triggers wrote events for the fixtures and the UPDATE                                      | 17
+ 17 | PASS   | T15 UPDATE event carries actor, app_user, role, request id, reason, old and new values         | 
+ 18 | PASS   | T16 hash chain verifies (NULL = intact)                                                        | intact
+ 19 | PASS   | T17 UPDATE on audit.event denied even for the owner                                            | 
+ 20 | PASS   | T17b DELETE on audit.event denied                                                              | 
+ 21 | PASS   | T17c TRUNCATE on audit.event denied                                                            | 
+ 22 | PASS   | T18 BREAK_GLASS without a reason is rejected (23514)                                           | 
+ 23 | PASS   | T18b BREAK_GLASS with a reason is stored                                                       | 
+ 24 | PASS   | T19 tampering with one event is detected at that event                                         | 4 vs 4
+ 25 | PASS   | T19b chain is intact again after the rollback                                                  | 
+ 26 | PASS   | T20 a second ACTIVE release is impossible (23505)                                              | 
+ 27 | PASS   | T21 a release that is not validated cannot be activated (P0002)                                | 
+ 28 | PASS   | T22 reader role queries ref.* views and ref.find_annotations() of the active release           | 25041/86
+ 29 | PASS   | T23 reader role cannot see sample data (42501)                                                 | 
+ 30 | PASS   | T23b reader role cannot modify reference data (42501)                                          | 
+ 31 | PASS   | T24 every source file has a 64-hex sha256 and the batch lists >300 files                       | 
+ 32 | PASS   | T25 a report cannot claim a different reference release than the run that produced it (23503)  | 
+ 33 | PASS   | T26 a report cannot claim a different sample than the run (23503)                              | 
+(33 rows)
+
+ passed | failed 
+--------+--------
+     33 |      0
+(1 row)
+
+DO
+DROP SCHEMA
+
+=== REFRESH REHEARSAL: second release side by side, diff, activate, roll back ===
+schema.sql applied again for a NEW release schema (ref_20270501): global parts untouched
+re-applying the same release schema fails, as designed (releases are immutable)
+-- simulate upstream changes in the new release: 1 level change, 1 gene removed, 1 new gene
+CREATE TABLE
+DO
+           tbl            | rows_old | rows_new | added | removed | changed 
+--------------------------+----------+----------+-------+---------+---------
+ chemical                 |     5329 |     5329 |     0 |       0 |       0
+ clinical_annotation      |     5192 |     5192 |     0 |       0 |       1
+ condition                |     1622 |     1622 |     0 |       0 |       0
+ drug_label               |     1447 |     1447 |     0 |       0 |       0
+ gene                     |    25041 |    25041 |     1 |       1 |       0
+ guideline                |      451 |      451 |     0 |       0 |       0
+ guideline_recommendation |     3808 |     3808 |     0 |       0 |       0
+ pathway                  |      286 |      286 |     0 |       0 |       0
+ study_parameter          |    36133 |    36133 |     0 |       0 |       0
+ variant                  |     7706 |     7706 |     0 |       0 |       0
+ variant_annotation       |    29834 |    29834 |     0 |       0 |       0
+(11 rows)
+
+ total_added | total_removed | total_changed 
+-------------+---------------+---------------
+           1 |             1 |             1
+(1 row)
+
+after activate: ref_20261105=retired, ref_notyet=building, ref_20270501=active
+ref.gene rows now: 25041
+after ROLLBACK: ref_20261105=active, ref_notyet=building, ref_20270501=retired
+ref.gene rows now: 25041
+-- reports keep pointing at the release they were built from:
+ report_exists |  built_from  | release_status 
+---------------+--------------+----------------
+ t             | ref_20261105 | active
+(1 row)
+
+cluster size on disk: 1.2G	<scratch>/proofrun/pg

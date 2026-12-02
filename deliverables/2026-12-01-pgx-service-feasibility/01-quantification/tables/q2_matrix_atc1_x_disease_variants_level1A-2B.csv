@@ -1,0 +1,15 @@
+atc1_label,Cardiovascular (incl. lipids and thrombosis),Dermatology,Gastroenterology/hepatology,Haematology,Immunology/inflammatory/rheumatology,Infectious disease,Metabolic/endocrine,Neurology,Oncology,Ophthalmology/ENT,Other/various,Pain and anaesthesia,Psychiatry,Renal/urology,Reproductive/obstetric,Respiratory,Substance use,Transplantation,Unmapped
+(no ATC),0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,0,0,0,5
+A Alimentary tract and metabolism,0,1,19,1,0,6,0,0,0,3,0,0,0,0,0,2,0,0,0
+B Blood and blood forming organs,32,1,1,1,0,1,0,0,0,1,0,0,0,0,0,2,0,0,0
+C Cardiovascular system,40,0,0,0,3,0,1,0,0,0,0,3,0,0,3,1,0,0,0
+D Dermatologicals,0,3,5,1,0,4,0,0,0,3,0,0,0,1,0,1,1,11,0
+G Genito-urinary system and sex hormones,6,0,0,0,3,0,0,0,0,0,0,3,0,0,3,0,0,0,0
+J Antiinfectives for systemic use,0,3,3,3,0,44,0,0,0,3,0,0,0,0,0,1,0,0,0
+L Antineoplastic and immunomodulating agents,0,0,4,2,29,6,0,1,73,0,0,4,0,1,0,0,0,11,0
+M Musculo-skeletal system,3,0,0,0,4,0,4,0,4,4,0,46,0,0,3,4,0,0,0
+N Nervous system,0,0,0,0,0,0,0,29,0,0,0,56,31,0,0,12,37,0,0
+"P Antiparasitic products, insecticides and repellents",0,0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0
+R Respiratory system,0,1,1,1,4,1,0,0,0,5,0,16,0,0,0,82,0,0,0
+S Sensory organs,0,3,3,1,4,3,0,0,0,9,0,4,0,0,0,5,0,0,0
+V Various,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,1,0,0

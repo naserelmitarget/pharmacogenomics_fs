@@ -1,0 +1,7 @@
+testing,n_entities_named_in_FDA_label,n_of_which_in_SA
+"(blank: label annotated, no testing level)",3,1
+Actionable PGx,16,13
+Informative PGx,14,10
+No Clinical PGx,6,4
+Testing Recommended,8,6
+Testing Required,132,65

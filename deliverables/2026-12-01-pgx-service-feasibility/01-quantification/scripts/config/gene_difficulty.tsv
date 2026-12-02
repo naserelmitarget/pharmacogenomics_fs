@@ -1,0 +1,45 @@
+match	gene	difficulty_class	tag	rationale
+exact	CYP2D6	B_special_caller	[high]	PharmCAT docs/Genes-Drugs.md lists it under 'Genes handled by outside callers'; CYP2D7 paralog, deletions, duplications and hybrids [med]
+exact	HLA-A	B_special_caller	[high]	PharmCAT docs/Genes-Drugs.md: outside caller (e.g. OptiType)
+exact	HLA-B	B_special_caller	[high]	PharmCAT docs/Genes-Drugs.md: outside caller (e.g. OptiType)
+regex	^HLA-	B_special_caller	[med]	other HLA loci: highly polymorphic, need HLA typing tools
+exact	CYP2A6	B_special_caller	[med]	CYP2A7 paralog, gene conversion, whole-gene deletion (*4)
+exact	GSTM1	B_special_caller	[med]	common whole-gene deletion (null genotype) needs copy-number calling
+exact	GSTT1	B_special_caller	[med]	common whole-gene deletion; region poorly represented in GRCh38 primary assembly [guess]
+exact	UGT2B17	B_special_caller	[med]	common whole-gene deletion
+exact	CYP4F2	B_special_caller	[guess]	listed as special-caller by the brief; counter-evidence: PharmCAT matches CYP4F2 from VCF (Genes-Drugs.md)
+exact	CYP2B6	B_special_caller	[guess]	CYP2B7 paralog and hybrid alleles; counter-evidence: PharmCAT matches CYP2B6 from VCF
+exact	SULT1A1	B_special_caller	[med]	copy-number variation, SULT1A3/4 paralogs
+exact	FCGR3A	B_special_caller	[med]	FCGR3B paralog and CNV
+exact	FCGR2A	B_special_caller	[guess]	FCGR2B/2C paralogs
+regex	^KIR	B_special_caller	[med]	KIR haplotype/copy-number diversity
+exact	SLC6A4	B_special_caller	[med]	5-HTTLPR promoter VNTR/indel not resolved by standard SNV callers
+exact	TYMS	B_special_caller	[med]	5'UTR 28-bp tandem repeat (TSER) and 3'UTR 6-bp indel
+exact	DRD4	B_special_caller	[guess]	exon 3 48-bp VNTR
+exact	MAOA	B_special_caller	[guess]	promoter uVNTR
+exact	LPA	B_special_caller	[guess]	KIV-2 copy-number repeat
+exact	SMN1	B_special_caller	[med]	SMN2 paralog
+exact	SMN2	B_special_caller	[med]	SMN1 paralog
+exact	CYP21A2	B_special_caller	[med]	CYP21A1P pseudogene
+exact	CYP2C19	A_simple_snv_indel	[med]	brief example; *17 is upstream (see Q3)
+exact	CYP2C9	A_simple_snv_indel	[med]	brief example
+exact	SLCO1B1	A_simple_snv_indel	[med]	brief example
+exact	DPYD	A_simple_snv_indel	[med]	brief example; HapB3 includes deep-intronic c.1129-5923C>G (see Q3)
+exact	TPMT	A_simple_snv_indel	[med]	brief example
+exact	NUDT15	A_simple_snv_indel	[med]	brief example
+exact	VKORC1	A_simple_snv_indel	[med]	key SNV rs9923231 is upstream of the gene (see Q3)
+exact	CYP3A5	A_simple_snv_indel	[med]	*3 is an intronic splice variant (see Q3)
+exact	CYP3A4	A_simple_snv_indel	[med]
+exact	UGT1A1	A_simple_snv_indel	[med]	caveat: *28 is a promoter TA-repeat length polymorphism needing repeat-aware indel calling and outside CDS
+exact	G6PD	A_simple_snv_indel	[med]	caveat: X-linked, hemizygous calls need sex-aware genotyping
+exact	NAT2	A_simple_snv_indel	[med]
+exact	ABCG2	A_simple_snv_indel	[med]
+exact	RYR1	A_simple_snv_indel	[med]	large gene, many rare variants; interpretation not calling is the hard part
+exact	CACNA1S	A_simple_snv_indel	[med]
+exact	CFTR	A_simple_snv_indel	[med]	caveat: poly-T/TG tracts and some deep-intronic alleles
+exact	IFNL3	A_simple_snv_indel	[med]
+exact	IFNL4	A_simple_snv_indel	[med]
+exact	F2	A_simple_snv_indel	[med]
+exact	F5	A_simple_snv_indel	[med]
+exact	CYP2C8	A_simple_snv_indel	[med]
+regex	^MT-	C_nongermline_or_other	[high]	mitochondrial genome (heteroplasmy, not diploid); MT-RNR1 is an outside call in PharmCAT docs

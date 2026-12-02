@@ -1,0 +1,21 @@
+disease_group,n_annotations,n_variants,n_haplotypes,n_genes,n_drugs,n_sa_drug_rows_from_phenotype,n_sa_drug_rows_from_ATC
+Oncology,1192,806,94,378,125,1663,251
+Cardiovascular (incl. lipids and thrombosis),804,477,88,264,122,504,432
+Psychiatry,743,499,59,242,73,801,130
+Substance use,508,342,57,120,35,460,90
+Pain and anaesthesia,413,217,92,105,69,129,605
+Infectious disease,389,195,118,104,107,390,160
+Immunology/inflammatory/rheumatology,257,188,77,123,43,258,56
+Neurology,240,122,107,80,69,211,77
+Respiratory,210,169,70,68,46,194,38
+Metabolic/endocrine,210,159,31,96,59,147,80
+Unmapped,164,110,91,55,61,0,0
+Transplantation,128,71,19,45,17,147,0
+Gastroenterology/hepatology,90,50,44,48,32,31,69
+Ophthalmology/ENT,79,51,41,44,33,22,62
+Haematology,54,52,0,30,19,60,4
+Dermatology,52,35,45,24,14,0,52
+Reproductive/obstetric,44,29,20,30,28,25,36
+Other/various,37,29,6,15,5,0,37
+Musculoskeletal/other,28,26,0,18,15,28,9
+Renal/urology,25,18,25,15,14,22,6

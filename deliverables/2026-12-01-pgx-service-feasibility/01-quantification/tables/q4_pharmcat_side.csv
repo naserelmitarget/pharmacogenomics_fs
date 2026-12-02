@@ -1,0 +1,12 @@
+item,value
+PharmCAT genes matched from VCF (Genes-Drugs.md),21
+PharmCAT outside-call genes (Genes-Drugs.md),4
+"PharmCAT drugs, rows parsed from Genes-Drugs.md",197
+"PharmCAT drugs, number stated in Genes-Drugs.md text",197
+PharmCAT drugs with a ClinPGx level 1A-2B summary annotation,97
+PharmCAT drugs with any ClinPGx summary annotation,128
+PharmCAT VCF positions,1226
+PharmCAT VCF positions with an rsID,1018
+PharmCAT VCF rsIDs with any ClinPGx summary annotation,166
+PharmCAT VCF rsIDs with a level 1A-2B summary annotation,117
+positions in VCF vs allele-definition JSON (symmetric difference),1

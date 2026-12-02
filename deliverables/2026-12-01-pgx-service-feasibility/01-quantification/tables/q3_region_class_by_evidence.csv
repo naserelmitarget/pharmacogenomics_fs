@@ -1,0 +1,11 @@
+region_class,1 HGVS,2 PharmCAT name,3 inferred,4 gene body
+coding,572,245,90,0
+splice_canonical,7,1,0,0
+splice_region,0,2,0,0
+intronic_near_exon,2,1,0,0
+utr5,1,0,0,0
+utr3,1,0,0,0
+intronic_deep,5,0,0,0
+upstream_flank,3,0,0,0
+intragenic_unresolved,0,0,0,294
+outside_gene_body_unresolved,0,0,0,2

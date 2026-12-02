@@ -1,0 +1,1377 @@
+gene,allele,clinical_function,function,activity_value,is_reduced_or_no_function
+ABCG2,rs2231142 reference (G),Normal function,,,False
+ABCG2,rs2231142 variant (T),Decreased function,,,True
+CACNA1S,Reference,Normal function,,,False
+CACNA1S,c.3257G>A,Malignant Hyperthermia associated,Uncertain function,,False
+CACNA1S,c.520C>T,Malignant Hyperthermia associated,Uncertain function,,False
+CFTR,2789+5G->A,ivacaftor responsive,,,False
+CFTR,3272-26A->G,ivacaftor responsive,,,False
+CFTR,3849+10kbC->T,ivacaftor responsive,,,False
+CFTR,711+3A->G,ivacaftor responsive,,,False
+CFTR,A1067T,ivacaftor responsive,,,False
+CFTR,A120T,ivacaftor responsive,,,False
+CFTR,A234D,ivacaftor responsive,,,False
+CFTR,A349V,ivacaftor responsive,,,False
+CFTR,A455E,ivacaftor responsive,,,False
+CFTR,D110E,ivacaftor responsive,,,False
+CFTR,D110H,ivacaftor responsive,,,False
+CFTR,D1152H,ivacaftor responsive,,,False
+CFTR,D1270N,ivacaftor responsive,,,False
+CFTR,D192G,ivacaftor responsive,,,False
+CFTR,D579G,ivacaftor responsive,,,False
+CFTR,D924N,ivacaftor responsive,,,False
+CFTR,E193K,ivacaftor responsive,,,False
+CFTR,E56K,ivacaftor responsive,,,False
+CFTR,E822K,ivacaftor responsive,,,False
+CFTR,E831X,ivacaftor responsive,,,False
+CFTR,F1052V,ivacaftor responsive,,,False
+CFTR,F1074L,ivacaftor responsive,,,False
+CFTR,F311L,ivacaftor responsive,,,False
+CFTR,F311del,ivacaftor responsive,,,False
+CFTR,F508C,ivacaftor responsive,,,False
+CFTR,"F508C,S1251N",ivacaftor responsive,,,False
+CFTR,G1069R,ivacaftor responsive,,,False
+CFTR,G1244E,ivacaftor responsive,,,False
+CFTR,G1249R(G>A),ivacaftor responsive,,,False
+CFTR,G1249R(G>C),ivacaftor responsive,,,False
+CFTR,G1349D,ivacaftor responsive,,,False
+CFTR,G178E,ivacaftor responsive,,,False
+CFTR,G178R,ivacaftor responsive,,,False
+CFTR,G194R(G>A),ivacaftor responsive,,,False
+CFTR,G194R(G>C),ivacaftor responsive,,,False
+CFTR,G314E,ivacaftor responsive,,,False
+CFTR,G551D,ivacaftor responsive,,,False
+CFTR,G551S,ivacaftor responsive,,,False
+CFTR,G576A,ivacaftor responsive,,,False
+CFTR,G970D,ivacaftor responsive,,,False
+CFTR,H1375P,ivacaftor responsive,,,False
+CFTR,H939R,ivacaftor responsive,,,False
+CFTR,I1027T,ivacaftor responsive,,,False
+CFTR,I1139V,ivacaftor responsive,,,False
+CFTR,I148T,ivacaftor responsive,,,False
+CFTR,I175V,ivacaftor responsive,,,False
+CFTR,I807M,ivacaftor responsive,,,False
+CFTR,K1060T,ivacaftor responsive,,,False
+CFTR,L1480P,ivacaftor responsive,,,False
+CFTR,L206W,ivacaftor responsive,,,False
+CFTR,L320V,ivacaftor responsive,,,False
+CFTR,L967S,ivacaftor responsive,,,False
+CFTR,L997F(G>C),ivacaftor responsive,,,False
+CFTR,L997F(G>T),ivacaftor responsive,,,False
+CFTR,M152V,ivacaftor responsive,,,False
+CFTR,M952I(G>A),ivacaftor responsive,,,False
+CFTR,M952I(G>C),ivacaftor responsive,,,False
+CFTR,M952I(G>T),ivacaftor responsive,,,False
+CFTR,M952T,ivacaftor responsive,,,False
+CFTR,P67L,ivacaftor responsive,,,False
+CFTR,Q1291R,ivacaftor responsive,,,False
+CFTR,Q237E,ivacaftor responsive,,,False
+CFTR,Q237H,ivacaftor responsive,,,False
+CFTR,Q359R,ivacaftor responsive,,,False
+CFTR,R1070Q,ivacaftor responsive,,,False
+CFTR,R1070W,ivacaftor responsive,,,False
+CFTR,R1162L,ivacaftor responsive,,,False
+CFTR,R117C,ivacaftor responsive,,,False
+CFTR,R117G,ivacaftor responsive,,,False
+CFTR,R117H,ivacaftor responsive,,,False
+CFTR,R117L,ivacaftor responsive,,,False
+CFTR,R117P,ivacaftor responsive,,,False
+CFTR,R1283M,ivacaftor responsive,,,False
+CFTR,R170H,ivacaftor responsive,,,False
+CFTR,R347H,ivacaftor responsive,,,False
+CFTR,R347L,ivacaftor responsive,,,False
+CFTR,R352Q,ivacaftor responsive,,,False
+CFTR,R553Q,ivacaftor responsive,,,False
+CFTR,R668C,ivacaftor responsive,,,False
+CFTR,R74W,ivacaftor responsive,,,False
+CFTR,R75Q,ivacaftor responsive,,,False
+CFTR,R792G,ivacaftor responsive,,,False
+CFTR,R933G,ivacaftor responsive,,,False
+CFTR,S1159F,ivacaftor responsive,,,False
+CFTR,S1159P,ivacaftor responsive,,,False
+CFTR,S1251N,ivacaftor responsive,,,False
+CFTR,S1255P,ivacaftor responsive,,,False
+CFTR,S549N,ivacaftor responsive,,,False
+CFTR,S549R(A>C),ivacaftor responsive,,,False
+CFTR,S549R(T>G),ivacaftor responsive,,,False
+CFTR,S589N,ivacaftor responsive,,,False
+CFTR,S737F,ivacaftor responsive,,,False
+CFTR,S945L,ivacaftor responsive,,,False
+CFTR,S977F,ivacaftor responsive,,,False
+CFTR,T1053I,ivacaftor responsive,,,False
+CFTR,T338I,ivacaftor responsive,,,False
+CFTR,V1293G,ivacaftor responsive,,,False
+CFTR,V232D,ivacaftor responsive,,,False
+CFTR,V562I,ivacaftor responsive,,,False
+CFTR,V754M,ivacaftor responsive,,,False
+CFTR,W1282R,ivacaftor responsive,,,False
+CFTR,Y1014C,ivacaftor responsive,,,False
+CFTR,Y1032C,ivacaftor responsive,,,False
+CFTR,ivacaftor non-responsive CFTR sequence,ivacaftor non-responsive,,,False
+CYP2B6,*1,Normal function,,,False
+CYP2B6,*10,Uncertain function,,,False
+CYP2B6,*11,Uncertain function,Decreased function,,False
+CYP2B6,*12,No function,No function,,True
+CYP2B6,*13,No function,No function,,True
+CYP2B6,*14,Uncertain function,Decreased function,,False
+CYP2B6,*15,Uncertain function,Decreased or no function,,False
+CYP2B6,*17,Normal function,Normal function,,False
+CYP2B6,*18,No function,No function,,True
+CYP2B6,*19,Decreased function,Decreased function,,True
+CYP2B6,*2,Normal function,Normal function,,False
+CYP2B6,*20,Decreased function,Decreased function,,True
+CYP2B6,*21,Uncertain function,No or decreased function,,False
+CYP2B6,*22,Uncertain function,Normal or increased function,,False
+CYP2B6,*23,Uncertain function,,,False
+CYP2B6,*24,Uncertain function,,,False
+CYP2B6,*25,Uncertain function,,,False
+CYP2B6,*26,Decreased function,Decreased function,,True
+CYP2B6,*27,Uncertain function,,,False
+CYP2B6,*28,No function,No function,,True
+CYP2B6,*29,Decreased function,Decreased function,,True
+CYP2B6,*3,Uncertain function,,,False
+CYP2B6,*30,No function,No function,,True
+CYP2B6,*31,Normal function,Normal function,,False
+CYP2B6,*32,Normal function,Normal function,,False
+CYP2B6,*33,Uncertain function,,,False
+CYP2B6,*34,Decreased function,Decreased function,,True
+CYP2B6,*35,Uncertain function,,,False
+CYP2B6,*36,Decreased function,Decreased function,,True
+CYP2B6,*37,Decreased function,Decreased or no function,,True
+CYP2B6,*38,No function,No function,,True
+CYP2B6,*39,Decreased function,Decreased function,,True
+CYP2B6,*4,Increased function,Increased function,,False
+CYP2B6,*40,Decreased function,Decreased function,,True
+CYP2B6,*41,Decreased function,Decreased function,,True
+CYP2B6,*42,Decreased function,Decreased function,,True
+CYP2B6,*43,Decreased function,Decreased function,,True
+CYP2B6,*44,Uncertain function,,,False
+CYP2B6,*45,Uncertain function,,,False
+CYP2B6,*46,Uncertain function,,,False
+CYP2B6,*47,Uncertain function,,,False
+CYP2B6,*48,Uncertain function,,,False
+CYP2B6,*49,Uncertain function,,,False
+CYP2B6,*5,Normal function,Normal function,,False
+CYP2B6,*50,,,,False
+CYP2B6,*6,Decreased function,Decreased function,,True
+CYP2B6,*7,Decreased function,Decreased function,,True
+CYP2B6,*8,No function,No function,,True
+CYP2B6,*9,Decreased function,Decreased function,,True
+CYP2C19,*1,Normal function,,,False
+CYP2C19,*10,Decreased function,,,True
+CYP2C19,*11,Normal function,,,False
+CYP2C19,*12,Uncertain function,,,False
+CYP2C19,*13,Normal function,,,False
+CYP2C19,*14,Uncertain function,,,False
+CYP2C19,*15,Normal function,,,False
+CYP2C19,*16,Decreased function,,,True
+CYP2C19,*17,Increased function,,,False
+CYP2C19,*18,Normal function,,,False
+CYP2C19,*19,Decreased function,,,True
+CYP2C19,*2,No function,,,True
+CYP2C19,*22,No function,,,True
+CYP2C19,*23,Uncertain function,,,False
+CYP2C19,*24,No function,,,True
+CYP2C19,*25,Decreased function,,,True
+CYP2C19,*26,Decreased function,,,True
+CYP2C19,*28,Normal function,,,False
+CYP2C19,*29,Uncertain function,,,False
+CYP2C19,*3,No function,,,True
+CYP2C19,*30,Uncertain function,,,False
+CYP2C19,*31,Uncertain function,,,False
+CYP2C19,*32,Uncertain function,,,False
+CYP2C19,*33,Uncertain function,,,False
+CYP2C19,*34,Uncertain function,,,False
+CYP2C19,*35,No function,,,True
+CYP2C19,*36,No function,,,True
+CYP2C19,*37,No function,,,True
+CYP2C19,*38,Normal function,,,False
+CYP2C19,*39,Uncertain function,,,False
+CYP2C19,*4,No function,,,True
+CYP2C19,*40,,,,False
+CYP2C19,*41,,,,False
+CYP2C19,*42,,,,False
+CYP2C19,*43,,,,False
+CYP2C19,*44,,,,False
+CYP2C19,*45,,,,False
+CYP2C19,*46,,,,False
+CYP2C19,*47,,,,False
+CYP2C19,*48,,,,False
+CYP2C19,*49,,,,False
+CYP2C19,*5,No function,,,True
+CYP2C19,*50,,,,False
+CYP2C19,*51,,,,False
+CYP2C19,*52,,,,False
+CYP2C19,*6,No function,,,True
+CYP2C19,*7,No function,,,True
+CYP2C19,*8,No function,,,True
+CYP2C19,*9,Decreased function,,,True
+CYP2C9,*1,Normal function,Normal function,1.0,False
+CYP2C9,*10,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*11,Decreased function,Decreased function,0.5,True
+CYP2C9,*12,Decreased function,Decreased function,0.5,True
+CYP2C9,*13,No function,Decreased function,0.0,True
+CYP2C9,*14,Decreased function,Decreased function,0.5,True
+CYP2C9,*15,No function,No function,0.0,True
+CYP2C9,*16,Decreased function,Decreased function,0.5,True
+CYP2C9,*17,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*18,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*19,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*2,Decreased function,Decreased function,0.5,True
+CYP2C9,*20,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*21,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*22,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*23,Decreased function,Decreased function,0.5,True
+CYP2C9,*24,No function,No function,0.0,True
+CYP2C9,*25,No function,No function,0.0,True
+CYP2C9,*26,Decreased function,Decreased function,0.5,True
+CYP2C9,*27,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*28,Decreased function,Decreased function,0.5,True
+CYP2C9,*29,Decreased function,Decreased function,0.5,True
+CYP2C9,*3,No function,Decreased function,0.0,True
+CYP2C9,*30,Decreased function,Decreased function,0.5,True
+CYP2C9,*31,Decreased function,Decreased function,0.5,True
+CYP2C9,*32,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*33,No function,Decreased function,0.0,True
+CYP2C9,*34,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*35,No function,No function,0.0,True
+CYP2C9,*36,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*37,Decreased function,Decreased function,0.5,True
+CYP2C9,*38,Decreased function,Decreased function,0.5,True
+CYP2C9,*39,No function,No function,0.0,True
+CYP2C9,*4,Decreased function,Decreased function,0.5,True
+CYP2C9,*40,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*41,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*42,No function,No function,0.0,True
+CYP2C9,*43,No function,No function,0.0,True
+CYP2C9,*44,Decreased function,Decreased function,0.5,True
+CYP2C9,*45,No function,No function,0.0,True
+CYP2C9,*46,Decreased function,Decreased function,0.5,True
+CYP2C9,*47,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*48,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*49,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*5,Decreased function,Decreased function,0.5,True
+CYP2C9,*50,Decreased function,Decreased function,0.5,True
+CYP2C9,*51,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*52,No function,No function,0.0,True
+CYP2C9,*53,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*54,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*55,Decreased function,Decreased function,0.5,True
+CYP2C9,*56,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*57,Unknown function,Unknown function,n/a,False
+CYP2C9,*58,Uncertain function,Decreased function,n/a,False
+CYP2C9,*59,Uncertain function,Decreased function,n/a,False
+CYP2C9,*6,No function,No function,0.0,True
+CYP2C9,*60,Uncertain function,Decreased function,n/a,False
+CYP2C9,*61,Decreased function,Decreased function,0.5,True
+CYP2C9,*62,Uncertain function,No function,n/a,False
+CYP2C9,*63,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*64,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*65,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*66,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*67,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*68,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*69,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*7,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*70,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*71,Uncertain function,Uncertain function,n/a,False
+CYP2C9,*72,Unknown function,Unknown function,n/a,False
+CYP2C9,*73,Unknown function,Unknown function,n/a,False
+CYP2C9,*74,Unknown function,Unknown function,n/a,False
+CYP2C9,*75,Unknown function,Unknown function,n/a,False
+CYP2C9,*76,,,,False
+CYP2C9,*77,,,,False
+CYP2C9,*78,,,,False
+CYP2C9,*79,,,,False
+CYP2C9,*8,Decreased function,Decreased function,0.5,True
+CYP2C9,*80,,,,False
+CYP2C9,*81,,,,False
+CYP2C9,*82,,,,False
+CYP2C9,*83,,,,False
+CYP2C9,*84,,,,False
+CYP2C9,*85,,,,False
+CYP2C9,*86,,,,False
+CYP2C9,*87,,,,False
+CYP2C9,*88,,,,False
+CYP2C9,*89,,,,False
+CYP2C9,*9,Normal function,Normal function,1.0,False
+CYP2C9,*90,,,,False
+CYP2C9,*91,,,,False
+CYP2C9,*92,,,,False
+CYP2C9,*93,,,,False
+CYP2C9,*94,,,,False
+CYP2D6,*1,Normal function,,1.0,False
+CYP2D6,*10,Decreased function,,0.25,True
+CYP2D6,*100,No function,,0.0,True
+CYP2D6,*101,No function,,0.0,True
+CYP2D6,*102,Unknown function,,n/a,False
+CYP2D6,*103,Unknown function,,n/a,False
+CYP2D6,*104,Unknown function,,n/a,False
+CYP2D6,*105,Unknown function,,n/a,False
+CYP2D6,*106,Uncertain function,,n/a,False
+CYP2D6,*107,Unknown function,,n/a,False
+CYP2D6,*108,Unknown function,,n/a,False
+CYP2D6,*109,Decreased function,,0.25,True
+CYP2D6,*10x2,Decreased function,,0.5,True
+CYP2D6,*11,No function,,0.0,True
+CYP2D6,*110,Uncertain function,,n/a,False
+CYP2D6,*111,Uncertain function,,n/a,False
+CYP2D6,*112,Uncertain function,,n/a,False
+CYP2D6,*113,Uncertain function,,n/a,False
+CYP2D6,*114,No function,,0.0,True
+CYP2D6,*115,Unknown function,,n/a,False
+CYP2D6,*116,Unknown function,,n/a,False
+CYP2D6,*117,Unknown function,,n/a,False
+CYP2D6,*118,Unknown function,,n/a,False
+CYP2D6,*119,Decreased function,,0.25,True
+CYP2D6,*12,No function,,0.0,True
+CYP2D6,*120,No function,,0.0,True
+CYP2D6,*121,Unknown function,,n/a,False
+CYP2D6,*122,Unknown function,,n/a,False
+CYP2D6,*123,Uncertain function,,n/a,False
+CYP2D6,*124,No function,,0.0,True
+CYP2D6,*125,Unknown function,,n/a,False
+CYP2D6,*126,Unknown function,,n/a,False
+CYP2D6,*127,Unknown function,,n/a,False
+CYP2D6,*128,Uncertain function,,n/a,False
+CYP2D6,*129,No function,,0.0,True
+CYP2D6,*13,No function,,0.0,True
+CYP2D6,*13+*1,Normal function,,1.0,False
+CYP2D6,*13+*1x2,Increased function,,2.0,False
+CYP2D6,*13+*2,Normal function,,1.0,False
+CYP2D6,*13+*68x2+*4,No function,,0.0,True
+CYP2D6,*130,Uncertain function,,n/a,False
+CYP2D6,*131,Uncertain function,,n/a,False
+CYP2D6,*132,Decreased function,,0.25,True
+CYP2D6,*133,Uncertain function,,n/a,False
+CYP2D6,*134,Uncertain function,,n/a,False
+CYP2D6,*135,Uncertain function,,n/a,False
+CYP2D6,*136,Uncertain function,,n/a,False
+CYP2D6,*137,Uncertain function,,n/a,False
+CYP2D6,*138,Uncertain function,,n/a,False
+CYP2D6,*139,Unknown function,,n/a,False
+CYP2D6,*14,Decreased function,,0.5,True
+CYP2D6,*140,Unknown function,,n/a,False
+CYP2D6,*141,Uncertain function,,n/a,False
+CYP2D6,*142,Uncertain function,,n/a,False
+CYP2D6,*143,No function,,0.0,True
+CYP2D6,*144,No function,,0.0,True
+CYP2D6,*145,Uncertain function,,n/a,False
+CYP2D6,*146,Uncertain function,,n/a,False
+CYP2D6,*146x2,Uncertain function,,n/a,False
+CYP2D6,*147,Uncertain function,,n/a,False
+CYP2D6,*148,Unknown function,,n/a,False
+CYP2D6,*149,Unknown function,,n/a,False
+CYP2D6,*15,No function,,0.0,True
+CYP2D6,*150,,,,False
+CYP2D6,*151,,,,False
+CYP2D6,*152,Unknown function,,n/a,False
+CYP2D6,*153,Unknown function,,n/a,False
+CYP2D6,*154,Uncertain function,,n/a,False
+CYP2D6,*155,Unknown function,,n/a,False
+CYP2D6,*156,No function,,0.0,True
+CYP2D6,*157,Unknown function,,n/a,False
+CYP2D6,*158,Unknown function,,n/a,False
+CYP2D6,*159,Unknown function,,n/a,False
+CYP2D6,*160,Unknown function,,n/a,False
+CYP2D6,*161,No function,,0.0,True
+CYP2D6,*162,Uncertain function,,n/a,False
+CYP2D6,*163,Unknown function,,n/a,False
+CYP2D6,*164,,,,False
+CYP2D6,*165,,,,False
+CYP2D6,*166,,,,False
+CYP2D6,*167,,,,False
+CYP2D6,*168,,,,False
+CYP2D6,*169,,,,False
+CYP2D6,*17,Decreased function,,0.5,True
+CYP2D6,*170,,,,False
+CYP2D6,*171,,,,False
+CYP2D6,*172,,,,False
+CYP2D6,*173,,,,False
+CYP2D6,*174,,,,False
+CYP2D6,*175,,,,False
+CYP2D6,*176,,,,False
+CYP2D6,*177,,,,False
+CYP2D6,*178,,,,False
+CYP2D6,*179,,,,False
+CYP2D6,*17x2,Normal function,,1.0,False
+CYP2D6,*18,No function,,0.0,True
+CYP2D6,*180,,,,False
+CYP2D6,*181,,,,False
+CYP2D6,*182,,,,False
+CYP2D6,*183,,,,False
+CYP2D6,*184,,,,False
+CYP2D6,*185,,,,False
+CYP2D6,*186,,,,False
+CYP2D6,*19,No function,,0.0,True
+CYP2D6,*1x2,Increased function,,2.0,False
+CYP2D6,*1x≥3,Increased function,,≥3.0,False
+CYP2D6,*2,Normal function,,1.0,False
+CYP2D6,*20,No function,,0.0,True
+CYP2D6,*21,No function,,0.0,True
+CYP2D6,*22,Uncertain function,,n/a,False
+CYP2D6,*23,Uncertain function,,n/a,False
+CYP2D6,*24,Uncertain function,,n/a,False
+CYP2D6,*25,Uncertain function,,n/a,False
+CYP2D6,*26,Uncertain function,,n/a,False
+CYP2D6,*27,Normal function,,1.0,False
+CYP2D6,*27x2,Increased function,,2.0,False
+CYP2D6,*28,Uncertain function,,n/a,False
+CYP2D6,*28x2,Uncertain function,,n/a,False
+CYP2D6,*29,Decreased function,,0.5,True
+CYP2D6,*29x2,Normal function,,1.0,False
+CYP2D6,*2x2,Increased function,,2.0,False
+CYP2D6,*2x≥3,Increased function,,≥3.0,False
+CYP2D6,*3,No function,,0.0,True
+CYP2D6,*30,Uncertain function,,n/a,False
+CYP2D6,*31,No function,,0.0,True
+CYP2D6,*32,Decreased function,,0.25,True
+CYP2D6,*33,Normal function,,1.0,False
+CYP2D6,*34,Normal function,,1.0,False
+CYP2D6,*35,Normal function,,1.0,False
+CYP2D6,*35x2,Increased function,,2.0,False
+CYP2D6,*36,No function,,0.0,True
+CYP2D6,*36+*10,Decreased function,,0.25,True
+CYP2D6,*36+*10x2,Decreased function,,0.5,True
+CYP2D6,*36x2,No function,,0.0,True
+CYP2D6,*36x2+*10,Decreased function,,0.25,True
+CYP2D6,*36x2+*10x2,Decreased function,,0.5,True
+CYP2D6,*37,Uncertain function,,n/a,False
+CYP2D6,*38,No function,,0.0,True
+CYP2D6,*39,Normal function,,1.0,False
+CYP2D6,*3x2,No function,,0.0,True
+CYP2D6,*4,No function,,0.0,True
+CYP2D6,*40,No function,,0.0,True
+CYP2D6,*41,Decreased function,,0.25,True
+CYP2D6,*41x2,Decreased function,,0.5,True
+CYP2D6,*41x3,Decreased function,,0.75,True
+CYP2D6,*42,No function,,0.0,True
+CYP2D6,*43,Uncertain function,,n/a,False
+CYP2D6,*43x2,Uncertain function,,n/a,False
+CYP2D6,*44,No function,,0.0,True
+CYP2D6,*45,Normal function,,1.0,False
+CYP2D6,*45x2,Increased function,,2.0,False
+CYP2D6,*46,Normal function,,1.0,False
+CYP2D6,*47,No function,,0.0,True
+CYP2D6,*48,Normal function,,1.0,False
+CYP2D6,*49,Decreased function,,0.5,True
+CYP2D6,*4x2,No function,,0.0,True
+CYP2D6,*4x≥3,No function,,0.0,True
+CYP2D6,*5,No function,,0.0,True
+CYP2D6,*50,Decreased function,,0.5,True
+CYP2D6,*51,No function,,0.0,True
+CYP2D6,*52,Decreased function,,0.25,True
+CYP2D6,*53,Normal function,,1.0,False
+CYP2D6,*54,Decreased function,,0.5,True
+CYP2D6,*55,Decreased function,,0.5,True
+CYP2D6,*56,No function,,0.0,True
+CYP2D6,*58,Unknown function,,n/a,False
+CYP2D6,*59,Decreased function,,0.5,True
+CYP2D6,*6,No function,,0.0,True
+CYP2D6,*60,No function,,0.0,True
+CYP2D6,*61,Uncertain function,,n/a,False
+CYP2D6,*62,No function,,0.0,True
+CYP2D6,*63,Uncertain function,,n/a,False
+CYP2D6,*64,Uncertain function,,n/a,False
+CYP2D6,*65,Uncertain function,,n/a,False
+CYP2D6,*68,No function,,0.0,True
+CYP2D6,*68+*2,Normal function,,1.0,False
+CYP2D6,*68+*4,No function,,0.0,True
+CYP2D6,*69,No function,,0.0,True
+CYP2D6,*6x2,No function,,0.0,True
+CYP2D6,*7,No function,,0.0,True
+CYP2D6,*70,Uncertain function,,n/a,False
+CYP2D6,*71,Uncertain function,,n/a,False
+CYP2D6,*72,Uncertain function,,n/a,False
+CYP2D6,*73,Unknown function,,n/a,False
+CYP2D6,*74,Unknown function,,n/a,False
+CYP2D6,*75,Uncertain function,,n/a,False
+CYP2D6,*8,No function,,0.0,True
+CYP2D6,*81,No function,,0.0,True
+CYP2D6,*82,Unknown function,,n/a,False
+CYP2D6,*83,Uncertain function,,n/a,False
+CYP2D6,*84,Uncertain function,,n/a,False
+CYP2D6,*85,Unknown function,,n/a,False
+CYP2D6,*86,Unknown function,,n/a,False
+CYP2D6,*87,Uncertain function,,n/a,False
+CYP2D6,*88,Uncertain function,,n/a,False
+CYP2D6,*89,Uncertain function,,n/a,False
+CYP2D6,*9,Decreased function,,0.25,True
+CYP2D6,*90,Uncertain function,,n/a,False
+CYP2D6,*91,Decreased function,,0.25,True
+CYP2D6,*92,No function,,0.0,True
+CYP2D6,*93,Uncertain function,,n/a,False
+CYP2D6,*94,Uncertain function,,n/a,False
+CYP2D6,*95,Uncertain function,,n/a,False
+CYP2D6,*96,No function,,0.0,True
+CYP2D6,*97,Uncertain function,,n/a,False
+CYP2D6,*98,Uncertain function,,n/a,False
+CYP2D6,*99,No function,,0.0,True
+CYP2D6,*9x2,Decreased function,,0.5,True
+CYP3A5,*1,Normal function,,,False
+CYP3A5,*10,,,,False
+CYP3A5,*11,,,,False
+CYP3A5,*3,No function,,,True
+CYP3A5,*6,No function,,,True
+CYP3A5,*7,No function,,,True
+CYP3A5,*8,Unknown function,,,False
+CYP3A5,*9,Unknown function,,,False
+CYP4F2,*1,,,,False
+CYP4F2,*10,,,,False
+CYP4F2,*11,,,,False
+CYP4F2,*12,,,,False
+CYP4F2,*13,,,,False
+CYP4F2,*14,,,,False
+CYP4F2,*15,,,,False
+CYP4F2,*16,,,,False
+CYP4F2,*17,,,,False
+CYP4F2,*18,,,,False
+CYP4F2,*19,,,,False
+CYP4F2,*2,,,,False
+CYP4F2,*20,,,,False
+CYP4F2,*21,,,,False
+CYP4F2,*22,,,,False
+CYP4F2,*23,,,,False
+CYP4F2,*3,,,,False
+CYP4F2,*4,,,,False
+CYP4F2,*5,,,,False
+CYP4F2,*6,,,,False
+CYP4F2,*7,,,,False
+CYP4F2,*8,,,,False
+CYP4F2,*9,,,,False
+DPYD,Reference,Normal function,Normal function,1.0,False
+DPYD,c.1003G>T (*11),Normal function,Normal function,1.0,False
+DPYD,c.1024G>A,No function,No function,0.0,True
+DPYD,c.1057C>T,No function,No function,0.0,True
+DPYD,c.1108A>G,Normal function,Normal function,1.0,False
+DPYD,c.1129-5923C>G,Decreased function,Decreased function,0.5,True
+DPYD,"c.1129-5923C>G, c.1236G>A (HapB3)",Decreased function,Decreased function,0.5,True
+DPYD,c.1156G>T (*12),No function,No function,0.0,True
+DPYD,c.1180C>T,Normal function,Normal function,1.0,False
+DPYD,c.1181G>T,Normal function,Normal function,1.0,False
+DPYD,c.1218G>A,Normal function,Normal function,1.0,False
+DPYD,c.1260T>A,Normal function,Normal function,1.0,False
+DPYD,c.1278G>T,Normal function,Normal function,1.0,False
+DPYD,c.1294G>A,Normal function,Normal function,1.0,False
+DPYD,c.1314T>G,Decreased function,Decreased function,0.5,True
+DPYD,c.1349C>T,Normal function,Normal function,1.0,False
+DPYD,c.1358C>G,Normal function,Normal function,1.0,False
+DPYD,c.1371C>T,Normal function,Normal function,1.0,False
+DPYD,c.1403C>A,Normal function,Normal function,1.0,False
+DPYD,c.1475C>T,No function,No function,0.0,True
+DPYD,c.1484A>G,No function,No function,0.0,True
+DPYD,c.1519G>A,Normal function,Normal function,1.0,False
+DPYD,c.1543G>A,Normal function,Normal function,1.0,False
+DPYD,c.1577C>G,Normal function,Normal function,1.0,False
+DPYD,c.1601G>A (*4),Normal function,Normal function,1.0,False
+DPYD,c.1615G>A,Normal function,Normal function,1.0,False
+DPYD,c.1627A>G (*5),Normal function,Normal function,1.0,False
+DPYD,c.1679T>G (*13),No function,No function,0.0,True
+DPYD,c.1682G>T,Normal function,Normal function,1.0,False
+DPYD,c.1774C>T,No function,No function,0.0,True
+DPYD,c.1775G>A,No function,No function,0.0,True
+DPYD,c.1777G>A,No function,No function,0.0,True
+DPYD,c.1796T>C,Normal function,Normal function,1.0,False
+DPYD,c.1896T>C,Normal function,Normal function,1.0,False
+DPYD,c.1898delC (*3),No function,No function,0.0,True
+DPYD,c.1905+1G>A (*2A),No function,No function,0.0,True
+DPYD,c.1905C>G,Normal function,Normal function,1.0,False
+DPYD,c.1906A>C,Normal function,Normal function,1.0,False
+DPYD,c.1990G>T,Normal function,Normal function,1.0,False
+DPYD,c.2021G>A,No function,No function,0.0,True
+DPYD,c.2161G>A,Normal function,Normal function,1.0,False
+DPYD,c.2186C>T,Normal function,Normal function,1.0,False
+DPYD,c.2194G>A (*6),Normal function,Normal function,1.0,False
+DPYD,c.2195T>G,Normal function,Normal function,1.0,False
+DPYD,c.2279C>T,Decreased function,Decreased function,0.5,True
+DPYD,c.2303C>A,Normal function,Normal function,1.0,False
+DPYD,c.2336C>A,Normal function,Normal function,1.0,False
+DPYD,c.2482G>A,Normal function,Normal function,1.0,False
+DPYD,c.2582A>G,Normal function,Normal function,1.0,False
+DPYD,c.2623A>C,Normal function,Normal function,1.0,False
+DPYD,c.2639G>T,No function,No function,0.0,True
+DPYD,c.2656C>T,Normal function,Normal function,1.0,False
+DPYD,c.2657G>A (*9B),Normal function,Normal function,1.0,False
+DPYD,c.2846A>T,Decreased function,Decreased function,0.5,True
+DPYD,c.2872A>G,No function,No function,0.0,True
+DPYD,c.2915A>G,Normal function,Normal function,1.0,False
+DPYD,c.2921A>T,Normal function,Normal function,1.0,False
+DPYD,c.2933A>G,No function,No function,0.0,True
+DPYD,c.295_298delTCAT (*7),No function,No function,0.0,True
+DPYD,c.2977C>T,Normal function,Normal function,1.0,False
+DPYD,c.2978T>G,Normal function,Normal function,1.0,False
+DPYD,c.2983G>T (*10),No function,No function,0.0,True
+DPYD,c.3049G>A,Normal function,Normal function,1.0,False
+DPYD,c.3061G>C,Normal function,Normal function,1.0,False
+DPYD,c.3067C>A,Normal function,Normal function,1.0,False
+DPYD,c.313G>A,Normal function,Normal function,1.0,False
+DPYD,c.343A>G,Normal function,Normal function,1.0,False
+DPYD,c.451A>G,Normal function,Normal function,1.0,False
+DPYD,c.46C>G,Normal function,Normal function,1.0,False
+DPYD,c.496A>G,Normal function,Normal function,1.0,False
+DPYD,c.498G>A,Normal function,Normal function,1.0,False
+DPYD,c.525G>A,Normal function,Normal function,1.0,False
+DPYD,c.557A>G,Decreased function,Decreased function,0.5,True
+DPYD,c.601A>C,No function,No function,0.0,True
+DPYD,c.61C>T,No function,No function,0.0,True
+DPYD,c.62G>A,Normal function,Normal function,1.0,False
+DPYD,c.632A>G,No function,No function,0.0,True
+DPYD,c.703C>T (*8),No function,No function,0.0,True
+DPYD,c.775A>G,Normal function,Normal function,1.0,False
+DPYD,c.85T>C (*9A),Normal function,Normal function,1.0,False
+DPYD,c.868A>G,Decreased function,Decreased function,0.5,True
+DPYD,c.929T>C,Normal function,Normal function,1.0,False
+DPYD,c.934C>T,Normal function,Normal function,1.0,False
+DPYD,c.967G>A,Normal function,Normal function,1.0,False
+G6PD,202G>A_376A>G_1264C>G,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,A,IV/Normal,IV/Normal,,False
+G6PD,A- 202A_376G,III/Deficient,III/Deficient,,False
+G6PD,A- 680T_376G,III/Deficient,III/Deficient,,False
+G6PD,A- 968C_376G,III/Deficient,III/Deficient,,False
+G6PD,Aachen,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Abeno,II/Deficient,II/Deficient,,False
+G6PD,Acrokorinthos,II/Deficient,II/Deficient,,False
+G6PD,Alhambra,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Amazonia,II/Deficient,II/Deficient,,False
+G6PD,Amiens,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Amsterdam,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Anadia,II/Deficient,II/Deficient,,False
+G6PD,Ananindeua,II/Deficient,II/Deficient,,False
+G6PD,Andalus,II/Deficient,II/Deficient,,False
+G6PD,Arakawa,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Asahi,III/Deficient,III/Deficient,,False
+G6PD,Asahikawa,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Aures,III/Deficient,III/Deficient,,False
+G6PD,Aveiro,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,B (reference),IV/Normal,IV/Normal,,False
+G6PD,Bajo Maumere,III/Deficient,III/Deficient,,False
+G6PD,Bangkok,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Bangkok Noi,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Bao Loc,II/Deficient,II/Deficient,,False
+G6PD,Bari,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Belem,II/Deficient,II/Deficient,,False
+G6PD,"Beverly Hills, Genova, Iwate, Niigata, Yamaguchi",I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Brighton,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Buenos Aires,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Cairo,II/Deficient,II/Deficient,,False
+G6PD,Calvo Mackenna,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Campinas,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,"Canton, Taiwan-Hakka, Gifu-like, Agrigento-like",II/Deficient,II/Deficient,,False
+G6PD,Cassano,II/Deficient,II/Deficient,,False
+G6PD,Chatham,II/Deficient,II/Deficient,,False
+G6PD,Chikugo,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Chinese-1,II/Deficient,II/Deficient,,False
+G6PD,Chinese-5,III/Deficient,III/Deficient,,False
+G6PD,Cincinnati,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Cleveland Corum,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Clinic,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Coimbra Shunde,II/Deficient,II/Deficient,,False
+G6PD,Cosenza,II/Deficient,II/Deficient,,False
+G6PD,Costanzo,II/Deficient,II/Deficient,,False
+G6PD,Covao do Lobo,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Crispim,II/Deficient,II/Deficient,,False
+G6PD,Dagua,Uncertain function,Uncertain,,False
+G6PD,Durham,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Farroupilha,II/Deficient,II-III/Deficient,,False
+G6PD,Figuera da Foz,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Flores,II/Deficient,II/Deficient,,False
+G6PD,Fukaya,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Fushan,II/Deficient,II/Deficient,,False
+G6PD,Gaohe,III/Deficient,III/Deficient,,False
+G6PD,Georgia,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Gidra,Uncertain function,Uncertain,,False
+G6PD,Gond,Uncertain function,Uncertain,,False
+G6PD,Guadalajara,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Guangzhou,III/Deficient,III/Deficient,,False
+G6PD,Haikou,II/Deficient,II/Deficient,,False
+G6PD,Hammersmith,III/Deficient,III/Deficient,,False
+G6PD,Harilaou,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Harima,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Hartford,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Hechi,II/Deficient,II/Deficient,,False
+G6PD,Hermoupolis,II/Deficient,II/Deficient,,False
+G6PD,Honiara,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Ierapetra,II/Deficient,II/Deficient,,False
+G6PD,Ilesha,III/Deficient,III/Deficient,,False
+G6PD,Insuli,IV/Normal,IV/Normal,,False
+G6PD,"Iowa, Walter Reed, Springfield",I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Iwatsuki,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,"Japan, Shinagawa",I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,"Kaiping, Anant, Dhon, Sapporo-like, Wosera",II/Deficient,II/Deficient,,False
+G6PD,"Kalyan-Kerala, Jamnaga, Rohini",III/Deficient,III/Deficient,,False
+G6PD,Kambos,III/Deficient,III/Deficient,,False
+G6PD,"Kamiube, Keelung",III/Deficient,III/Deficient,,False
+G6PD,Kamogawa,II/Deficient,II/Deficient,,False
+G6PD,Kawasaki,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Kozukata,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Krakow,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,La Jolla,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Lages,III/Deficient,III/Deficient,,False
+G6PD,Lagosanto,III/Deficient,III/Deficient,,False
+G6PD,Laibin,Uncertain function,Uncertain,,False
+G6PD,Lille,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Liuzhou,II/Deficient,II/Deficient,,False
+G6PD,Loma Linda,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Ludhiana,II/Deficient,II/Deficient,,False
+G6PD,Lynwood,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Madrid,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Mahidol,III/Deficient,III/Deficient,,False
+G6PD,Malaga,III/Deficient,III/Deficient,,False
+G6PD,Manhattan,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Mediterranean Haplotype,II/Deficient,II/Deficient,,False
+G6PD,"Mediterranean, Dallas, Panama, Sassari, Cagliari, Birmingham",II/Deficient,II/Deficient,,False
+G6PD,Metaponto,III/Deficient,III/Deficient,,False
+G6PD,Mexico City,III/Deficient,III/Deficient,,False
+G6PD,Miaoli,II/Deficient,II/Deficient,,False
+G6PD,"Minnesota, Marion, Gastonia, LeJeune",I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Mira d'Aire,IV/Normal,IV/Normal,,False
+G6PD,Mizushima,II/Deficient,II/Deficient,,False
+G6PD,Montalbano,III/Deficient,III/Deficient,,False
+G6PD,Montpellier,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Mt Sinai,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Munich,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Murcia Oristano,III/Deficient,III/Deficient,,False
+G6PD,Musashino,III/Deficient,III/Deficient,,False
+G6PD,Namouru,II/Deficient,II/Deficient,,False
+G6PD,Nankang,II/Deficient,II/Deficient,,False
+G6PD,Nanning,III/Deficient,III/Deficient,,False
+G6PD,Naone,II/Deficient,II/Deficient,,False
+G6PD,Nara,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,"Nashville, Anaheim, Portici",I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Neapolis,III/Deficient,III/Deficient,,False
+G6PD,Nice,III/Deficient,III/Deficient,,False
+G6PD,Nilgiri,II/Deficient,II/Deficient,,False
+G6PD,No name,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,North Dallas,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Olomouc,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Omiya,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Orissa,III/Deficient,III/Deficient,,False
+G6PD,Osaka,II/Deficient,II/Deficient,,False
+G6PD,Palestrina,III/Deficient,III/Deficient,,False
+G6PD,Papua,Uncertain function,Uncertain,,False
+G6PD,Partenope,II/Deficient,II/Deficient,,False
+G6PD,Pawnee,II/Deficient,II/Deficient,,False
+G6PD,Pedoplis-Ckaro,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Piotrkow,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Plymouth,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Praha,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Puerto Limon,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Quing Yan,III/Deficient,III/Deficient,,False
+G6PD,Radlowo,II/Deficient,II/Deficient,,False
+G6PD,Rehevot,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Rignano,III/Deficient,III/Deficient,,False
+G6PD,Riley,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Riverside,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Roubaix,II/Deficient,II/Deficient,,False
+G6PD,S. Antioco,II/Deficient,II/Deficient,,False
+G6PD,Salerno Pyrgos,III/Deficient,III/Deficient,,False
+G6PD,Santa Maria,II/Deficient,II/Deficient,,False
+G6PD,Santiago,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,"Santiago de Cuba, Morioka",I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Sao Borja,IV/Normal,IV/Normal,,False
+G6PD,"Seattle, Lodi, Modena, Ferrara II, Athens-like",III/Deficient,III/Deficient,,False
+G6PD,Seoul,II/Deficient,II/Deficient,,False
+G6PD,Serres,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Shenzen,II/Deficient,II/Deficient,,False
+G6PD,Shinshu,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Sibari,III/Deficient,III/Deficient,,False
+G6PD,Sierra Leone,III/Deficient,III/Deficient,,False
+G6PD,Sinnai,III/Deficient,III/Deficient,,False
+G6PD,Songklanagarind,II/Deficient,II/Deficient,,False
+G6PD,Split,III/Deficient,III/Deficient,,False
+G6PD,Stonybrook,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Sugao,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Sumare,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Sunderland,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Surabaya,II/Deficient,II/Deficient,,False
+G6PD,Suwalki,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Swansea,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,"Taipei, Chinese-3",II/Deficient,II/Deficient,,False
+G6PD,"Telti, Kobe",I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Tenri,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,"Tokyo, Fukushima",I/Deficient with CNSHA,I-II/Deficient with CNSHA-Deficient,,False
+G6PD,Toledo,II/Deficient,II/Deficient,,False
+G6PD,Tomah,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Tondela,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Torun,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Tsukui,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Ube Konan,III/Deficient,III/Deficient,,False
+G6PD,"Union,Maewo, Chinese-2, Kalo",II/Deficient,II/Deficient,,False
+G6PD,Urayasu,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Utrecht,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Valladolid,II/Deficient,II/Deficient,,False
+G6PD,Vancouver,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Vanua Lava,II/Deficient,II/Deficient,,False
+G6PD,"Viangchan, Jammu",II/Deficient,II/Deficient,,False
+G6PD,Villeurbanne,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Volendam,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Wayne,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,West Virginia,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Wexham,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Wisconsin,I/Deficient with CNSHA,I/Deficient with CNSHA,,False
+G6PD,Yunan,Uncertain function,Uncertain function,,False
+HLA-A,*31:01,,,,False
+HLA-B,*15:02,,,,False
+HLA-B,*57:01,,,,False
+HLA-B,*58:01,,,,False
+MT-RNR1,Reference,Normal risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.1095T>C,increased risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.1189T>C,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.1243T>C,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.1494C>T,increased risk of aminoglycoside-induced hearing loss,Conformational change to the mitochondrial 12s rRNA leading to binding of aminoglycoside antibiotics,,False
+MT-RNR1,m.1520T>C,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.1537C>T,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.1555A>G,increased risk of aminoglycoside-induced hearing loss,Conformational change to the mitochondrial 12s rRNA leading to binding of aminoglycoside antibiotics,,False
+MT-RNR1,m.1556C>T,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.663A>G,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.669T>C,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.747A>G,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.786G>A,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.807A>C,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.807A>G,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.827A>G,normal risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.839A>G,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.896A>G,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.930G>A,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.951G>A,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.960C>del,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.961T>G,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.961T>del,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.961T>del+Cn,uncertain risk of aminoglycoside-induced hearing loss,,,False
+MT-RNR1,m.988G>A,uncertain risk of aminoglycoside-induced hearing loss,,,False
+NAT2,*1,Increased function,Rapid,,False
+NAT2,*10,Uncertain function,,,False
+NAT2,*14,Decreased function,Slow,,True
+NAT2,*15,Decreased function,Slow,,True
+NAT2,*16,Decreased function,Slow,,True
+NAT2,*19,Decreased function,Slow,,True
+NAT2,*21,Uncertain function,,,False
+NAT2,*27,Uncertain function,,,False
+NAT2,*29,Decreased function,Slow,,True
+NAT2,*30,Decreased function,Slow,,True
+NAT2,*31,Decreased function,Slow,,True
+NAT2,*32,Decreased function,Slow,,True
+NAT2,*33,Decreased function,Slow,,True
+NAT2,*34,Decreased function,Slow,,True
+NAT2,*35,Decreased function,Slow,,True
+NAT2,*36,Decreased function,Slow,,True
+NAT2,*37,Decreased function,Slow,,True
+NAT2,*38,Decreased function,Slow,,True
+NAT2,*39,Decreased function,Slow,,True
+NAT2,*4,Increased function,Rapid,,False
+NAT2,*40,Decreased function,Slow,,True
+NAT2,*41,Uncertain function,,,False
+NAT2,*42,Uncertain function,,,False
+NAT2,*43,Uncertain function,,,False
+NAT2,*44,Uncertain function,,,False
+NAT2,*45,Uncertain function,,,False
+NAT2,*46,Decreased function,Slow,,True
+NAT2,*47,Decreased function,Slow,,True
+NAT2,*48,Decreased function,Slow,,True
+NAT2,*49,Decreased function,Slow,,True
+NAT2,*5,Decreased function,Slow,,True
+NAT2,*50,Decreased function,Slow,,True
+NAT2,*51,Uncertain function,,,False
+NAT2,*52,Decreased function,Slow,,True
+NAT2,*53,Decreased function,Slow,,True
+NAT2,*54,Uncertain function,,,False
+NAT2,*55,Unknown function,,,False
+NAT2,*56,Decreased function,Slow,,True
+NAT2,*57,Unknown function,,,False
+NAT2,*58,Decreased function,Slow,,True
+NAT2,*59,Decreased function,Slow,,True
+NAT2,*6,Decreased function,Slow,,True
+NAT2,*60,Unknown function,,,False
+NAT2,*61,Unknown function,,,False
+NAT2,*62,Decreased function,Slow,,True
+NAT2,*63,Decreased function,Slow,,True
+NAT2,*64,Decreased function,Slow,,True
+NAT2,*65,Unknown function,,,False
+NAT2,*66,Decreased function,Slow,,True
+NAT2,*67,Decreased function,Slow,,True
+NAT2,*68,Decreased function,Slow,,True
+NAT2,*69,Decreased function,Slow,,True
+NAT2,*7,Decreased function,Slow,,True
+NAT2,*70,Decreased function,Slow,,True
+NAT2,*71,Unknown function,,,False
+NAT2,*72,Decreased function,Slow,,True
+NAT2,*73,Decreased function,Slow,,True
+NAT2,*74,Unknown function,,,False
+NAT2,*75,Decreased function,Slow,,True
+NUDT15,*1,Normal function,,,False
+NUDT15,*10,No function,,,True
+NUDT15,*11,Uncertain function,,,False
+NUDT15,*12,Uncertain function,,,False
+NUDT15,*13,No function,,,True
+NUDT15,*14,No function,,,True
+NUDT15,*15,Uncertain function,,,False
+NUDT15,*16,Uncertain function,,,False
+NUDT15,*17,No function,,,True
+NUDT15,*18,No function,,,True
+NUDT15,*19,No function,,,True
+NUDT15,*2,No function,,,True
+NUDT15,*20,Uncertain function,,,False
+NUDT15,*21,Uncertain function,,,False
+NUDT15,*22,Uncertain function,,,False
+NUDT15,*23,Uncertain function,,,False
+NUDT15,*3,No function,,,True
+NUDT15,*4,No function,Decreased function,,True
+NUDT15,*5,Decreased function,,,True
+NUDT15,*6,No function,Decreased function,,True
+NUDT15,*7,No function,,,True
+NUDT15,*8,Decreased function,,,True
+NUDT15,*9,No function,,,True
+RYR1,Reference,Normal function,Benign,n/a,False
+RYR1,c.10042C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.10043G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.10097G>A,Normal function,Likely Benign,n/a,False
+RYR1,c.10100A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1021G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.1021G>C,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.10229C>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.10237A>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1024G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.10252A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.103T>C,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.10556C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.10616G>A,Normal function,Likely Benign,n/a,False
+RYR1,c.10747G>C,Normal function,Benign,n/a,False
+RYR1,c.10750G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.10891G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1100G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1100G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11086G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11120G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11126C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11132C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11266C>G,Normal function,Benign,n/a,False
+RYR1,c.11314C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11315G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.11416G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1144C>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11518G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11708G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.11723A>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11748T>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11798A>G,Normal function,Likely Benign,n/a,False
+RYR1,c.11813G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11947C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11953T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.11958C>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.11969G>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.119G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1201C>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1201C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1201C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.12028G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1202G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.1202G>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.12064A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1209C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12115A>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12121C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12149C>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.12242C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12310G>C,Normal function,Likely Benign,n/a,False
+RYR1,c.12355A>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12383C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12398A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12406C>A,Normal function,Likely Benign,n/a,False
+RYR1,c.12413T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12532G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12533G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12553G>A,Normal function,Likely Benign,n/a,False
+RYR1,c.12689T>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12700G>C,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.12700G>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.12848A>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.12881C>T,Normal function,Benign,n/a,False
+RYR1,c.12884C>T,Normal function,Benign,n/a,False
+RYR1,c.130C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.131G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13502C>T,Normal function,Benign,n/a,False
+RYR1,c.13505A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13513G>C,Normal function,Benign,n/a,False
+RYR1,c.13672C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13673G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13702C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13760C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1390C>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.13913G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13918A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13934G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13990T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.13994_13995delTCinsCT,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14002C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14051T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1411C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14126C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14168G>A,Normal function,Likely Benign,n/a,False
+RYR1,c.14186A>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14197T>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14201G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14209C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.14210G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.1422G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14270G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14364+1G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14387A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14422_14423delinsAA,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14424C>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14449A>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14458G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14458G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14471T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14477C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.14497C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.14509C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14510delA,Normal function,Likely Benign,n/a,False
+RYR1,c.14512C>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.14524G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14539G>C,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.1453A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14545G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.14558C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14567C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14581C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14582G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1459C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1460T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14627A>G,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.14639T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14678G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14680G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14693T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1475G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14782A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14803G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.14813T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14814C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14817C>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14818G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14825G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14879T>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.14918C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.14968A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.15059G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.15060G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.152C>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1553T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1565A>C,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.1565A>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.1589G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.1597C>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1597C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.1598G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1615T>C,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.1615T>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.1630G>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.1654C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.178G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.178G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1834G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.1840C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.1841G>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.190T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.2050G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.2122G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.212C>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.2447C>T,Normal function,Likely Benign,n/a,False
+RYR1,c.251C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.2537C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.2654G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.2797G>A,Normal function,Benign,n/a,False
+RYR1,c.2924G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.2996G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.3095G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.3127C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.3166G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.3166G>C,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.3172G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.3224G>A,Normal function,Likely Benign,n/a,False
+RYR1,c.3418C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.3527C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.3656A>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.3667G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.38T>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.4024A>G,Normal function,Benign,n/a,False
+RYR1,c.4055C>G,Normal function,Benign,n/a,False
+RYR1,c.4178A>G,Normal function,Benign,n/a,False
+RYR1,c.418G>A,Normal function,Likely Benign,n/a,False
+RYR1,c.4400A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.455C>A,Malignant Hyperthermia associated,Likely pathogenic,n/a,False
+RYR1,c.463C>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.467G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.4711A>G,Normal function,Likely Benign,n/a,False
+RYR1,c.4747C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.4763C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.4775C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.479A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.487C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.488G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.488G>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.493G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.496G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.497A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.4999C>T,Normal function,Benign,n/a,False
+RYR1,c.5024T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.5033A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.5036G>A,Normal function,Likely Benign,n/a,False
+RYR1,c.5132A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.5183C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.5186T>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.51_53del,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.526G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.528G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.529C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.5317C>T,Normal function,Benign,n/a,False
+RYR1,c.533A>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.533A>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.5341T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.5360C>T,Normal function,Benign,n/a,False
+RYR1,c.5440A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.5441T>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.5890C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6037A>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6178G>T,Normal function,Benign,n/a,False
+RYR1,c.625G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6302T>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6304G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6349G>C,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.6377G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6387C>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.6388G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.641C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6478G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6487C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.6488G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.6488G>C,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.6488G>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.6502G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.652G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6544A>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6548G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6599C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.6612C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6617C>G,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.6617C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.6628G>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.6635T>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6640G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6670C>T,Normal function,Likely Benign,n/a,False
+RYR1,c.6671G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6710G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6742C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6743G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6757C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.677T>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.680A>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6838G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.6847A>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.6961A>G,Normal function,Benign,n/a,False
+RYR1,c.7007G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7018T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7025A>G,Normal function,Likely Benign,n/a,False
+RYR1,c.7032G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7035C>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7036G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7042_7044delGAG,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7043A>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7048G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7060G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7063C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7073T>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7075C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7076G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7084G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7085A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7089C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7090T>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7097C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7099G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7112A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7123G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7123G>C,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7124G>C,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7199A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7210G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7282G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7291G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7291G>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7292A>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7300G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7304G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7304G>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7307G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7310C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7317G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7354C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7355G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7355G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7358T>C,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7360C>T,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7361G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7372C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7373G>A,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7373G>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7385C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.742G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.742G>C,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.7487C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7522C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7522C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7523G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.7528T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7625G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7760A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7771C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7771C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7777C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7778G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7787C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7816T>A,Normal function,Likely Benign,n/a,False
+RYR1,c.7879G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.7879G>C,Malignant Hyperthermia associated,Pathogenic,n/a,False
+RYR1,c.8005G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8026C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.8054C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8188G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8189A>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.8198G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8290G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8327C>T,Normal function,Likely Benign,n/a,False
+RYR1,c.8360C>G,Normal function,Benign,n/a,False
+RYR1,c.8518C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8527T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8600T>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8638G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8654C>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8729C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.8926C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9152G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9268G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9310G>A,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.9353C>T,Normal function,Benign,n/a,False
+RYR1,c.9356G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.946C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.947G>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9499C>T,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9635A>G,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9649T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9652G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9676G>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9758T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9797T>C,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.97A>G,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.982C>T,Malignant Hyperthermia associated,Likely Pathogenic,n/a,False
+RYR1,c.9848G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9850T>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.9868G>A,Uncertain function,Variant of uncertain significance,n/a,False
+RYR1,c.992_994dup,Uncertain function,Variant of uncertain significance,n/a,False
+SLCO1B1,*1,Normal function,,,False
+SLCO1B1,*10,Uncertain function,,,False
+SLCO1B1,*11,Uncertain function,,,False
+SLCO1B1,*14,Increased function,Increased function,,False
+SLCO1B1,*15,No function,Decreased function,,True
+SLCO1B1,*16,Uncertain function,,,False
+SLCO1B1,*19,Uncertain function,,,False
+SLCO1B1,*2,Uncertain function,,,False
+SLCO1B1,*20,Increased function,Increased function,,False
+SLCO1B1,*23,No function,Decreased function,,True
+SLCO1B1,*24,Uncertain function,,,False
+SLCO1B1,*25,Uncertain function,,,False
+SLCO1B1,*26,Uncertain function,,,False
+SLCO1B1,*27,Uncertain function,,,False
+SLCO1B1,*28,Uncertain function,,,False
+SLCO1B1,*29,Uncertain function,,,False
+SLCO1B1,*30,Uncertain function,,,False
+SLCO1B1,*31,No function,Decreased function,,True
+SLCO1B1,*32,Uncertain function,,,False
+SLCO1B1,*33,Uncertain function,,,False
+SLCO1B1,*34,Uncertain function,,,False
+SLCO1B1,*36,Uncertain function,,,False
+SLCO1B1,*37,Normal function,,,False
+SLCO1B1,*39,No function,,,True
+SLCO1B1,*4,Uncertain function,,,False
+SLCO1B1,*40,Uncertain function,,,False
+SLCO1B1,*41,No function,,,True
+SLCO1B1,*42,Uncertain function,,,False
+SLCO1B1,*43,Unknown function,,,False
+SLCO1B1,*44,Unknown function,,,False
+SLCO1B1,*45,No function,,,True
+SLCO1B1,*47,No function,,,True
+SLCO1B1,*48,No function,,,True
+SLCO1B1,*49,No function,,,True
+SLCO1B1,*5,No function,,,True
+SLCO1B1,*50,,,,False
+SLCO1B1,*51,,,,False
+SLCO1B1,*52,,,,False
+SLCO1B1,*53,,,,False
+SLCO1B1,*54,,,,False
+SLCO1B1,*55,,,,False
+SLCO1B1,*56,,,,False
+SLCO1B1,*57,,,,False
+SLCO1B1,*58,,,,False
+SLCO1B1,*6,Uncertain function,,,False
+SLCO1B1,*8,Uncertain function,,,False
+SLCO1B1,*9,No function,Decreased function,,True
+TPMT,*1,Normal function,,,False
+TPMT,*10,No function,,,True
+TPMT,*11,No function,,,True
+TPMT,*12,Uncertain function,,,False
+TPMT,*13,No function,,,True
+TPMT,*14,No function,,,True
+TPMT,*15,No function,,,True
+TPMT,*16,No function,,,True
+TPMT,*17,No function,,,True
+TPMT,*18,No function,,,True
+TPMT,*19,Uncertain function,,,False
+TPMT,*2,No function,,,True
+TPMT,*20,No function,,,True
+TPMT,*21,No function,,,True
+TPMT,*22,No function,,,True
+TPMT,*23,No function,,,True
+TPMT,*24,Uncertain function,,,False
+TPMT,*25,No function,,,True
+TPMT,*26,No function,,,True
+TPMT,*27,No function,,,True
+TPMT,*28,No function,,,True
+TPMT,*29,No function,,,True
+TPMT,*30,Uncertain function,,,False
+TPMT,*31,No function,,,True
+TPMT,*32,Uncertain function,,,False
+TPMT,*33,No function,,,True
+TPMT,*34,No function,,,True
+TPMT,*35,Unknown function,,,False
+TPMT,*36,Unknown function,,,False
+TPMT,*37,No function,,,True
+TPMT,*38,No function,,,True
+TPMT,*39,No function,,,True
+TPMT,*3A,No function,,,True
+TPMT,*3B,No function,,,True
+TPMT,*3C,No function,,,True
+TPMT,*4,No function,,,True
+TPMT,*40,Uncertain function,,,False
+TPMT,*41,No function,,,True
+TPMT,*42,No function,,,True
+TPMT,*43,No function,,,True
+TPMT,*44,No function,,,True
+TPMT,*45,No function,,,True
+TPMT,*46,No function,,,True
+TPMT,*47,No function,,,True
+TPMT,*5,No function,,,True
+TPMT,*6,No function,,,True
+TPMT,*7,No function,,,True
+TPMT,*8,Decreased function,,,True
+TPMT,*9,Uncertain function,,,False
+UGT1A1,*1,Normal function,,,False
+UGT1A1,*27,Decreased function,,,True
+UGT1A1,*28,Decreased function,,,True
+UGT1A1,*36,Increased function,,,False
+UGT1A1,*37,Decreased function,,,True
+UGT1A1,*6,Decreased function,,,True
+UGT1A1,*80,Unknown function,,,False
+UGT1A1,*80+*28,Decreased function,,,True
+UGT1A1,*80+*37,Decreased function,,,True
+VKORC1,rs9923231 reference (C),,,,False
+VKORC1,rs9923231 variant (T),,,,False

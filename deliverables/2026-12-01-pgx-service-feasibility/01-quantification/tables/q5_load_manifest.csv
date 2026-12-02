@@ -1,0 +1,24 @@
+key,path,bytes,sha256,clinpgx_created,physical_lines,header_fields,csv_records,pandas_rows,field_count_mismatch,records_with_embedded_newline,duplicate_full_rows,empty_columns,primary_key,pk_duplicates
+summary_annotations,work/clinpgx/summaryAnnotations/summary_annotations.tsv,841281.0,4269c6904ff03939f752784821b180b3eb2337073b09bebc433450a40321d5c1,2026-11-05,5193.0,15.0,5192.0,5192.0,0.0,0.0,0.0,,Summary Annotation ID,0.0
+summary_ann_alleles,work/clinpgx/summaryAnnotations/summary_ann_alleles.tsv,5572463.0,b33104960eec8d3bf0103732991d48d78a493a17ee36f6cd7a5b0cf0d41ae544,2026-11-05,16123.0,4.0,16122.0,16122.0,0.0,0.0,0.0,,Summary Annotation ID+Genotype/Allele,0.0
+summary_ann_evidence,work/clinpgx/summaryAnnotations/summary_ann_evidence.tsv,4038759.0,556be139c627c9ec37cf44989d014a6840c947de7f93dc52079790d54a33cc60,2026-11-05,15543.0,7.0,15542.0,15542.0,0.0,0.0,0.0,,Summary Annotation ID+Evidence ID,0.0
+clinical_variants,work/clinpgx/clinicalVariants/clinicalVariants.tsv,360649.0,60aa39ff8753b6e84cb28c3024fedb4557d008607da68b284801f4aa077db83d,2026-11-05,5193.0,6.0,5192.0,5192.0,0.0,0.0,21.0,,,
+variants,work/clinpgx/variants/variants.tsv,3667507.0,f2dcc507268936f45ab59b78c3eeb79704f9f9a86de16d8f1cda701bf173d10b,2026-11-05,7707.0,11.0,7706.0,7706.0,0.0,0.0,0.0,,Variant ID,0.0
+genes,work/clinpgx/genes/genes.tsv,11098684.0,399ce97196ef461759c4510cdab626b908be4d2dcdc8a6822e1eb2d0725d2264,2026-11-05,25042.0,17.0,25041.0,25041.0,0.0,0.0,0.0,,PharmGKB Accession Id,0.0
+drugs,work/clinpgx/drugs/drugs.tsv,2246448.0,9a2821fd657cd8fb3d314589a57e31b2c5f6fadc44fef1dbe0565fe3f606789c,2026-11-05,3771.0,26.0,3770.0,3770.0,0.0,0.0,0.0,,PharmGKB Accession Id,0.0
+chemicals,work/clinpgx/chemicals/chemicals.tsv,2720745.0,5707b400c0934a4306adfd0ec0e69f15fa729a2a80a21a675cc0aba634da07ea,2026-11-05,5330.0,26.0,5329.0,5329.0,0.0,0.0,0.0,,PharmGKB Accession Id,0.0
+var_drug_ann,work/clinpgx/variantAnnotations/var_drug_ann.tsv,7174196.0,0590b8319065040b0b78258f0d39ae960b628e2fcf2503f3e1f68072c28073a3,2026-11-05,13058.0,22.0,13057.0,13057.0,0.0,0.0,0.0,,Variant Annotation ID,0.0
+var_pheno_ann,work/clinpgx/variantAnnotations/var_pheno_ann.tsv,8862440.0,23b036758885eabddade5f231920041d86ad98bf8b280b00e8b6e13750ba2e58,2026-11-05,14580.0,25.0,14579.0,14579.0,0.0,0.0,0.0,,Variant Annotation ID,0.0
+var_fa_ann,work/clinpgx/variantAnnotations/var_fa_ann.tsv,1133754.0,77ab29da425c6bcfa9f2efff6bfc88ee7ed04c2426c217e7d266f632b6125377,2026-11-05,2199.0,23.0,2198.0,2198.0,0.0,0.0,0.0,,Variant Annotation ID,0.0
+study_parameters,work/clinpgx/variantAnnotations/study_parameters.tsv,5631056.0,46bc3ef11e3bbb178d74ce7715910c8cbf2b1522191b3bfe25b1ca13bf8ea652,2026-11-05,36134.0,17.0,36133.0,36133.0,0.0,0.0,0.0,,Study Parameters ID,0.0
+drug_labels,work/clinpgx/drugLabels/drugLabels.tsv,219314.0,a05b504baea5a808d51d268d372f6632586aadf750d3653dd6e95f64259744d8,2026-11-05,1448.0,15.0,1447.0,1447.0,0.0,0.0,0.0,,PharmGKB ID,0.0
+drug_labels_by_gene,work/clinpgx/drugLabels/drugLabels.byGene.tsv,167835.0,a94b213a5bf4cd038201623b1885b9896907af9b99cc023c6ba1bb7e9121ed4c,2026-11-05,241.0,4.0,240.0,240.0,0.0,0.0,0.0,,Gene ID,0.0
+cpic_genes_drugs,work/clinpgx/cpic-genes-drugs.tsv,27168.0,60df71b2bbc0daa1c89ed3c09d366b30475ae3561fc7f3e43f933e20263d3dcb,,320.0,7.0,319.0,319.0,0.0,0.0,0.0,,Drug+Gene,0.0
+phenotypes,work/clinpgx/phenotypes/phenotypes.tsv,856289.0,3c952e1f189d43c02d4bce6300c99bc20302313e501f09e3002d90bf46725de8,2026-11-05,1623.0,5.0,1622.0,1622.0,0.0,0.0,0.0,,PharmGKB Accession Id,0.0
+relationships,work/clinpgx/relationships/relationships.tsv,31437153.0,2ee391aaca8cb5a2813e40dfd0a10cc8d410fa6172169e95be5a22c6285fcc1d,2026-11-05,258084.0,11.0,258083.0,258083.0,0.0,0.0,0.0,PK,Entity1_id+Entity2_id,0.0
+pharmcat_positions_vcf,PharmCAT/pharmcat_positions.vcf,64934.0,63f49b9004b6a5ca921deebe8ec59f8e45f6990543e07b7890c0d6201f5e69fc,,1248.0,10.0,1226.0,1226.0,,,,,,
+pharmcat_regions_bed,PharmCAT/pharmcat_regions.bed,756.0,9755c524125481c6140e9996e9569b8fb01544322ee704e854f2f7c6eaf4e14a,,23.0,,23.0,23.0,,,,,,
+pharmcat_genes_drugs_md,PharmCAT/docs/Genes-Drugs.md,15740.0,9cdf48327c8ec2d83fde350180c975ccc3b464305c2f8e597cebe455f1ff992d,,269.0,,,,,,,,,
+pharmcat_phenotypes_tsv,PharmCAT/docs/phenotypes.tsv,12499.0,b19be3b7e89d7204d17f37e3055ae320cc269207d01c62547999409957341b13,,26.0,5.0,25.0,25.0,23.0,0.0,0.0,DPWG Phenotypes,Gene,0.0
+guideline_annotations_json,work/clinpgx/guidelineAnnotations.json/PA*.json,,,2026-11-05,,,219.0,219.0,,,,,,
+pharmcat_allele_definitions,PharmCAT/src/main/resources/org/pharmgkb/pharmcat/definition/alleles,,,2026-07-13-11-40,,,22.0,22.0,,,,,,

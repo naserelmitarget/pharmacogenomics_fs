@@ -1,0 +1,27 @@
+order	kind	disease_group	pattern	tag	note
+10	adr	Adverse drug reaction (outcome term)	^(drug toxicity|adverse events|drug hypersensitivity|hypersensitivity|overdose|death|drug interaction with drug)$	[guess]	generic toxicity terms
+11	adr	Adverse drug reaction (outcome term)	stevens-johnson|toxic epidermal necrolysis|eosinophilia and systemic symptoms|severe cutaneous adverse|exanthema|urticaria|angioedema|anaphylaxis|pruritus|erythema|hand-foot|alopecia	[guess]	cutaneous/hypersensitivity ADR
+12	adr	Adverse drug reaction (outcome term)	toxic liver disease|drug-induced liver injury|hepatotoxic|liver failure, acute|veno-occlusive	[guess]	hepatic ADR
+13	adr	Adverse drug reaction (outcome term)	^neutropenia$|febrile neutropenia|leukopenia|thrombocytopenia|agranulocytosis|myelosuppression|pancytopenia|lymphopenia|hemolysis|hemolytic anemia|methemoglobinemia|hemorrhage|over-anticoagulation	[guess]	haematological ADR (Heparin-induced thrombocytopenia included)
+14	adr	Adverse drug reaction (outcome term)	ototoxicity|nephrotoxicity|cardiotoxicity|neurotoxicity|gastrointestinal toxicity|mucositis|osteonecrosis|statin-related myopathy|myalgia|rhabdomyolysis|myopathy|pneumonitis	[guess]	organ toxicity ADR
+15	adr	Adverse drug reaction (outcome term)	acquired long qt|torsades|shortened qt|^bradycardia$|^tachycardia$|hypotensive|^edema$|aspirin-induced asthma|^cough$	[guess]	cardiovascular/respiratory ADR; congenital Long QT is NOT here
+16	adr	Adverse drug reaction (outcome term)	^nausea$|^vomiting$|postoperative nausea|^diarrhea$|^constipation$|dry mouth|weight gain|somnolence|sedation|cns depression|^dizziness$|^asthenia$|^fatigue$|tardive dyskinesia|^delirium$|hallucinations|urinary retention|hyperprolactinemia|^hyperglycemia$|^hypoglycemia$|^hyponatremia$|respiratory insufficiency|hypoventilation|^apnea$|neonatal abstinence|physiological sexual disorder|amplification of sexual|^tremor$|dysphoria|psychomotor agitation|^agitation$|memory impairment|diminished ability to concentrate|substance withdrawal syndrome|hyperbilirubinemia	[guess]	symptom-level ADR
+17	adr	Adverse drug reaction (outcome term)	malignant hyperthermia|butyrylcholinesterase deficiency	[guess]	anaesthesia-triggered pharmacogenetic reactions
+20	outcome	Treatment outcome / measure (not a disease)	overall survival|progression-free survival|^recurrence$|residual neoplasm|sustained virological response|drug resistance|^discontinuation$|dose reduction|platelet reactivity|therapeutic inr|therapeutic range|bone density|major adverse cardiac events	[guess]	outcome measures, not an indication
+30	indication	Transplantation	transplant|graft|allograft|transplant rejection	[med]	before oncology/renal so Kidney Transplantation lands here
+31	indication	Oncology	neoplasm|carcinoma|cancer|leukemia|lymphoma|sarcoma|myeloma|tumor|glioma|mesothelioma|medulloblastoma|myeloproliferative|adenocarcinoma	[med]
+32	indication	Substance use	opioid-related|heroin|tobacco|alcohol|cocaine|methamphetamine|marijuana|substance-related|smoking	[med]
+33	indication	Pain and anaesthesia	pain|anesthe|anaesthe|tonsillectomy|hyperalgesia|arthralgia|headache disorders	[guess]	before neurology so Neuropathic pain lands here
+34	indication	Psychiatry	depress|schizo|bipolar|psychotic|anxiety|mental disorders|obsessive|panic|mood disorder|attention deficit|autis|suicid|cognitive disorder	[med]
+35	indication	Neurology	epilep|seizure|migraine|cluster headache|parkinson|alzheimer|dementia|multiple sclerosis|neuromyelitis|myasthenia|amyotrophic|lewy body|narcolepsy|sleep|insomnia|peripheral nervous|brain diseases|dystonia	[med]
+36	indication	Cardiovascular (incl. lipids and thrombosis)	hypertens|coronary|myocardial|heart|cardiac|atrial|stroke|thrombo|embol|arterioscler|vascular|angina|cardiomyopath|long qt|qt syndrome|cerebrovascular|ischemic attack|ventricular|cholesterol|lipid|triglycerid|dyslipid|hyperlipoprotein	[med]	includes lipids because statins (C10) are cardiovascular in ATC
+37	indication	Infectious disease	hiv|hepatitis|tuberculosis|malaria|infect|helicobacter|leprosy|immunodeficiency syndrome	[med]
+38	indication	Immunology/inflammatory/rheumatology	rheumatoid|arthritis|psoria|crohn|colitis|inflammatory bowel|lupus|spondylitis|vasculitis|inflammation|dermatitis|graves|eosinophilic esophagitis	[med]
+39	indication	Respiratory	asthma|chronic obstructive|cystic fibrosis|pulmonary fibrosis	[guess]	Cystic Fibrosis placed here (multi-organ monogenic disease)
+40	indication	Metabolic/endocrine	diabet|obesity|metabolic syndrome|osteopor|menopause|polycystic ovary|turner|fabry|gout|protein deficiency|lead poisoning	[guess]
+41	indication	Haematology	anemia|thalass|sickle|hemoglobinuria|hematologic disorder	[guess]
+42	indication	Gastroenterology/hepatology	gastroesophageal|peptic ulcer|irritable bowel|liver cirrhosis|pancreatitis|dyspepsia|esophagitis|^ulcer$|gastrectomy	[guess]
+43	indication	Renal/urology	kidney|renal|nephro|proteinuria|cystitis|glomerulonephritis|fanconi|erectile|nephrolithiasis	[guess]
+44	indication	Ophthalmology/ENT	macular|glaucoma|retinal|choroidal|deafness|hearing loss	[guess]	Hearing Loss may be aminoglycoside ADR; left as ENT
+45	indication	Reproductive/obstetric	pregnan|infertil|premature birth|abortion|amenorrhea|ovarian hyperstimulation	[guess]
+46	indication	Musculoskeletal/other	myotonic|myotonia|muscular|osteitis|fractures|bone diseases|congenital|facial skeleton|temporomandibular	[guess]

@@ -1,0 +1,39 @@
+atc_prefix	disease_group	tag	note
+A	Gastroenterology/hepatology	[guess]	default for A when no longer prefix matches
+A10	Metabolic/endocrine	[med]	drugs used in diabetes
+A11	Metabolic/endocrine	[guess]	vitamins
+A12	Metabolic/endocrine	[guess]	mineral supplements
+A16	Metabolic/endocrine	[guess]	other alimentary/metabolism (incl. enzyme replacement)
+A14	Metabolic/endocrine	[guess]	anabolic agents
+B	Haematology	[med]	default for B
+B01	Cardiovascular (incl. lipids and thrombosis)	[med]	antithrombotic agents
+C	Cardiovascular (incl. lipids and thrombosis)	[high]	default for C, includes C10 lipid modifying agents
+D	Dermatology	[med]	default for D
+G	Reproductive/obstetric	[guess]	default for G (sex hormones)
+G04	Renal/urology	[med]	urologicals
+H	Metabolic/endocrine	[med]	systemic hormonal preparations
+H02	Immunology/inflammatory/rheumatology	[guess]	corticosteroids for systemic use
+J	Infectious disease	[high]	antiinfectives
+L	Oncology	[guess]	default for L
+L01	Oncology	[high]	antineoplastic agents
+L02	Oncology	[high]	endocrine therapy
+L03	Immunology/inflammatory/rheumatology	[guess]	immunostimulants (also used in oncology and hepatitis)
+L04	Immunology/inflammatory/rheumatology	[guess]	immunosuppressants (also transplantation; phenotype text decides when present)
+M	Immunology/inflammatory/rheumatology	[guess]	default for M
+M01	Pain and anaesthesia	[guess]	antiinflammatory and antirheumatic products (NSAIDs)
+M03	Pain and anaesthesia	[guess]	muscle relaxants (incl. succinylcholine)
+M04	Metabolic/endocrine	[guess]	antigout preparations
+M05	Musculoskeletal/other	[guess]	drugs for treatment of bone diseases
+N	Neurology	[guess]	default for N
+N01	Pain and anaesthesia	[high]	anesthetics
+N02	Pain and anaesthesia	[high]	analgesics
+N03	Neurology	[high]	antiepileptics
+N04	Neurology	[high]	anti-parkinson drugs
+N05	Psychiatry	[med]	psycholeptics
+N06	Psychiatry	[med]	psychoanaleptics (N06D anti-dementia overrides below)
+N06D	Neurology	[med]	anti-dementia drugs
+N07B	Substance use	[med]	drugs used in addictive disorders
+P	Infectious disease	[med]	antiparasitic
+R	Respiratory	[med]	respiratory system
+S	Ophthalmology/ENT	[med]	sensory organs
+V	Other/various	[guess]	various

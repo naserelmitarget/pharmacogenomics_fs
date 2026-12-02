@@ -1,0 +1,7 @@
+check,value
+SA rows,5192
+clinicalVariants rows,5192
+rows matched on all 6 fields (multiset),5192
+rows matched ignoring phenotype field,5192
+phenotype-vs-ATC: SA-drug rows with both group sources,4756
+phenotype-vs-ATC: of which at least one group agrees,3965

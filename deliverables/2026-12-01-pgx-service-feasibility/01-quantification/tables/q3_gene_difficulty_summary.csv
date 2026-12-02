@@ -1,0 +1,5 @@
+difficulty_class,n_genes,n_genes_with_L1A_1B,sa_gene_drug_pairs_all,sa_gene_drug_pairs_L1A-2B,cpic_pairs_all,cpic_pairs_A_B,fda_pairs_required_recommended_actionable,  of which Cancer Genome label,L1A_1B_variants,L1A_1B_haplotypes
+A_simple_snv_indel,1180,19,3392,117,248,68,346,171,121,87
+B_special_caller,27,6,281,58,60,29,43,0,2,76
+C_nongermline_or_other,37,1,14,7,11,11,46,40,3,0
+TOTAL (distinct),1244,26,3687,182,319,108,435,211,126,163

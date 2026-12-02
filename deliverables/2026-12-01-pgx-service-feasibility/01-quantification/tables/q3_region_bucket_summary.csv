@@ -1,0 +1,8 @@
+bucket,n_positions,share
+coding/splice,917,0.748
+near-exon intronic (9-50 bp),3,0.002
+UTR,2,0.002
+deep intronic (>50 bp),5,0.004
+non-coding transcript,0,0.0
+upstream/downstream/intergenic,5,0.004
+unresolved (in gene body),294,0.24

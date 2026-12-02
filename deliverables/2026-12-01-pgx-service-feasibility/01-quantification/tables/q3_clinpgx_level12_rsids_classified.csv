@@ -1,0 +1,155 @@
+rsid,gene,best_level,region_class,abs_offset,in_pharmcat_vcf,bucket
+rs1042713,ADRB2,2A,coding,0.0,False,coding/splice
+rs1051266,SLC19A1,2A,coding,0.0,False,coding/splice
+rs10929302,UGT1A1,2A,intronic_deep,9898.0,False,deep intronic (>50 bp)
+rs111888148,RYR1,1A,coding,0.0,True,coding/splice
+rs112563513,RYR1,1A,coding,0.0,True,coding/splice
+rs1127354,ITPA,2B,intronic_deep,789.0,False,deep intronic (>50 bp)
+rs11322783,IFNL4,1B,intragenic_unresolved,,False,unresolved (in gene body)
+rs113993958,CFTR,1A,coding,0.0,True,coding/splice
+rs113993960,CFTR,1A,coding,0.0,False,coding/splice
+rs115232898,DPYD,1A,coding,0.0,True,coding/splice
+rs115545701,CFTR,1A,coding,0.0,True,coding/splice
+rs116855232,NUDT15,1A,coding,0.0,True,coding/splice
+rs118192122,RYR1,1A,coding,0.0,True,coding/splice
+rs118192124,RYR1,1A,coding,0.0,True,coding/splice
+rs118192161,RYR1,1A,coding,0.0,True,coding/splice
+rs118192162,RYR1,1A,coding,0.0,True,coding/splice
+rs118192163,RYR1,1A,coding,0.0,True,coding/splice
+rs118192168,RYR1,1A,coding,0.0,True,coding/splice
+rs118192172,RYR1,1A,coding,0.0,True,coding/splice
+rs118192175,RYR1,1A,coding,0.0,True,coding/splice
+rs118192176,RYR1,1A,coding,0.0,True,coding/splice
+rs118192177,RYR1,1A,coding,0.0,True,coding/splice
+rs118192178,RYR1,1A,coding,0.0,True,coding/splice
+rs11881222,IFNL3,2A,intronic_deep,126.0,False,deep intronic (>50 bp)
+rs11971167,CFTR,1A,coding,0.0,True,coding/splice
+rs121434568,EGFR,1A,coding,0.0,False,coding/splice
+rs121434569,EGFR,2B,coding,0.0,False,coding/splice
+rs121908751,CFTR,1A,coding,0.0,False,coding/splice
+rs121908752,CFTR,1A,coding,0.0,True,coding/splice
+rs121908753,CFTR,1A,coding,0.0,True,coding/splice
+rs121908755,CFTR,1A,coding,0.0,True,coding/splice
+rs121908757,CFTR,1A,coding,0.0,True,coding/splice
+rs121909005,CFTR,1A,coding,0.0,True,coding/splice
+rs121909013,CFTR,1A,coding,0.0,True,coding/splice
+rs121909020,CFTR,1A,coding,0.0,True,coding/splice
+rs121909041,CFTR,1A,coding,0.0,True,coding/splice
+rs121918592,RYR1,1A,coding,0.0,True,coding/splice
+rs121918593,RYR1,1A,coding,0.0,True,coding/splice
+rs121918594,RYR1,1A,coding,0.0,True,coding/splice
+rs121918595,RYR1,1A,coding,0.0,True,coding/splice
+rs121918596,RYR1,1A,coding,0.0,True,coding/splice
+rs12777823,,1A,outside_gene_body_unresolved,,True,upstream/downstream/intergenic
+rs12979860,IFNL3,1B,intronic_deep,152.0,True,deep intronic (>50 bp)
+rs141033578,CFTR,1A,coding,0.0,True,coding/splice
+rs148994843,DPYD,1A,coding,0.0,True,coding/splice
+rs150212784,CFTR,1A,coding,0.0,True,coding/splice
+rs16969968,CHRNA5,2B,coding,0.0,False,coding/splice
+rs17376848,DPYD,1A,coding,0.0,True,coding/splice
+rs1799752,ACE,2A,intronic_deep,119.0,False,deep intronic (>50 bp)
+rs1799963,F2,2B,utr3,0.0,True,UTR
+rs1800076,CFTR,1A,coding,0.0,True,coding/splice
+rs1800100,CFTR,1A,coding,0.0,True,coding/splice
+rs1800111,CFTR,1A,coding,0.0,True,coding/splice
+rs1800559,CACNA1S,1A,coding,0.0,True,coding/splice
+rs1800629,TNF,2B,upstream_flank,0.0,False,upstream/downstream/intergenic
+rs1801086,RYR1,1A,coding,0.0,True,coding/splice
+rs1801133,MTHFR,2A,coding,0.0,False,coding/splice
+rs1801158,DPYD,1A,coding,0.0,True,coding/splice
+rs1801159,DPYD,1A,coding,0.0,True,coding/splice
+rs1801160,DPYD,1A,coding,0.0,True,coding/splice
+rs1801265,DPYD,1A,coding,0.0,True,coding/splice
+rs1801266,DPYD,1A,coding,0.0,True,coding/splice
+rs1801268,DPYD,1A,coding,0.0,True,coding/splice
+rs186045772,CFTR,1A,coding,0.0,True,coding/splice
+rs186089140,CFTR,1A,coding,0.0,True,coding/splice
+rs193922525,CFTR,1A,coding,0.0,True,coding/splice
+rs193922747,RYR1,1A,coding,0.0,True,coding/splice
+rs193922748,RYR1,1A,coding,0.0,True,coding/splice
+rs193922753,RYR1,1A,coding,0.0,True,coding/splice
+rs193922762,RYR1,1A,coding,0.0,True,coding/splice
+rs193922764,RYR1,1A,coding,0.0,True,coding/splice
+rs193922768,RYR1,1A,coding,0.0,True,coding/splice
+rs193922770,RYR1,1A,coding,0.0,True,coding/splice
+rs193922772,RYR1,1A,coding,0.0,True,coding/splice
+rs193922802,RYR1,1A,coding,0.0,True,coding/splice
+rs193922803,RYR1,1A,coding,0.0,True,coding/splice
+rs193922807,RYR1,1A,coding,0.0,True,coding/splice
+rs193922809,RYR1,1A,coding,0.0,True,coding/splice
+rs193922816,RYR1,1A,coding,0.0,True,coding/splice
+rs193922818,RYR1,1A,coding,0.0,True,coding/splice
+rs193922832,RYR1,1A,coding,0.0,True,coding/splice
+rs193922843,RYR1,1A,coding,0.0,True,coding/splice
+rs193922876,RYR1,1A,coding,0.0,True,coding/splice
+rs193922878,RYR1,1A,coding,0.0,True,coding/splice
+rs202179988,CFTR,1A,coding,0.0,True,coding/splice
+rs2108622,CYP4F2,1A,coding,0.0,True,coding/splice
+rs2231142,ABCG2,1A,coding,0.0,True,coding/splice
+rs2242480,CYP3A4,2A,intronic_near_exon,12.0,False,near-exon intronic (9-50 bp)
+rs2297595,DPYD,1A,coding,0.0,True,coding/splice
+rs2359612,VKORC1,1B,intronic_deep,308.0,False,deep intronic (>50 bp)
+rs25487,XRCC1,2B,coding,0.0,False,coding/splice
+rs267606617,MT-RNR1,1A,outside_gene_body_unresolved,,False,upstream/downstream/intergenic
+rs267606618,MT-RNR1,1A,outside_gene_body_unresolved,,False,upstream/downstream/intergenic
+rs267606619,MT-RNR1,1A,outside_gene_body_unresolved,,False,upstream/downstream/intergenic
+rs267606723,CFTR,1A,coding,0.0,True,coding/splice
+rs28399499,CYP2B6,2A,coding,0.0,True,coding/splice
+rs2884737,VKORC1,2A,intronic_deep,324.0,False,deep intronic (>50 bp)
+rs28933396,RYR1,1A,coding,0.0,True,coding/splice
+rs28933397,RYR1,1A,coding,0.0,True,coding/splice
+rs35516286,CFTR,1A,coding,0.0,True,coding/splice
+rs36210737,CFTR,1A,coding,0.0,False,coding/splice
+rs368505753,CFTR,1A,coding,0.0,True,coding/splice
+rs3745274,CYP2B6,1A,coding,0.0,True,coding/splice
+rs3812718,SCN1A,2B,intronic_deep,91.0,False,deep intronic (>50 bp)
+rs3918290,DPYD,1A,splice_canonical,1.0,True,coding/splice
+rs396991,FCGR3A,2B,coding,0.0,False,coding/splice
+rs397508256,CFTR,1A,coding,0.0,True,coding/splice
+rs397508288,CFTR,1A,coding,0.0,True,coding/splice
+rs397508442,CFTR,1A,coding,0.0,True,coding/splice
+rs397508513,CFTR,1A,coding,0.0,True,coding/splice
+rs397508537,CFTR,1A,coding,0.0,True,coding/splice
+rs397508572,CFTR,1A,coding,0.0,True,coding/splice
+rs397508573,CFTR,1A,coding,0.0,True,coding/splice
+rs397508602,CFTR,1A,coding,0.0,True,coding/splice
+rs397508759,CFTR,1A,coding,0.0,True,coding/splice
+rs4149056,SLCO1B1,1A,coding,0.0,True,coding/splice
+rs4646437,CYP3A4,2A,intronic_deep,205.0,False,deep intronic (>50 bp)
+rs4673993,ATIC,2B,intronic_deep,675.0,False,deep intronic (>50 bp)
+rs4961,ADD1,2B,coding,0.0,False,coding/splice
+rs55886062,DPYD,1A,coding,0.0,True,coding/splice
+rs56005131,DPYD,1A,coding,0.0,True,coding/splice
+rs56038477,DPYD,1A,coding,0.0,True,coding/splice
+rs59086055,DPYD,1A,coding,0.0,True,coding/splice
+rs6025,F5,2B,coding,0.0,True,coding/splice
+rs61742245,VKORC1,2A,coding,0.0,False,coding/splice
+rs671,ALDH2,2B,coding,0.0,False,coding/splice
+rs67376798,DPYD,1A,coding,0.0,True,coding/splice
+rs71647871,CES1,2B,coding,0.0,False,coding/splice
+rs72549303,DPYD,1A,coding,0.0,True,coding/splice
+rs72549306,DPYD,1A,coding,0.0,True,coding/splice
+rs72549309,DPYD,1A,coding,0.0,True,coding/splice
+rs7270101,ITPA,2B,intronic_deep,738.0,False,deep intronic (>50 bp)
+rs7294,VKORC1,1B,utr3,0.0,False,UTR
+rs7412,APOE,2B,coding,0.0,False,coding/splice
+rs74503330,CFTR,1A,coding,0.0,True,coding/splice
+rs74551128,CFTR,1A,coding,0.0,True,coding/splice
+rs75017182,DPYD,1A,intronic_deep,5923.0,True,deep intronic (>50 bp)
+rs75039782,CFTR,1A,intronic_deep,12191.0,True,deep intronic (>50 bp)
+rs75527207,CFTR,1A,coding,0.0,True,coding/splice
+rs75541969,CFTR,1A,coding,0.0,True,coding/splice
+rs772226819,CACNA1S,1A,coding,0.0,True,coding/splice
+rs77409459,CFTR,1A,coding,0.0,True,coding/splice
+rs77834169,CFTR,1A,coding,0.0,True,coding/splice
+rs77932196,CFTR,1A,coding,0.0,True,coding/splice
+rs78060119,DPYD,1A,coding,0.0,True,coding/splice
+rs7853758,SLC28A3,2B,coding,0.0,False,coding/splice
+rs78655421,CFTR,1A,coding,0.0,True,coding/splice
+rs78769542,CFTR,1A,coding,0.0,True,coding/splice
+rs80224560,CFTR,1A,intragenic_unresolved,,True,unresolved (in gene body)
+rs80282562,CFTR,1A,coding,0.0,True,coding/splice
+rs8050894,VKORC1,1B,intronic_deep,124.0,False,deep intronic (>50 bp)
+rs8099917,IFNL3,1B,outside_gene_body_unresolved,,False,upstream/downstream/intergenic
+rs9923231,VKORC1,1A,upstream_flank,0.0,True,upstream/downstream/intergenic
+rs9934438,VKORC1,1B,intronic_deep,136.0,False,deep intronic (>50 bp)

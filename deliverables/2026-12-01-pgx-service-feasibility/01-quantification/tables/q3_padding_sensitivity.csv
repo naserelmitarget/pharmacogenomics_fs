@@ -1,0 +1,8 @@
+padding_bp,n_positions_within_CDS_plus_padding,share
+2,915,0.746
+8,917,0.748
+20,917,0.748
+50,920,0.75
+100,920,0.75
+150,920,0.75
+coding+UTR+50,922,

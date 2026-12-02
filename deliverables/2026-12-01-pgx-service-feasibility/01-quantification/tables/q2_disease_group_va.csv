@@ -1,0 +1,21 @@
+disease_group,n_annotations,n_variants,n_haplotypes,n_genes,n_drugs
+Oncology,6892,2346,220,862,256
+Cardiovascular (incl. lipids and thrombosis),4995,1133,170,467,203
+Psychiatry,3506,1209,163,419,110
+Infectious disease,2783,559,271,217,185
+Substance use,1815,739,90,156,57
+Pain and anaesthesia,1780,585,157,188,91
+Neurology,1529,446,204,189,104
+Transplantation,1420,227,39,100,36
+Immunology/inflammatory/rheumatology,1388,518,117,274,82
+Respiratory,903,451,99,147,83
+Metabolic/endocrine,854,365,130,181,102
+Unmapped,719,344,215,131,198
+Gastroenterology/hepatology,612,202,68,99,51
+Ophthalmology/ENT,389,152,91,95,50
+Dermatology,356,133,93,74,26
+Reproductive/obstetric,233,94,85,66,51
+Haematology,165,99,31,51,32
+Other/various,159,85,13,37,4
+Renal/urology,119,42,45,42,33
+Musculoskeletal/other,69,56,9,46,25

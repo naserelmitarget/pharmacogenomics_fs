@@ -1,0 +1,8 @@
+guideline_category,n_guideline_pairs,n_genes,n_drugs,n_variants_best,n_haplotypes_best,n_variants_any,n_haplotypes_any,n_level1A_1B_entities_any,n_genes(SA-linked),n_drugs(SA-linked),n_gene_drug_pairs(SA-linked)
+(no guideline_category),,,,2290.0,229.0,2375.0,343.0,86.0,1086.0,611.0,3460.0
+CPIC and DPWG,58.0,13.0,48.0,121.0,175.0,121.0,175.0,140.0,13.0,46.0,56.0
+CPIC only,257.0,27.0,140.0,152.0,25.0,159.0,76.0,126.0,24.0,80.0,125.0
+DPWG only,54.0,12.0,47.0,23.0,8.0,30.0,42.0,23.0,11.0,30.0,34.0
+other source only (CERSI),1.0,1.0,1.0,,,,,,,,
+other source only (CPNDS),7.0,4.0,3.0,3.0,0.0,5.0,2.0,0.0,3.0,3.0,5.0
+other source only (RNPGx),11.0,9.0,7.0,15.0,1.0,22.0,6.0,0.0,6.0,5.0,7.0

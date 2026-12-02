@@ -1,0 +1,13 @@
+item,value
+sa_drug_rows_total,7024
+sa_drug_rows_blank_phenotype,1215
+sa_drug_rows_with_only_adr_or_outcome_terms,894
+sa_drug_rows_grouped_by_phenotype,4915
+sa_drug_rows_grouped_by_ATC_fallback,1938
+sa_drug_rows_unmapped,171
+distinct_phenotype_terms,364
+distinct_phenotype_terms_unmapped,0
+sa_drug_term_instances_unmapped,0
+distinct_sa_drugs,661
+distinct_sa_drugs_without_ATC,105
+sa_annotations_multi_category,106

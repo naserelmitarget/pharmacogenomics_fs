@@ -1,0 +1,6 @@
+evidence_link,n_summary_annotations,n_rsID,n_HGVS/positional,n_star_allele,n_named_haplotype,n_gene_phenotype_group,n_gene_level_placeholder,n_variants(rsID+HGVS),n_haplotypes(star+named),n_genes,n_drugs,n_gene_drug_pairs
+SA cites CPIC guideline,324,112,0,117,4,0,0,112,121,24,82,117
+SA cites DPWG guideline,111,9,0,111,0,0,0,9,111,15,54,65
+SA cites any guideline,348,114,0,121,4,0,0,114,125,26,100,137
+SA cites FDA label,67,49,0,45,0,0,0,49,45,9,18,20
+SA cites any drug label,67,49,0,45,0,0,0,49,45,9,18,20

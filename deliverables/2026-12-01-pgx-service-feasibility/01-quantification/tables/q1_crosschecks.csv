@@ -1,0 +1,19 @@
+check,value
+rsIDs in SA (dedup),2845
+variants.tsv rsIDs with Clinical Annotation count > 0,3101
+  SA rsIDs missing from that set,0
+  extra rsIDs in variants.tsv set (not a direct SA token),256
+  of which in a gene that has star-allele/named-haplotype SAs (counted via haplotype definitions) [med],256
+rsIDs in SA at level 1A-2B (dedup),154
+variants.tsv rsIDs with Level 1/2 Clinical Annotation count > 0,331
+  SA level 1A-2B rsIDs missing from that set,0
+  extra rsIDs in variants.tsv set (not a direct SA token),177
+relationships.tsv distinct variant/haplotype entities linked to a Chemical (any association; SNV type is allele-level HGVS naming so not comparable 1:1 with rsIDs),20873
+"relationships.tsv same, Association == 'associated'",13547
+  relationships.tsv entity type SNV,13142
+  relationships.tsv entity type Variant,7116
+  relationships.tsv entity type StarAllele,366
+  relationships.tsv entity type HlaAllele,191
+  relationships.tsv entity type Haplotype,46
+  relationships.tsv entity type GeneCopyNumberVariation,12
+SA/label evidence IDs not resolvable to guideline JSON or drugLabels.tsv,1

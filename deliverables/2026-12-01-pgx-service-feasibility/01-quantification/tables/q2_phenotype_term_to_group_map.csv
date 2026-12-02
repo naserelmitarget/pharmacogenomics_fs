@@ -1,0 +1,365 @@
+term,kind,group
+Acquired Long QT Syndrome (aLQTS),adr,Adverse drug reaction (outcome term)
+Agitation,adr,Adverse drug reaction (outcome term)
+Agranulocytosis,adr,Adverse drug reaction (outcome term)
+Alopecia,adr,Adverse drug reaction (outcome term)
+Amplification of sexual behavior,adr,Adverse drug reaction (outcome term)
+Anaphylaxis,adr,Adverse drug reaction (outcome term)
+Angioedema,adr,Adverse drug reaction (outcome term)
+Apnea,adr,Adverse drug reaction (outcome term)
+Aspirin-induced asthma,adr,Adverse drug reaction (outcome term)
+Asthenia,adr,Adverse drug reaction (outcome term)
+Bradycardia,adr,Adverse drug reaction (outcome term)
+Butyrylcholinesterase deficiency,adr,Adverse drug reaction (outcome term)
+CNS depression,adr,Adverse drug reaction (outcome term)
+"Cardiomyopathy, Dilated",adr,Adverse drug reaction (outcome term)
+Cardiotoxicity,adr,Adverse drug reaction (outcome term)
+Constipation,adr,Adverse drug reaction (outcome term)
+Cough,adr,Adverse drug reaction (outcome term)
+Death,adr,Adverse drug reaction (outcome term)
+Delirium,adr,Adverse drug reaction (outcome term)
+Diarrhea,adr,Adverse drug reaction (outcome term)
+Diminished ability to concentrate,adr,Adverse drug reaction (outcome term)
+Dizziness,adr,Adverse drug reaction (outcome term)
+Drug Hypersensitivity,adr,Adverse drug reaction (outcome term)
+Drug Reaction with Eosinophilia and Systemic Symptoms,adr,Adverse drug reaction (outcome term)
+Drug Toxicity,adr,Adverse drug reaction (outcome term)
+Drug interaction with drug,adr,Adverse drug reaction (outcome term)
+Drug-induced liver injury,adr,Adverse drug reaction (outcome term)
+Dry mouth,adr,Adverse drug reaction (outcome term)
+Edema,adr,Adverse drug reaction (outcome term)
+Erythema,adr,Adverse drug reaction (outcome term)
+Exanthema,adr,Adverse drug reaction (outcome term)
+Fatigue,adr,Adverse drug reaction (outcome term)
+Febrile neutropenia,adr,Adverse drug reaction (outcome term)
+Gastrointestinal toxicity,adr,Adverse drug reaction (outcome term)
+Hallucinations,adr,Adverse drug reaction (outcome term)
+Hand-foot syndrome,adr,Adverse drug reaction (outcome term)
+Hemolysis,adr,Adverse drug reaction (outcome term)
+Hemolytic Anemia,adr,Adverse drug reaction (outcome term)
+Hemorrhage,adr,Adverse drug reaction (outcome term)
+Heparin-induced thrombocytopenia,adr,Adverse drug reaction (outcome term)
+Hepatic Veno-Occlusive Disease,adr,Adverse drug reaction (outcome term)
+Hyperbilirubinemia,adr,Adverse drug reaction (outcome term)
+Hyperglycemia,adr,Adverse drug reaction (outcome term)
+Hyperprolactinemia,adr,Adverse drug reaction (outcome term)
+Hypersensitivity,adr,Adverse drug reaction (outcome term)
+Hypoglycemia,adr,Adverse drug reaction (outcome term)
+Hyponatremia,adr,Adverse drug reaction (outcome term)
+Hypotensive disorder,adr,Adverse drug reaction (outcome term)
+Hypoventilation,adr,Adverse drug reaction (outcome term)
+Leukopenia,adr,Adverse drug reaction (outcome term)
+"Liver Failure, Acute",adr,Adverse drug reaction (outcome term)
+Lupus erythematosus,adr,Adverse drug reaction (outcome term)
+Lymphopenia,adr,Adverse drug reaction (outcome term)
+Maculopapular Exanthema,adr,Adverse drug reaction (outcome term)
+Malignant Hyperthermia,adr,Adverse drug reaction (outcome term)
+Memory impairment,adr,Adverse drug reaction (outcome term)
+Methemoglobinemia,adr,Adverse drug reaction (outcome term)
+Mucositis,adr,Adverse drug reaction (outcome term)
+Myalgia,adr,Adverse drug reaction (outcome term)
+Myelosuppression,adr,Adverse drug reaction (outcome term)
+Nausea,adr,Adverse drug reaction (outcome term)
+Neonatal Abstinence Syndrome,adr,Adverse drug reaction (outcome term)
+Nephrotoxicity,adr,Adverse drug reaction (outcome term)
+Neurotoxicity,adr,Adverse drug reaction (outcome term)
+Neutropenia,adr,Adverse drug reaction (outcome term)
+Osteonecrosis,adr,Adverse drug reaction (outcome term)
+Osteonecrosis of the jaw,adr,Adverse drug reaction (outcome term)
+Ototoxicity,adr,Adverse drug reaction (outcome term)
+Overdose,adr,Adverse drug reaction (outcome term)
+Pancytopenia,adr,Adverse drug reaction (outcome term)
+Physiological sexual disorder,adr,Adverse drug reaction (outcome term)
+Pneumonitis,adr,Adverse drug reaction (outcome term)
+Postoperative Nausea and Vomiting,adr,Adverse drug reaction (outcome term)
+Pruritus,adr,Adverse drug reaction (outcome term)
+Psychomotor Agitation,adr,Adverse drug reaction (outcome term)
+Respiratory Insufficiency,adr,Adverse drug reaction (outcome term)
+Rhabdomyolysis,adr,Adverse drug reaction (outcome term)
+Severe Cutaneous Adverse Reactions,adr,Adverse drug reaction (outcome term)
+Shortened QT interval,adr,Adverse drug reaction (outcome term)
+Somnolence,adr,Adverse drug reaction (outcome term)
+Stevens-Johnson Syndrome,adr,Adverse drug reaction (outcome term)
+Substance Withdrawal Syndrome,adr,Adverse drug reaction (outcome term)
+Systemic lupus erythematosus,adr,Adverse drug reaction (outcome term)
+Tachycardia,adr,Adverse drug reaction (outcome term)
+Tardive Dyskinesia,adr,Adverse drug reaction (outcome term)
+Thrombocytopenia,adr,Adverse drug reaction (outcome term)
+Torsades de Pointes,adr,Adverse drug reaction (outcome term)
+Toxic Epidermal Necrolysis,adr,Adverse drug reaction (outcome term)
+Toxic liver disease,adr,Adverse drug reaction (outcome term)
+Tremor,adr,Adverse drug reaction (outcome term)
+Urinary Retention,adr,Adverse drug reaction (outcome term)
+Urticaria,adr,Adverse drug reaction (outcome term)
+Vomiting,adr,Adverse drug reaction (outcome term)
+Weight gain,adr,Adverse drug reaction (outcome term)
+adverse events,adr,Adverse drug reaction (outcome term)
+dysphoria,adr,Adverse drug reaction (outcome term)
+over-anticoagulation,adr,Adverse drug reaction (outcome term)
+sedation,adr,Adverse drug reaction (outcome term)
+statin-related myopathy,adr,Adverse drug reaction (outcome term)
+Acute coronary syndrome,indication,Cardiovascular (incl. lipids and thrombosis)
+Angina Pectoris,indication,Cardiovascular (incl. lipids and thrombosis)
+Arteriosclerosis,indication,Cardiovascular (incl. lipids and thrombosis)
+Atrial Fibrillation,indication,Cardiovascular (incl. lipids and thrombosis)
+Cardiac Arrest,indication,Cardiovascular (incl. lipids and thrombosis)
+Cardiac rhythm disease,indication,Cardiovascular (incl. lipids and thrombosis)
+Cardiomyopathies,indication,Cardiovascular (incl. lipids and thrombosis)
+Cardiovascular Disease,indication,Cardiovascular (incl. lipids and thrombosis)
+Cerebrovascular Disorders,indication,Cardiovascular (incl. lipids and thrombosis)
+Choroidal Neovascularization,indication,Cardiovascular (incl. lipids and thrombosis)
+Coronary Artery Disease,indication,Cardiovascular (incl. lipids and thrombosis)
+Coronary Disease,indication,Cardiovascular (incl. lipids and thrombosis)
+Dyslipidaemia,indication,Cardiovascular (incl. lipids and thrombosis)
+Essential hypertension,indication,Cardiovascular (incl. lipids and thrombosis)
+Familial hypercholesterolemia,indication,Cardiovascular (incl. lipids and thrombosis)
+Heart Diseases,indication,Cardiovascular (incl. lipids and thrombosis)
+Heart Failure,indication,Cardiovascular (incl. lipids and thrombosis)
+Heart valve replacement,indication,Cardiovascular (incl. lipids and thrombosis)
+Hypercholesterolemia,indication,Cardiovascular (incl. lipids and thrombosis)
+Hyperlipidemias,indication,Cardiovascular (incl. lipids and thrombosis)
+Hyperlipoproteinemia Type II,indication,Cardiovascular (incl. lipids and thrombosis)
+Hypertension,indication,Cardiovascular (incl. lipids and thrombosis)
+Hypertriglyceridemia,indication,Cardiovascular (incl. lipids and thrombosis)
+"Hypertrophy, Left Ventricular",indication,Cardiovascular (incl. lipids and thrombosis)
+Long QT Syndrome,indication,Cardiovascular (incl. lipids and thrombosis)
+Myocardial Infarction,indication,Cardiovascular (incl. lipids and thrombosis)
+Myocardial Ischemia,indication,Cardiovascular (incl. lipids and thrombosis)
+Stroke,indication,Cardiovascular (incl. lipids and thrombosis)
+Thromboembolism,indication,Cardiovascular (incl. lipids and thrombosis)
+Thrombotic disease,indication,Cardiovascular (incl. lipids and thrombosis)
+Transient Ischemic Attack,indication,Cardiovascular (incl. lipids and thrombosis)
+Vascular Diseases,indication,Cardiovascular (incl. lipids and thrombosis)
+Venous Thrombosis,indication,Cardiovascular (incl. lipids and thrombosis)
+Venous thromboembolism,indication,Cardiovascular (incl. lipids and thrombosis)
+hypertensive nephrosclerosis,indication,Cardiovascular (incl. lipids and thrombosis)
+short qt syndrome 1,indication,Cardiovascular (incl. lipids and thrombosis)
+Dyspepsia,indication,Gastroenterology/hepatology
+Esophagitis,indication,Gastroenterology/hepatology
+Gastroesophageal Reflux,indication,Gastroenterology/hepatology
+Irritable Bowel Syndrome,indication,Gastroenterology/hepatology
+Laparoscopic sleeve gastrectomy,indication,Gastroenterology/hepatology
+Liver Cirrhosis,indication,Gastroenterology/hepatology
+Pancreatitis,indication,Gastroenterology/hepatology
+Peptic Ulcer Disease,indication,Gastroenterology/hepatology
+Ulcer,indication,Gastroenterology/hepatology
+Anemia,indication,Haematology
+Beta-thalassemia and related diseases,indication,Haematology
+Hematologic Disorder,indication,Haematology
+Paroxysmal nocturnal hemoglobinuria,indication,Haematology
+Sickle Cell Anemia,indication,Haematology
+Arthritis,indication,Immunology/inflammatory/rheumatology
+"Arthritis, Psoriatic",indication,Immunology/inflammatory/rheumatology
+Crohn Disease,indication,Immunology/inflammatory/rheumatology
+Dermatitis,indication,Immunology/inflammatory/rheumatology
+Graves Disease,indication,Immunology/inflammatory/rheumatology
+Inflammation,indication,Immunology/inflammatory/rheumatology
+Inflammatory Bowel Diseases,indication,Immunology/inflammatory/rheumatology
+Juvenile Rheumatoid Arthritis,indication,Immunology/inflammatory/rheumatology
+Lupus Nephritis,indication,Immunology/inflammatory/rheumatology
+Psoriasis,indication,Immunology/inflammatory/rheumatology
+Rheumatoid arthritis,indication,Immunology/inflammatory/rheumatology
+"Spondylitis, Ankylosing",indication,Immunology/inflammatory/rheumatology
+Ulcerative Colitis,indication,Immunology/inflammatory/rheumatology
+Vasculitis,indication,Immunology/inflammatory/rheumatology
+eosinophilic esophagitis,indication,Immunology/inflammatory/rheumatology
+Acquired Immunodeficiency Syndrome,indication,Infectious disease
+Central Nervous System Infectious Disorder,indication,Infectious disease
+Chronic hepatitis C virus infection,indication,Infectious disease
+Fungal infectious disease,indication,Infectious disease
+HIV infectious disease,indication,Infectious disease
+Helicobacter Infections,indication,Infectious disease
+"Hepatitis B, Chronic",indication,Infectious disease
+Hepatitis C virus infection,indication,Infectious disease
+Infectious disease,indication,Infectious disease
+Leprosy,indication,Infectious disease
+Malaria,indication,Infectious disease
+"Malaria, Falciparum",indication,Infectious disease
+"Malaria, Vivax",indication,Infectious disease
+Tuberculosis,indication,Infectious disease
+Diabetes Mellitus,indication,Metabolic/endocrine
+"Diabetes Mellitus, Type 1",indication,Metabolic/endocrine
+"Diabetes Mellitus, Type 2",indication,Metabolic/endocrine
+Fabry Disease,indication,Metabolic/endocrine
+Gout,indication,Metabolic/endocrine
+Lead Poisoning,indication,Metabolic/endocrine
+Menopause,indication,Metabolic/endocrine
+Metabolic Syndrome,indication,Metabolic/endocrine
+Obesity,indication,Metabolic/endocrine
+Osteoporosis,indication,Metabolic/endocrine
+"Osteoporosis, Postmenopausal",indication,Metabolic/endocrine
+Polycystic Ovary Syndrome,indication,Metabolic/endocrine
+Protein Deficiency,indication,Metabolic/endocrine
+Turner Syndrome,indication,Metabolic/endocrine
+Bone Diseases,indication,Musculoskeletal/other
+Congenital Abnormalities,indication,Musculoskeletal/other
+Disorder of facial skeleton,indication,Musculoskeletal/other
+"Fractures, Bone",indication,Musculoskeletal/other
+Muscular Diseases,indication,Musculoskeletal/other
+Myotonia,indication,Musculoskeletal/other
+Myotonic Disorders,indication,Musculoskeletal/other
+Osteitis Deformans,indication,Musculoskeletal/other
+Temporomandibular joint dysfunction syndrome,indication,Musculoskeletal/other
+Alzheimer Disease,indication,Neurology
+Amyotrophic Lateral Sclerosis,indication,Neurology
+Brain Diseases,indication,Neurology
+Cluster Headache,indication,Neurology
+Dementia,indication,Neurology
+Dystonia,indication,Neurology
+"Epilepsies, Partial",indication,Neurology
+Epilepsy,indication,Neurology
+"Epilepsy, idiopathic generalized",indication,Neurology
+Insomnia,indication,Neurology
+Lewy Body Disease,indication,Neurology
+Migraine disorder,indication,Neurology
+Migraine with Aura,indication,Neurology
+Migraine without Aura,indication,Neurology
+Multiple Sclerosis,indication,Neurology
+Myasthenia Gravis,indication,Neurology
+Narcolepsy,indication,Neurology
+Neuromyelitis Optica,indication,Neurology
+Parkinson Disease,indication,Neurology
+Peripheral Nervous System Diseases,indication,Neurology
+Seizures,indication,Neurology
+Sleep Apnea Syndromes,indication,Neurology
+Sleep Disorders,indication,Neurology
+Acute lymphoblastic leukemia,indication,Oncology
+Adenocarcinoma,indication,Oncology
+Adrenocortical Carcinoma,indication,Oncology
+Basal Cell Carcinoma,indication,Oncology
+Brain Neoplasms,indication,Oncology
+Breast Neoplasms,indication,Oncology
+Burkitt Lymphoma,indication,Oncology
+"Carcinoma, Squamous Cell",indication,Oncology
+"Chronic myelogenous leukemia, BCR-ABL1 positive",indication,Oncology
+Colonic Neoplasms,indication,Oncology
+Colorectal Neoplasms,indication,Oncology
+Endometrial Neoplasms,indication,Oncology
+Gastrointestinal Neoplasms,indication,Oncology
+Gastrointestinal Stromal Tumors,indication,Oncology
+Glioma,indication,Oncology
+Head and Neck Neoplasms,indication,Oncology
+Hematologic Neoplasms,indication,Oncology
+Hepatocellular Carcinoma,indication,Oncology
+Kidney Neoplasms,indication,Oncology
+Leukemia,indication,Oncology
+"Leukemia, Lymphocytic, Chronic, B-Cell",indication,Oncology
+"Leukemia, Myeloid",indication,Oncology
+"Leukemia, Myeloid, Acute",indication,Oncology
+Liver cancer,indication,Oncology
+Lung Neoplasms,indication,Oncology
+Lymphoid Leukemia,indication,Oncology
+Lymphoma,indication,Oncology
+"Lymphoma, B-Cell",indication,Oncology
+"Lymphoma, Large B-Cell, Diffuse",indication,Oncology
+"Lymphoma, T-Cell",indication,Oncology
+Medulloblastoma,indication,Oncology
+Mesothelioma,indication,Oncology
+Metastatic neoplasm,indication,Oncology
+Multiple Myeloma,indication,Oncology
+Myeloproliferative Disorder,indication,Oncology
+Nasopharyngeal Neoplasms,indication,Oncology
+Neoplasm of esophagus,indication,Oncology
+Neoplasms,indication,Oncology
+Neuroendocrine Tumors,indication,Oncology
+Non-Hodgkin Lymphoma,indication,Oncology
+Non-Small Cell Lung Carcinoma,indication,Oncology
+Osteosarcoma,indication,Oncology
+Ovarian Neoplasms,indication,Oncology
+Pancreatic Neoplasms,indication,Oncology
+Primary central nervous system lymphoma,indication,Oncology
+Prostatic Neoplasms,indication,Oncology
+Rectal Neoplasms,indication,Oncology
+Renal Cell Carcinoma,indication,Oncology
+Sarcoma,indication,Oncology
+Small cell carcinoma,indication,Oncology
+Stomach Neoplasms,indication,Oncology
+Testicular Neoplasms,indication,Oncology
+Urinary Bladder Neoplasms,indication,Oncology
+Uterine Cervical Neoplasm,indication,Oncology
+Deafness,indication,Ophthalmology/ENT
+Hearing Loss,indication,Ophthalmology/ENT
+Macular Degeneration,indication,Ophthalmology/ENT
+Open-angle glaucoma,indication,Ophthalmology/ENT
+Retinal Diseases,indication,Ophthalmology/ENT
+Arthralgia,indication,Pain and anaesthesia
+Headache Disorders,indication,Pain and anaesthesia
+Hyperalgesia,indication,Pain and anaesthesia
+Low Back Pain,indication,Pain and anaesthesia
+Neuropathic pain,indication,Pain and anaesthesia
+Pain,indication,Pain and anaesthesia
+"Pain, Postoperative",indication,Pain and anaesthesia
+tonsillectomy,indication,Pain and anaesthesia
+Anxiety Disorders,indication,Psychiatry
+Attention Deficit Disorder with Hyperactivity,indication,Psychiatry
+Autism,indication,Psychiatry
+Autism Spectrum Disorder,indication,Psychiatry
+Bipolar Disorder,indication,Psychiatry
+Cognitive disorder,indication,Psychiatry
+Depression,indication,Psychiatry
+Depressive Disorder,indication,Psychiatry
+Major Depressive Disorder,indication,Psychiatry
+Mental Disorders,indication,Psychiatry
+Mood Disorder,indication,Psychiatry
+Obsessive-Compulsive Disorder,indication,Psychiatry
+Panic Disorder,indication,Psychiatry
+Psychotic Disorder,indication,Psychiatry
+Schizoaffective disorder,indication,Psychiatry
+Schizophrenia,indication,Psychiatry
+Suicide,indication,Psychiatry
+suicidal ideation,indication,Psychiatry
+Cystitis,indication,Renal/urology
+Erectile Dysfunction,indication,Renal/urology
+Fanconi renotubular syndrome,indication,Renal/urology
+"Glomerulonephritis, IGA",indication,Renal/urology
+Kidney Disorder,indication,Renal/urology
+Kidney Failure,indication,Renal/urology
+Nephrolithiasis,indication,Renal/urology
+Nephrosclerosis,indication,Renal/urology
+Nephrotic Syndrome,indication,Renal/urology
+Proteinuria,indication,Renal/urology
+"Abortion, Spontaneous",indication,Reproductive/obstetric
+Amenorrhea,indication,Reproductive/obstetric
+Infertility disorder,indication,Reproductive/obstetric
+"Infertility, Female",indication,Reproductive/obstetric
+Ovarian hyperstimulation syndrome,indication,Reproductive/obstetric
+Pregnancy,indication,Reproductive/obstetric
+Premature Birth,indication,Reproductive/obstetric
+Asthma,indication,Respiratory
+Chronic Obstructive Pulmonary Disease,indication,Respiratory
+Cystic Fibrosis,indication,Respiratory
+Pulmonary Fibrosis,indication,Respiratory
+Alcohol abuse,indication,Substance use
+Alcohol-Related Disorders,indication,Substance use
+Cocaine dependence,indication,Substance use
+Heroin Dependence,indication,Substance use
+Marijuana Abuse,indication,Substance use
+Methamphetamine dependence,indication,Substance use
+Opioid-Related Disorders,indication,Substance use
+Smoking Cessation,indication,Substance use
+Substance-Related Disorders,indication,Substance use
+Tobacco Use Disorder,indication,Substance use
+Chronic lung allograft dysfunction,indication,Transplantation
+Graft vs Host Disease,indication,Transplantation
+Heart transplantation,indication,Transplantation
+Hematopoietic stem cell transplantation,indication,Transplantation
+Kidney Transplantation,indication,Transplantation
+Liver transplantation,indication,Transplantation
+Lung transplantation,indication,Transplantation
+Organ Transplantation,indication,Transplantation
+Transplant rejection,indication,Transplantation
+Transplantation,indication,Transplantation
+Discontinuation,outcome,Treatment outcome / measure (not a disease)
+Dose reduction,outcome,Treatment outcome / measure (not a disease)
+Drug Resistance,outcome,Treatment outcome / measure (not a disease)
+Major Adverse Cardiac Events (MACE),outcome,Treatment outcome / measure (not a disease)
+Overall survival,outcome,Treatment outcome / measure (not a disease)
+Progression-free survival,outcome,Treatment outcome / measure (not a disease)
+Recurrence,outcome,Treatment outcome / measure (not a disease)
+Residual Neoplasm,outcome,Treatment outcome / measure (not a disease)
+Sustained virological response (SVR),outcome,Treatment outcome / measure (not a disease)
+bone density,outcome,Treatment outcome / measure (not a disease)
+platelet reactivity,outcome,Treatment outcome / measure (not a disease)
+time above therapeutic range,outcome,Treatment outcome / measure (not a disease)
+time in therapeutic range,outcome,Treatment outcome / measure (not a disease)
+time to therapeutic inr,outcome,Treatment outcome / measure (not a disease)

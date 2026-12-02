@@ -1,0 +1,25 @@
+gene,cpic_near_eastern_actionable_freq,gnomad_mid_max_variant_af,cpic_near_eastern_data,severity_1_5,callability_wgs_1_5,lost_on_exome,tier,tier_reason,frequency_weighted_score,n_subjects_cpic_max
+G6PD,,0.04204,absent,5.0,3.0,no,1 implement first,"high-consequence: a missed call leads to severe or fatal toxicity. Frequency is not the deciding factor; and CPIC holds NO Near Eastern frequency data for this gene, so local data generation is part of implementing it",0.631,
+TPMT,0.034389,0.010807,present,4.0,4.0,no,1 implement first,high-consequence: a missed call leads to severe or fatal toxicity. Frequency is not the deciding factor,0.55,4816.0
+DPYD,,0.013036,absent,5.0,4.0,no,1 implement first,"high-consequence: a missed call leads to severe or fatal toxicity. Frequency is not the deciding factor; and CPIC holds NO Near Eastern frequency data for this gene, so local data generation is part of implementing it",0.261,
+NUDT15,,0.011551,absent,4.0,5.0,no,1 implement first,"high-consequence: a missed call leads to severe or fatal toxicity. Frequency is not the deciding factor; and CPIC holds NO Near Eastern frequency data for this gene, so local data generation is part of implementing it",0.231,
+CYP3A5,0.878058,0.904482,present,3.0,5.0,yes,2 implement next,"common actionable alleles locally, straightforward to call from short reads, guideline-backed",13.171,1958.0
+VKORC1,0.453579,,present,4.0,5.0,yes,2 implement next,"common actionable alleles locally, straightforward to call from short reads, guideline-backed",9.072,2332.0
+CYP2C19,0.327749,0.114748,present,4.0,5.0,no,2 implement next,"common actionable alleles locally, straightforward to call from short reads, guideline-backed",6.555,5703.0
+CYP2C9,0.218173,0.121162,present,4.0,5.0,no,2 implement next,"common actionable alleles locally, straightforward to call from short reads, guideline-backed",4.363,72975.0
+UGT1A1,0.319889,0.314593,present,3.0,3.0,no,2 implement next,"guideline-backed and callable, though less common locally",2.879,866.0
+SLCO1B1,0.2,0.460992,present,3.0,4.0,no,2 implement next,"common actionable alleles locally, straightforward to call from short reads, guideline-backed",2.4,162.0
+RYR1,0.00043,,present,4.0,3.0,no,2 implement next,"guideline-backed and callable, though less common locally",0.005,1198972.0
+CACNA1S,0.0,,present,4.0,4.0,no,2 implement next,"guideline-backed and callable, though less common locally",0.0,10076.0
+CYP2D6,0.483258,0.569473,present,4.0,1.0,no,3 needs a dedicated caller,"the biology is copy number, paralogue or allele typing, so a standard variant caller cannot address it",1.933,3254.0
+HLA-B,0.042311,,present,5.0,1.0,no,3 needs a dedicated caller,"high-consequence: a missed call leads to severe or fatal toxicity. Frequency is not the deciding factor; requires an HLA typing tool, not a variant caller",0.212,273147.0
+HLA-A,0.01113,,present,4.0,1.0,no,3 needs a dedicated caller,"the biology is copy number, paralogue or allele typing, so a standard variant caller cannot address it",0.045,273277.0
+MT-RNR1,0.00142,,present,4.0,2.0,no,3 needs a dedicated caller,"the biology is copy number, paralogue or allele typing, so a standard variant caller cannot address it",0.011,4936.0
+CYP2C,,,n/a,,,no,3 needs a dedicated caller,"the biology is copy number, paralogue or allele typing, so a standard variant caller cannot address it",,
+F5,,0.039274,n/a,,,no,3 needs a dedicated caller,"the biology is copy number, paralogue or allele typing, so a standard variant caller cannot address it",,
+HCP5,,0.022092,n/a,,,no,3 needs a dedicated caller,"the biology is copy number, paralogue or allele typing, so a standard variant caller cannot address it",,
+IFNL3,,0.307978,n/a,,,yes,3 needs a dedicated caller,"the biology is copy number, paralogue or allele typing, so a standard variant caller cannot address it",,
+CYP4F2,0.56158,0.380119,present,2.0,5.0,no,4 lower priority,lower clinical consequence or weaker guideline support,5.616,3882.0
+CYP2B6,0.461,0.277722,present,2.0,3.0,no,4 lower priority,lower clinical consequence or weaker guideline support,2.766,206.0
+NAT2,,0.453734,n/a,2.0,3.0,no,4 lower priority,lower clinical consequence or weaker guideline support,2.722,
+ABCG2,0.0653,0.056912,present,2.0,5.0,no,4 lower priority,lower clinical consequence or weaker guideline support,0.653,5182.0

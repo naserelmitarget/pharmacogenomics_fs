@@ -1,0 +1,107 @@
+cancer_site,sex,cases_per_year,asr_per_100k,rank,year,source
+All cancers (incl. NMSC),both,4076,106.5,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+All cancers (incl. NMSC),male,2223,108.9,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+All cancers (incl. NMSC),female,1853,114.0,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+All cancers excl. NMSC,both,4028,NR,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Breast,both,589,31.9,1,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Colorectum,both,492,13.1,2,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Thyroid,both,434,7.7,3,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Non-Hodgkin lymphoma,both,278,6.8,4,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Leukaemia,both,210,4.6,5,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Liver,both,186,6.4,6,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Prostate,both,177,15.0,7,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Stomach,both,169,5.7,8,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Lung,both,165,6.1,9,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Bladder,both,141,5.1,10,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Hodgkin lymphoma,both,128,NR,11,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Brain and CNS,both,119,2.6,12,2024,GLOBOCAN2024_GCO_Oman_factsheet
+"Lip, oral cavity",both,93,NR,13,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Kidney,both,81,NR,14,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Cervix uteri,both,77,5.2,15,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Pancreas,both,74,2.6,16,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Corpus uteri,both,58,3.9,17,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Ovary,both,51,3.4,18,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Multiple myeloma,both,43,NR,19,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Testis,both,35,NR,20,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Colorectum,male,341,14.6,1,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Non-Hodgkin lymphoma,male,185,7.5,2,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Prostate,male,177,15.0,3,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Liver,male,140,8.4,4,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Leukaemia,male,140,5.1,5,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Lung,male,NR,8.5,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Bladder,male,NR,7.7,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Stomach,male,NR,7.3,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Thyroid,male,NR,3.4,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Pancreas,male,NR,3.3,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Hodgkin lymphoma,male,NR,3.1,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Breast,female,589,31.9,1,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Thyroid,female,313,15.7,2,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Colorectum,female,151,11.0,3,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Non-Hodgkin lymphoma,female,93,6.1,4,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Cervix uteri,female,77,5.2,5,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Liver,female,NR,4.0,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Leukaemia,female,NR,4.0,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Corpus uteri,female,NR,3.9,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Stomach,female,NR,3.8,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Ovary,female,NR,3.4,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Lung,female,NR,3.2,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Bladder,female,NR,1.9,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Pancreas,female,NR,1.7,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+Hodgkin lymphoma,female,NR,1.5,NA,2024,GLOBOCAN2024_GCO_Oman_factsheet
+All sites (Omani nationals),both,2318,122.2,NA,2021,OmanNCR2021_MoH
+All sites (Omani nationals),male,994,117.2,NA,2021,OmanNCR2021_MoH
+All sites (Omani nationals),female,1324,129.4,NA,2021,OmanNCR2021_MoH
+All sites but C44 (Omani nationals),male,960,112.85,NA,2021,OmanNCR2021_MoH
+All sites but C44 (Omani nationals),female,1299,126.8,NA,2021,OmanNCR2021_MoH
+Breast (Omani),both,408,NR,1,2021,OmanNCR2021_MoH
+Thyroid (Omani),both,262,NR,2,2021,OmanNCR2021_MoH
+Colorectal (Omani),both,214,NR,3,2021,OmanNCR2021_MoH
+Non-Hodgkin lymphoma (Omani),both,145,NR,4,2021,OmanNCR2021_MoH
+Leukaemia (Omani),both,124,NR,5,2021,OmanNCR2021_MoH
+"Brain, nervous system (Omani)",both,124,NR,6,2021,OmanNCR2021_MoH
+Liver (Omani),both,91,NR,7,2021,OmanNCR2021_MoH
+Stomach (Omani),both,86,NR,8,2021,OmanNCR2021_MoH
+Prostate (Omani),both,77,NR,9,2021,OmanNCR2021_MoH
+Head and neck (Omani),both,74,NR,10,2021,OmanNCR2021_MoH
+"Colon, rectum, anus (Omani)",male,125,16.12,1,2021,OmanNCR2021_MoH
+Lymphoma (Omani),male,130,13.93,NA,2021,OmanNCR2021_MoH
+Non-Hodgkin lymphoma (Omani),male,79,NR,2,2021,OmanNCR2021_MoH
+Prostate (Omani),male,77,11.54,3,2021,OmanNCR2021_MoH
+Thyroid (Omani),male,66,5.83,4,2021,OmanNCR2021_MoH
+Leukaemia (Omani),male,65,5.77,5,2021,OmanNCR2021_MoH
+Liver (Omani),male,60,8.74,6,2021,OmanNCR2021_MoH
+"Brain, nervous system (Omani)",male,60,5.59,7,2021,OmanNCR2021_MoH
+Stomach (Omani),male,48,6.04,8,2021,OmanNCR2021_MoH
+Mouth and pharynx (Omani),male,47,5.99,9,2021,OmanNCR2021_MoH
+Bladder (Omani),male,46,6.02,10,2021,OmanNCR2021_MoH
+"Lung, trachea, bronchus (Omani)",male,42,5.74,NA,2021,OmanNCR2021_MoH
+Pancreas (Omani),male,25,3.45,NA,2021,OmanNCR2021_MoH
+Kidney and urinary NOS (Omani),male,25,2.64,NA,2021,OmanNCR2021_MoH
+Testis (Omani),male,27,1.68,NA,2021,OmanNCR2021_MoH
+Breast (Omani),male,15,1.59,NA,2021,OmanNCR2021_MoH
+Larynx (Omani),male,14,2.15,NA,2021,OmanNCR2021_MoH
+Oesophagus (Omani),male,9,1.27,NA,2021,OmanNCR2021_MoH
+Breast (Omani),female,393,38.76,1,2021,OmanNCR2021_MoH
+Thyroid (Omani),female,196,15.39,2,2021,OmanNCR2021_MoH
+"Colon, rectum, anus (Omani)",female,95,10.44,3,2021,OmanNCR2021_MoH
+Lymphoma (Omani),female,98,9.52,NA,2021,OmanNCR2021_MoH
+Non-Hodgkin lymphoma (Omani),female,66,NR,4,2021,OmanNCR2021_MoH
+"Brain, nervous system (Omani)",female,64,5.72,5,2021,OmanNCR2021_MoH
+Leukaemia (Omani),female,59,4.79,6,2021,OmanNCR2021_MoH
+Corpus and uterus NOS (Omani),female,47,5.12,7,2021,OmanNCR2021_MoH
+Ovary and adnexa (Omani),female,43,4.53,8,2021,OmanNCR2021_MoH
+Cervix (Omani),female,41,4.34,9,2021,OmanNCR2021_MoH
+Stomach (Omani),female,38,4.36,10,2021,OmanNCR2021_MoH
+Liver (Omani),female,31,3.71,NA,2021,OmanNCR2021_MoH
+Mouth and pharynx (Omani),female,27,2.75,NA,2021,OmanNCR2021_MoH
+Kidney and urinary NOS (Omani),female,23,2.25,NA,2021,OmanNCR2021_MoH
+Pancreas (Omani),female,15,1.64,NA,2021,OmanNCR2021_MoH
+Bladder (Omani),female,14,1.67,NA,2021,OmanNCR2021_MoH
+"Lung, trachea, bronchus (Omani)",female,13,1.62,NA,2021,OmanNCR2021_MoH
+Oesophagus (Omani),female,7,0.65,NA,2021,OmanNCR2021_MoH
+All childhood cancers 0-14 (Omani),both,155,NR,NA,2021,OmanNCR2021_MoH
+Non-Hodgkin lymphoma 0-14 (Omani),both,22,NR,1,2021,OmanNCR2021_MoH
+Lymphoid leukaemia 0-14 (Omani),both,18,NR,2,2021,OmanNCR2021_MoH
+Neuroblastoma/ganglioneuroblastoma 0-14 (Omani),both,14,NR,3,2021,OmanNCR2021_MoH
+Acute myeloid leukaemia 0-14 (Omani),both,13,NR,4,2021,OmanNCR2021_MoH
+Intracranial/intraspinal embryonal tumours 0-14 (Omani),both,12,NR,5,2021,OmanNCR2021_MoH

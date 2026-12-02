@@ -1,0 +1,3 @@
+chrom,pos,id,gene,region_class,region_class_any_tx,evidence
+chr2,233759924,rs887829,UGT1A1,upstream_flank,intronic_deep,"1 HGVS c. (variants.tsv, primary NM_000463.2)"
+chr7,99672916,rs776746,CYP3A5,intronic_deep,intronic_near_exon,"1 HGVS c. (variants.tsv, primary NM_000777.4)"

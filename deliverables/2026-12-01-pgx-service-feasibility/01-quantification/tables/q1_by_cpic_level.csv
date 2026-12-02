@@ -1,0 +1,6 @@
+CPIC level,n_cpic_pairs,n_cpic_genes,n_cpic_drugs,n_cpic_pairs_with_SA_variant,n_variants_best,n_haplotypes_best,n_variants_any,n_haplotypes_any,n_level1A_1B_entities_any,n_genes(SA-linked),n_drugs(SA-linked),n_gene_drug_pairs(SA-linked)
+A,93.0,21.0,75.0,84.0,233,180,233,180,237,21,67,84
+B,15.0,3.0,11.0,15.0,2,4,2,35,23,3,11,15
+C,207.0,20.0,101.0,80.0,38,16,47,65,3,18,46,80
+Retired,4.0,2.0,2.0,4.0,12,0,12,0,3,2,2,4
+(no CPIC level),,,,,2319,238,2407,345,96,1087,618,3504

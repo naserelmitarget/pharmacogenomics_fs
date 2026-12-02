@@ -1,0 +1,8 @@
+item,value
+python,3.10.12
+pandas,2.3.3
+pharmcat_version_from_CHANGELOG,3.4.0
+pharmcat_positions_vcf_header_fileDate,##fileDate=2023-02-03T08:20:52.044-08:00
+pharmcat_allele_definition_versions,2026-07-13-11-40
+clinpgx_created_dates,2026-11-05
+genome_build,GRCh38 (genes/VERSIONS.txt; VCF contig header GRCh38.p14)

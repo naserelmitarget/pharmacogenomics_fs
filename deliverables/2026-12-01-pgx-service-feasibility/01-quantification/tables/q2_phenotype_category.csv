@@ -1,0 +1,12 @@
+source,bucket,raw_values,n_annotations,n_variants,n_haplotypes,n_genes,n_drugs
+SA,dosage,Dosage,284,180,61,102,81
+SA,efficacy,Efficacy,2105,1453,82,701,393
+SA,metabolism/PK,Metabolism/PK,684,312,286,119,230
+SA,other,Other;PD,274,217,57,103,131
+SA,toxicity,Toxicity,1953,1202,203,543,341
+VA drug-linked,dosage,Dosage,2443,692,86,236,158
+VA drug-linked,efficacy,Efficacy,9619,3618,183,1302,621
+VA drug-linked,metabolism/PK,Metabolism/PK,7031,1441,374,336,579
+VA drug-linked,other,Other;PD,1305,712,90,256,250
+VA drug-linked,toxicity,Toxicity,8978,2742,335,1009,586
+VA drug-linked,unspecified,,53,34,13,31,39

@@ -1,0 +1,11 @@
+subset,n_entities,T1_gene,T1_gene_share,T2_entity,T2_entity_share,T3_entity_and_drug,T3_entity_and_drug_share,T2_from_VCF_without_outside_caller,T2_from_VCF_without_outside_caller_share,T1_via_outside_call_gene,not_T2_but_core_allele_defined
+all level 1A-2B,340,286,0.841,264,0.776,242,0.712,219,0.644,51,2
+level 1A-2B variants,154,134,0.87,121,0.786,117,0.76,118,0.766,3,0
+level 1A-2B haplotypes,186,152,0.817,143,0.769,125,0.672,101,0.543,48,2
+best level 1A,243,242,0.996,239,0.984,238,0.979,210,0.864,30,0
+best level 1B,47,20,0.426,15,0.319,1,0.021,1,0.021,14,0
+best level 2A,25,21,0.84,8,0.32,3,0.12,6,0.24,6,2
+best level 2B,25,3,0.12,2,0.08,0,0.0,2,0.08,1,0
+best level 1A/1B,290,262,0.903,254,0.876,239,0.824,211,0.728,44,0
+best level 1A/1B variants,127,125,0.984,118,0.929,117,0.921,115,0.906,3,0
+best level 1A/1B haplotypes,163,137,0.84,136,0.834,122,0.748,96,0.589,41,0

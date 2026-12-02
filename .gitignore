@@ -1,0 +1,3 @@
+work/
+pgx/envs/
+*.duckdb

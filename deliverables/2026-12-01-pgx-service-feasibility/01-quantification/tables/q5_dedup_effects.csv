@@ -1,0 +1,24 @@
+item,raw,after_dedup,change,what_changed
+SA rows (summary_annotations.tsv),5192,5192,0,primary key unique
+"SA variant/haplotype token instances (after splitting ', ' lists)",6611,6611,0,398 SA rows list >1 haplotype
+SA distinct 'Variant/Haplotypes' field values (unsplit) -> distinct tokens (all types),3147,3286,139,"haplotype lists such as 'CYP2C9*1, CYP2C9*3' split into single alleles; shared alleles counted once"
+SA variant+haplotype: sum of per-level counts -> distinct over all levels,3657,3283,-374,an entity with annotations at several levels counted once
+SA distinct rsID: raw string -> normalised,2845,2845,0,rsID: retired rsIDs mapped to current via variants.tsv synonyms; star: whitespace around '*' removed
+SA distinct rsID: normalised -> core allele,2845,2845,0,"sensitivity only: HLA to 2 fields, *4A/*45.001 to *4/*45 (headline uses normalised)"
+SA distinct star/named haplotypes: raw string -> normalised,438,438,0,rsID: retired rsIDs mapped to current via variants.tsv synonyms; star: whitespace around '*' removed
+SA distinct star/named haplotypes: normalised -> core allele,438,433,-5,"sensitivity only: HLA to 2 fields, *4A/*45.001 to *4/*45 (headline uses normalised)"
+SA distinct all variant+haplotype: raw string -> normalised,3283,3283,0,rsID: retired rsIDs mapped to current via variants.tsv synonyms; star: whitespace around '*' removed
+SA distinct all variant+haplotype: normalised -> core allele,3283,3278,-5,"sensitivity only: HLA to 2 fields, *4A/*45.001 to *4/*45 (headline uses normalised)"
+"SA rows: distinct (variant, gene, drugs, level) combinations",5192,4908,-284,same variant-drug pair annotated more than once (different phenotype category/phenotype); kept as separate annotations
+SA distinct drug strings: as written -> lower-case,661,661,0,case folding only
+VA rows var_drug_ann,13057,13057,0,primary key unique
+VA rows var_drug_ann with >=1 drug,13057,13057,0,rows without a drug are excluded from drug-association counts
+VA rows var_pheno_ann,14579,14579,0,primary key unique
+VA rows var_pheno_ann with >=1 drug,13639,13639,0,rows without a drug are excluded from drug-association counts
+VA rows var_fa_ann,2198,2198,0,primary key unique
+VA rows var_fa_ann with >=1 drug,1531,1531,0,rows without a drug are excluded from drug-association counts
+VA (drug-linked) distinct rsID: raw -> normalised,7024,7024,0,as for SA
+VA (drug-linked) distinct star/named haplotypes: raw -> normalised,604,604,0,as for SA
+VA (drug-linked) distinct all variant+haplotype: raw -> normalised,7629,7629,0,as for SA
+SA+VA distinct variant+haplotype: union of per-source counts -> distinct,10912,7642,-3270,entities annotated in both SA and VA counted once
+"tokens excluded from variant/haplotype counts (metabolizer groups, gene-level placeholders)",133,133,0,"e.g. 'CYP2D6 poor metabolizer', 'GSTM1 haplotype': not a defined variant or allele"

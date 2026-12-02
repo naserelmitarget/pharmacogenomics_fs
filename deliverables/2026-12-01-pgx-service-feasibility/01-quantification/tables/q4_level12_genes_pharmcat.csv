@@ -1,0 +1,49 @@
+gene,n_entities,best_level,n_T2,n_T3,pharmcat_gene
+(no gene in SA),1,1A,1,1,PharmCAT position (no gene)
+CFTR,47,1A,45,44,VCF-matched
+RYR1,39,1A,39,39,VCF-matched
+CYP2C9,22,1A,22,22,VCF-matched
+DPYD,21,1A,21,21,VCF-matched
+TPMT,20,1A,20,20,VCF-matched
+CYP2B6,14,1A,13,10,VCF-matched
+CYP2C19,14,1A,14,14,VCF-matched
+NAT2,10,1A,8,8,VCF-matched
+NUDT15,9,1A,9,9,VCF-matched
+CYP3A4,7,1A,5,5,VCF-matched
+SLCO1B1,7,1A,7,7,VCF-matched
+VKORC1,7,1A,1,1,VCF-matched
+CYP3A5,4,1A,4,4,VCF-matched
+IFNL3,3,1B,1,1,VCF-matched
+CACNA1S,2,1A,2,2,VCF-matched
+G6PD,2,1A,2,2,VCF-matched
+UGT1A1,2,1A,1,1,VCF-matched
+ABCG2,1,1A,1,1,VCF-matched
+CYP4F2,1,1A,1,1,VCF-matched
+F2,1,2B,1,0,VCF-matched
+F5,1,2B,1,0,VCF-matched
+CYP2A6,26,1B,0,0,no
+HLA-C,6,2B,0,0,no
+EGFR,2,1A,0,0,no
+IFNL4,2,1B,1,1,no
+ITPA,2,2B,0,0,no
+ACE,1,2A,0,0,no
+ADD1,1,2B,0,0,no
+ADRB2,1,2A,0,0,no
+ALDH2,1,2B,0,0,no
+APOE,1,2B,0,0,no
+ATIC,1,2B,0,0,no
+CES1,1,2B,0,0,no
+CHRNA5,1,2B,0,0,no
+FCGR3A,1,2B,0,0,no
+HLA-DPB1,1,2B,0,0,no
+HLA-DRB1,1,2B,0,0,no
+MTHFR,1,2A,0,0,no
+SCN1A,1,2B,0,0,no
+SLC19A1,1,2A,0,0,no
+SLC28A3,1,2B,0,0,no
+TNF,1,2B,0,0,no
+XRCC1,1,2B,0,0,no
+CYP2D6,38,1A,38,22,outside call
+HLA-B,8,1A,3,3,outside call
+MT-RNR1,3,1A,3,3,outside call
+HLA-A,2,1A,1,1,outside call

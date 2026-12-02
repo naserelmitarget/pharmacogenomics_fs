@@ -1,0 +1,18 @@
+{
+  "_comment": "Edit here, not in the code. All thresholds used by the quantification scripts.",
+  "level_order": ["1A", "1B", "2A", "2B", "3", "4"],
+  "level12": ["1A", "1B", "2A", "2B"],
+  "level1": ["1A", "1B"],
+  "cpic_level_order": ["A", "A/B", "B", "B/C", "C", "C/D", "D", "Retired"],
+  "fda_testing_order": ["Testing Required", "Testing Recommended", "Actionable PGx", "Informative PGx", "No Clinical PGx", "(blank: label annotated, no testing level)"],
+  "guideline_sources_of_interest": ["CPIC", "DPWG"],
+  "variant_entity_types": ["rsID", "HGVS/positional"],
+  "haplotype_entity_types": ["star_allele", "named_haplotype"],
+  "gene_phenotype_group_regex": "metaboli[sz]er|acetylator|deficiency|\\bactivity\\b|\\bfunction\\b",
+  "va_positive_filter": {"Significance": "yes", "Is/Is Not associated": "Associated with"},
+  "splice_canonical_max_offset": 2,
+  "splice_region_max_offset": 8,
+  "near_intronic_max_offset": 50,
+  "padding_sensitivity_bp": [2, 8, 20, 50, 100, 150],
+  "pharmcat_level_for_coverage": ["1A", "1B", "2A", "2B"]
+}

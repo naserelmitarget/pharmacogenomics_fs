@@ -1,0 +1,17 @@
+gene,Near Eastern_actionable_allele_freq,other_groups_median,other_groups_min,other_groups_max,highest_group,lowest_group,ratio_focus_to_median,focus_rank_of_9,n_subjects_focus_max,n_subjects_focus_min
+CYP3A5,0.878058,0.709864,0.520591,0.925896,European,Sub-Saharan African,1.237,2,1958,1958
+CYP4F2,0.56158,0.410769,0.076234,0.572251,Central/South Asian,African American/Afro-Caribbean,1.367,2,3882,3882
+CYP2D6,0.483258,0.394624,0.232184,0.577053,East Asian,American,1.225,4,3254,3254
+CYP2B6,0.461,0.406717,0.293067,0.64,Oceanian,East Asian,1.133,3,206,206
+VKORC1,0.453579,0.393309,0.101333,0.866491,East Asian,African American/Afro-Caribbean,1.153,3,2332,2332
+CYP2C19,0.327749,0.386656,0.207816,0.812901,Oceanian,American,0.848,7,5703,5703
+UGT1A1,0.319889,0.411556,0.04321,0.518804,African American/Afro-Caribbean,Oceanian,0.777,6,866,866
+CYP2C9,0.218173,0.133134,0.044887,0.225981,Central/South Asian,Oceanian,1.639,2,72975,72975
+SLCO1B1,0.2,0.069742,0.0,0.343741,European,Oceanian,2.868,3,162,162
+ABCG2,0.0653,0.1518,0.005846,0.3071,East Asian,Sub-Saharan African,0.43,7,5182,5182
+HLA-B,0.042311,0.044537,0.027746,0.135999,Central/South Asian,Latino,0.95,6,273147,273147
+TPMT,0.034389,0.044835,0.01863,0.078508,Sub-Saharan African,Central/South Asian,0.767,5,4816,4816
+HLA-A,0.01113,0.029731,0.007987,0.061688,American,Sub-Saharan African,0.374,6,273277,273277
+MT-RNR1,0.00142,0.002727,0.002055,0.019567,East Asian,European,0.521,5,4936,4936
+RYR1,0.00043,0.000242,0.000201,0.00063,European,East Asian,1.779,2,1198972,1198972
+CACNA1S,0.0,6e-05,1.5e-05,0.000109,East Asian,European,0.0,5,10076,10076

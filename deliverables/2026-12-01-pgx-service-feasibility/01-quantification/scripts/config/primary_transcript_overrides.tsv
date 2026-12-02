@@ -1,0 +1,2 @@
+gene	primary_transcript_prefix	tag	note
+UGT1A1	NM_000463	[high]	UGT1A locus: every first exon lies in the introns of the other UGT1A transcripts, so the frequency proxy picks a UGT1A6 transcript; NM_000463 is the UGT1A1 RefSeq

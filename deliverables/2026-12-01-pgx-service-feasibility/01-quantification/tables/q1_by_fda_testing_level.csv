@@ -1,0 +1,8 @@
+FDA testing level,n_fda_label_pairs,n_fda_genes,n_fda_drugs,n_variants_best,n_haplotypes_best,n_variants_any,n_haplotypes_any,n_level1A_1B_entities_any,n_genes(SA-linked),n_drugs(SA-linked),n_gene_drug_pairs(SA-linked)
+Testing Required,272.0,96.0,149.0,158,15,158,15,77,13,24,27
+Testing Recommended,12.0,6.0,9.0,9,49,9,53,32,4,6,9
+Actionable PGx,151.0,29.0,103.0,98,89,99,97,109,13,42,49
+Informative PGx,92.0,25.0,70.0,33,35,35,82,57,13,34,37
+No Clinical PGx,49.0,19.0,39.0,1,0,2,25,9,3,10,10
+"(blank: label annotated, no testing level)",301.0,139.0,140.0,14,9,23,22,18,11,13,15
+(no FDA testing level),,,,2291,241,2414,364,137,1084,616,3540

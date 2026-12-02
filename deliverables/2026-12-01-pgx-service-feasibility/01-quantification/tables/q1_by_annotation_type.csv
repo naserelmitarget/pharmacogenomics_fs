@@ -1,0 +1,7 @@
+annotation_type,n_variants(rsID+HGVS),n_haplotypes(star+named),n_genes,n_drugs
+clinical (SA) only,12,1,6,13
+variant annotation (VA) only,4192,167,1411,614
+both SA and VA,2833,437,1122,1073
+VA: var_drug_ann,3818,282,1253,1055
+VA: var_pheno_ann,3827,356,1364,1081
+VA: var_fa_ann,672,289,147,781

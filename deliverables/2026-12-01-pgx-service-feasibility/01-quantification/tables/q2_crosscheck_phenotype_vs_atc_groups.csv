@@ -1,0 +1,18 @@
+pheno_groups,Cardiovascular (incl. lipids and thrombosis),Dermatology,Gastroenterology/hepatology,Haematology,Immunology/inflammatory/rheumatology,Infectious disease,Metabolic/endocrine,Musculoskeletal/other,Neurology,Oncology,Ophthalmology/ENT,Other/various,Pain and anaesthesia,Psychiatry,Renal/urology,Reproductive/obstetric,Respiratory,Substance use
+Cardiovascular (incl. lipids and thrombosis),448,4,19,2,4,9,2,1,1,17,18,0,20,8,1,51,1,0
+Gastroenterology/hepatology,7,2,10,0,9,0,0,0,0,6,2,0,4,0,0,0,0,0
+Haematology,0,0,0,0,4,2,0,0,0,30,0,19,1,0,0,0,0,0
+Immunology/inflammatory/rheumatology,1,5,4,2,219,1,7,0,0,88,3,0,0,0,0,0,5,0
+Infectious disease,0,3,11,0,82,263,0,0,0,7,0,0,0,1,0,0,0,0
+Metabolic/endocrine,21,1,2,0,1,0,93,3,0,10,0,1,1,4,0,5,0,1
+Musculoskeletal/other,17,0,0,0,0,0,0,5,2,0,0,0,2,0,0,0,0,0
+Neurology,7,1,1,1,29,2,1,0,134,8,6,0,18,15,0,2,1,1
+Oncology,26,19,35,2,167,2,1,4,0,1498,22,1,19,1,0,3,17,0
+Ophthalmology/ENT,2,2,2,0,2,0,0,0,0,9,12,0,0,0,0,0,2,0
+Pain and anaesthesia,3,0,0,0,3,0,0,0,6,4,2,0,105,6,0,1,7,3
+Psychiatry,1,2,0,0,0,0,2,0,9,0,0,2,0,781,0,2,0,0
+Renal/urology,3,5,0,0,5,9,0,0,0,1,0,0,0,0,4,0,0,0
+Reproductive/obstetric,1,0,0,0,0,0,3,2,0,6,0,0,0,1,0,7,0,1
+Respiratory,41,15,41,0,16,1,1,0,0,0,14,1,29,0,0,0,147,0
+Substance use,0,74,2,0,0,5,0,0,2,0,24,74,113,33,0,0,27,241
+Transplantation,1,68,3,0,105,2,0,0,0,22,22,0,0,0,0,0,1,0

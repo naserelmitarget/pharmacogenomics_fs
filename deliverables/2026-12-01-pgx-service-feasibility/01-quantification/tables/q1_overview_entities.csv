@@ -1,0 +1,16 @@
+scope,count_basis,n_rsID,n_HGVS/positional,n_star_allele,n_named_haplotype,n_gene_phenotype_group,n_gene_level_placeholder,n_variants(rsID+HGVS),n_haplotypes(star+named),n_genes,n_drugs,n_gene_drug_pairs
+"SA (clinical/summary annotations, all levels)",raw,2845,0,433,5,0,3,2845,438,1089,659,3687
+"SA (clinical/summary annotations, all levels)",dedup,2845,0,433,5,0,3,2845,438,1089,659,3687
+"SA (clinical/summary annotations, all levels)",core-collapsed,2845,0,428,5,0,3,2845,433,1089,659,3687
+VA drug-linked (any significance),raw,7024,1,595,9,122,11,7025,604,1996,1141,9213
+VA drug-linked (any significance),dedup,7024,1,595,9,122,11,7025,604,1996,1141,9213
+VA drug-linked (any significance),core-collapsed,7024,1,584,9,122,11,7025,593,1996,1141,9213
+"VA drug-linked, significant & 'Associated with'",raw,4018,0,473,8,91,6,4018,481,1498,980,6032
+"VA drug-linked, significant & 'Associated with'",dedup,4018,0,473,8,91,6,4018,481,1498,980,6032
+"VA drug-linked, significant & 'Associated with'",core-collapsed,4018,0,464,8,91,6,4018,472,1498,980,6032
+SA or VA drug-linked,raw,7036,1,595,10,122,11,7037,605,2017,1149,9379
+SA or VA drug-linked,dedup,7036,1,595,10,122,11,7037,605,2017,1149,9379
+SA or VA drug-linked,core-collapsed,7036,1,584,10,122,11,7037,594,2017,1149,9379
+SA or VA drug-linked positive,raw,4393,0,543,10,91,6,4393,553,1604,1020,6506
+SA or VA drug-linked positive,dedup,4393,0,543,10,91,6,4393,553,1604,1020,6506
+SA or VA drug-linked positive,core-collapsed,4393,0,534,10,91,6,4393,544,1604,1020,6506
