@@ -1,0 +1,16 @@
+openFDA API usage notification
+Timestamp: 2026-12-01
+
+The openfda_database skill was used to query the openFDA API.
+Users MUST review the terms of service and license at:
+  https://open.fda.gov/apis/
+  https://open.fda.gov/license
+
+openFDA data is provided by the U.S. Food and Drug Administration. Data are
+not for clinical decision-making without independent verification against the
+official FDA-approved prescribing information. openFDA data are generally in
+the public domain (U.S. Government work), but see the license page for details
+and for attribution/disclaimer requirements.
+
+Notification text recorded automatically at the time of first use in this
+workspace.

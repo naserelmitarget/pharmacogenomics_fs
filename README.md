@@ -14,6 +14,7 @@ Last updated 2026-12-02.
 |---|---|
 | **The five questions answered** | [report/ANSWERS.md](report/ANSWERS.md) |
 | **How to install and run it on your VCF** | [report/technical/RUNBOOK.md](report/technical/RUNBOOK.md) |
+| **Install and run on gVCF files, step by step** | [report/technical/INSTALL_RUN_GVCF.md](report/technical/INSTALL_RUN_GVCF.md) |
 | **A review of your 33 papers** | [report/review/REVIEW.md](report/review/REVIEW.md) |
 | The slides | [presentation/PGx_Oman_Feasibility.pptx](presentation/PGx_Oman_Feasibility.pptx) |
 | The master data table | [report/actionable/](report/actionable/) |
@@ -36,8 +37,10 @@ Last updated 2026-12-02.
 ## The answer, in six lines
 
 1. **It works.** A complete pipeline was built and run on this server. One
-   genome goes from sequencing data to a prescribing report in about 80 seconds,
-   calling 21 of 25 genes.
+   genome goes from sequencing data to a prescribing report in about 80 seconds.
+   Run on 99 genomes: 12 of the 21 attemptable genes were cleanly called in at
+   least 90% of them, and allele frequencies agreed with CPIC in 38 of 39
+   ancestry comparisons. The four hard genes still need outside callers.
 2. **The marginal cost is low** when the sequencing already exists. The
    interpretation software is free and open.
 3. **The honest scope is about 131 variants**, not the 7,000 a catalogue count

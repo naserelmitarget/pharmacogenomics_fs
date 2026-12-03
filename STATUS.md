@@ -9,7 +9,7 @@ Last updated 2026-12-02. See [README.md](README.md) for what this project is.
 | Conda environment | Built at `pgx/envs/pgx`. bcftools 1.25, samtools 1.25, htslib 1.25, whatshap 2.8, Java 27, Python 3.11, DuckDB 2.0.1, python-pptx, matplotlib. All native aarch64. | `bash pgx/env/02_check_toolchain.sh` passes |
 | PharmCAT | `pgkb/pharmcat:3.4.0`, native arm64, digest pinned. Allele definitions 2026-07-13-11-40. | runs with `--network none` |
 | gVCF preparation | DRAGEN WGS gVCF: 98,888 records in the PGx regions expanded to 1,546,424 per-base records in 12 s | `pgx/run/prepare_gvcf.sh` |
-| Full pipeline | One sample, VCF to report, 67 s. 21 of 25 genes called. The 4 not called were exactly CYP2D6, HLA-A, HLA-B, MT-RNR1. | `work/out/HG03683/` |
+| Full pipeline | 99 genomes in 12 min 38 s, none failed. 12 of 21 attemptable genes cleanly called in at least 90% of genomes. CYP2D6, HLA-A, HLA-B, MT-RNR1 not called, as expected. | `work/out/cohort1000g/` |
 | Quality gate | 18,694 of 1,541,048 genotypes (1.2%) converted to no-calls at DP 20 / GQ 20 | `*.qc_gate.tsv` |
 | Provenance | Image digest, data version, tool versions, input checksum, gate settings, all recorded per run | `*.provenance.json` |
 | Reference data | ClinPGx bulk (release 2026-11-05), 22 CPIC tables, PharmCAT positions, gnomAD ancestry frequencies for 60 PGx variants | `work/refs/`, `work/clinpgx/` |

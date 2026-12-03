@@ -1,0 +1,4 @@
+https://pgx-documentation.readthedocs.io/en/latest/graphical_overview.html
+https://pgx-db.org/swagger/
+https://pharmcat.clinpgx.org/
+

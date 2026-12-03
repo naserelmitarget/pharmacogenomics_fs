@@ -1,0 +1,163 @@
+gene	group	phenotype	n_samples	n_called_samples	proportion	actionable
+ABCG2	AFR	Normal Function	29	29	1.000000	no
+ABCG2	AMR	Normal Function	19	24	0.791667	no
+ABCG2	AMR	Decreased Function	5	24	0.208333	yes
+ABCG2	EAS	Normal Function	11	12	0.916667	no
+ABCG2	EAS	Decreased Function	1	12	0.083333	yes
+ABCG2	EUR	Normal Function	13	15	0.866667	no
+ABCG2	EUR	Decreased Function	2	15	0.133333	yes
+ABCG2	SAS	Normal Function	14	18	0.777778	no
+ABCG2	SAS	Decreased Function	4	18	0.222222	yes
+CACNA1S	AFR	Uncertain Susceptibility	29	29	1.000000	yes
+CACNA1S	AMR	Uncertain Susceptibility	24	24	1.000000	yes
+CACNA1S	EAS	Uncertain Susceptibility	12	12	1.000000	yes
+CACNA1S	EUR	Uncertain Susceptibility	15	15	1.000000	yes
+CACNA1S	SAS	Uncertain Susceptibility	17	17	1.000000	yes
+CFTR	AFR	ivacaftor non-responsive in CF patients	20	20	1.000000	yes
+CFTR	AMR	ivacaftor non-responsive in CF patients	15	16	0.937500	yes
+CFTR	AMR	ivacaftor responsive in CF patients	1	16	0.062500	yes
+CFTR	EAS	ivacaftor non-responsive in CF patients	8	8	1.000000	yes
+CFTR	EUR	ivacaftor non-responsive in CF patients	10	12	0.833333	yes
+CFTR	EUR	ivacaftor responsive in CF patients	2	12	0.166667	yes
+CFTR	SAS	ivacaftor non-responsive in CF patients	12	12	1.000000	yes
+CYP2B6	AFR	Intermediate Metabolizer	4	6	0.666667	yes
+CYP2B6	AFR	Normal Metabolizer	2	6	0.333333	no
+CYP2B6	AMR	Intermediate Metabolizer	2	5	0.400000	yes
+CYP2B6	AMR	Normal Metabolizer	2	5	0.400000	no
+CYP2B6	AMR	Poor Metabolizer	1	5	0.200000	yes
+CYP2B6	EAS	Intermediate Metabolizer	3	3	1.000000	yes
+CYP2B6	EUR	Normal Metabolizer	3	4	0.750000	no
+CYP2B6	EUR	Intermediate Metabolizer	1	4	0.250000	yes
+CYP2B6	SAS	Intermediate Metabolizer	4	7	0.571429	yes
+CYP2B6	SAS	Normal Metabolizer	2	7	0.285714	no
+CYP2B6	SAS	Indeterminate	1	7	0.142857	no
+CYP2C19	AFR	Intermediate Metabolizer	10	29	0.344828	yes
+CYP2C19	AFR	Normal Metabolizer	9	29	0.310345	no
+CYP2C19	AFR	Rapid Metabolizer	9	29	0.310345	yes
+CYP2C19	AFR	Ultrarapid Metabolizer	1	29	0.034483	yes
+CYP2C19	AMR	Normal Metabolizer	14	24	0.583333	no
+CYP2C19	AMR	Intermediate Metabolizer	6	24	0.250000	yes
+CYP2C19	AMR	Ultrarapid Metabolizer	2	24	0.083333	yes
+CYP2C19	AMR	Rapid Metabolizer	2	24	0.083333	yes
+CYP2C19	EAS	Intermediate Metabolizer	4	11	0.363636	yes
+CYP2C19	EAS	Normal Metabolizer	3	11	0.272727	no
+CYP2C19	EAS	Poor Metabolizer	2	11	0.181818	yes
+CYP2C19	EAS	Rapid Metabolizer	2	11	0.181818	yes
+CYP2C19	EUR	Intermediate Metabolizer	7	15	0.466667	yes
+CYP2C19	EUR	Normal Metabolizer	5	15	0.333333	no
+CYP2C19	EUR	Rapid Metabolizer	2	15	0.133333	yes
+CYP2C19	EUR	Poor Metabolizer	1	15	0.066667	yes
+CYP2C19	SAS	Intermediate Metabolizer	8	17	0.470588	yes
+CYP2C19	SAS	Normal Metabolizer	5	17	0.294118	no
+CYP2C19	SAS	Rapid Metabolizer	3	17	0.176471	yes
+CYP2C19	SAS	Poor Metabolizer	1	17	0.058824	yes
+CYP2C9	AFR	Normal Metabolizer	21	27	0.777778	no
+CYP2C9	AFR	Intermediate Metabolizer	6	27	0.222222	yes
+CYP2C9	AMR	Normal Metabolizer	18	21	0.857143	no
+CYP2C9	AMR	Intermediate Metabolizer	2	21	0.095238	yes
+CYP2C9	AMR	Poor Metabolizer	1	21	0.047619	yes
+CYP2C9	EAS	Normal Metabolizer	12	12	1.000000	no
+CYP2C9	EUR	Normal Metabolizer	9	12	0.750000	no
+CYP2C9	EUR	Intermediate Metabolizer	3	12	0.250000	yes
+CYP2C9	SAS	Intermediate Metabolizer	10	17	0.588235	yes
+CYP2C9	SAS	Normal Metabolizer	6	17	0.352941	no
+CYP2C9	SAS	Poor Metabolizer	1	17	0.058824	yes
+CYP3A4	AFR	Normal Metabolizer	25	25	1.000000	no
+CYP3A4	AMR	Normal Metabolizer	22	22	1.000000	no
+CYP3A4	EAS	Normal Metabolizer	7	7	1.000000	no
+CYP3A4	EUR	Normal Metabolizer	7	9	0.777778	no
+CYP3A4	EUR	Intermediate Metabolizer	2	9	0.222222	yes
+CYP3A4	SAS	Normal Metabolizer	15	16	0.937500	no
+CYP3A4	SAS	Intermediate Metabolizer	1	16	0.062500	yes
+CYP3A5	AFR	Intermediate Metabolizer	13	29	0.448276	yes
+CYP3A5	AFR	Normal Metabolizer	11	29	0.379310	no
+CYP3A5	AFR	Poor Metabolizer	5	29	0.172414	yes
+CYP3A5	AMR	Poor Metabolizer	16	24	0.666667	yes
+CYP3A5	AMR	Intermediate Metabolizer	7	24	0.291667	yes
+CYP3A5	AMR	Normal Metabolizer	1	24	0.041667	no
+CYP3A5	EAS	Poor Metabolizer	6	10	0.600000	yes
+CYP3A5	EAS	Intermediate Metabolizer	4	10	0.400000	yes
+CYP3A5	EUR	Poor Metabolizer	14	15	0.933333	yes
+CYP3A5	EUR	Intermediate Metabolizer	1	15	0.066667	yes
+CYP3A5	SAS	Poor Metabolizer	11	18	0.611111	yes
+CYP3A5	SAS	Intermediate Metabolizer	4	18	0.222222	yes
+CYP3A5	SAS	Normal Metabolizer	3	18	0.166667	no
+DPYD	AFR	Normal Metabolizer	6	8	0.750000	no
+DPYD	AFR	Indeterminate	2	8	0.250000	no
+DPYD	AMR	Normal Metabolizer	13	13	1.000000	no
+DPYD	EAS	Normal Metabolizer	3	3	1.000000	no
+DPYD	EUR	Normal Metabolizer	3	4	0.750000	no
+DPYD	EUR	Intermediate Metabolizer	1	4	0.250000	yes
+DPYD	SAS	Normal Metabolizer	7	7	1.000000	no
+G6PD	AFR	Normal	10	16	0.625000	no
+G6PD	AFR	Variable	5	16	0.312500	yes
+G6PD	AFR	Deficient	1	16	0.062500	yes
+G6PD	AMR	Normal	16	16	1.000000	no
+G6PD	EAS	Normal	7	7	1.000000	no
+G6PD	EUR	Normal	10	10	1.000000	no
+G6PD	SAS	Normal	9	11	0.818182	no
+G6PD	SAS	Indeterminate	2	11	0.181818	no
+NAT2	AFR	Intermediate Metabolizer	10	22	0.454545	yes
+NAT2	AFR	Poor Metabolizer	9	22	0.409091	yes
+NAT2	AFR	Rapid Metabolizer	2	22	0.090909	yes
+NAT2	AFR	Indeterminate	1	22	0.045455	no
+NAT2	AMR	Poor Metabolizer	8	13	0.615385	yes
+NAT2	AMR	Intermediate Metabolizer	5	13	0.384615	yes
+NAT2	EAS	Intermediate Metabolizer	4	7	0.571429	yes
+NAT2	EAS	Rapid Metabolizer	3	7	0.428571	yes
+NAT2	EUR	Intermediate Metabolizer	5	8	0.625000	yes
+NAT2	EUR	Poor Metabolizer	2	8	0.250000	yes
+NAT2	EUR	Rapid Metabolizer	1	8	0.125000	yes
+NAT2	SAS	Poor Metabolizer	7	12	0.583333	yes
+NAT2	SAS	Intermediate Metabolizer	4	12	0.333333	yes
+NAT2	SAS	Rapid Metabolizer	1	12	0.083333	yes
+NUDT15	AFR	Normal Metabolizer	26	26	1.000000	no
+NUDT15	AMR	Normal Metabolizer	22	24	0.916667	no
+NUDT15	AMR	Intermediate Metabolizer	2	24	0.083333	yes
+NUDT15	EAS	Normal Metabolizer	7	10	0.700000	no
+NUDT15	EAS	Intermediate Metabolizer	3	10	0.300000	yes
+NUDT15	EUR	Normal Metabolizer	15	15	1.000000	no
+NUDT15	SAS	Normal Metabolizer	15	18	0.833333	no
+NUDT15	SAS	Intermediate Metabolizer	3	18	0.166667	yes
+RYR1	AFR	Uncertain Susceptibility	15	15	1.000000	yes
+RYR1	AMR	Uncertain Susceptibility	5	5	1.000000	yes
+RYR1	EAS	Uncertain Susceptibility	6	6	1.000000	yes
+RYR1	EUR	Uncertain Susceptibility	6	6	1.000000	yes
+RYR1	SAS	Uncertain Susceptibility	7	7	1.000000	yes
+SLCO1B1	AFR	Normal Function	11	18	0.611111	no
+SLCO1B1	AFR	Decreased Function	5	18	0.277778	yes
+SLCO1B1	AFR	Indeterminate	2	18	0.111111	no
+SLCO1B1	AMR	Normal Function	9	11	0.818182	no
+SLCO1B1	AMR	Indeterminate	1	11	0.090909	no
+SLCO1B1	AMR	Increased Function	1	11	0.090909	yes
+SLCO1B1	EAS	Normal Function	4	4	1.000000	no
+SLCO1B1	EUR	Normal Function	6	8	0.750000	no
+SLCO1B1	EUR	Decreased Function	1	8	0.125000	yes
+SLCO1B1	EUR	Increased Function	1	8	0.125000	yes
+SLCO1B1	SAS	Normal Function	10	11	0.909091	no
+SLCO1B1	SAS	Decreased Function	1	11	0.090909	yes
+TPMT	AFR	Normal Metabolizer	25	28	0.892857	no
+TPMT	AFR	Intermediate Metabolizer	2	28	0.071429	yes
+TPMT	AFR	Indeterminate	1	28	0.035714	no
+TPMT	AMR	Normal Metabolizer	22	23	0.956522	no
+TPMT	AMR	Intermediate Metabolizer	1	23	0.043478	yes
+TPMT	EAS	Normal Metabolizer	12	12	1.000000	no
+TPMT	EUR	Normal Metabolizer	9	11	0.818182	no
+TPMT	EUR	Intermediate Metabolizer	1	11	0.090909	yes
+TPMT	EUR	Poor Metabolizer	1	11	0.090909	yes
+TPMT	SAS	Normal Metabolizer	17	17	1.000000	no
+UGT1A1	AFR	Intermediate Metabolizer	17	30	0.566667	yes
+UGT1A1	AFR	Poor Metabolizer	7	30	0.233333	yes
+UGT1A1	AFR	Normal Metabolizer	6	30	0.200000	no
+UGT1A1	AMR	Intermediate Metabolizer	11	23	0.478261	yes
+UGT1A1	AMR	Normal Metabolizer	8	23	0.347826	no
+UGT1A1	AMR	Poor Metabolizer	4	23	0.173913	yes
+UGT1A1	EAS	Intermediate Metabolizer	6	12	0.500000	yes
+UGT1A1	EAS	Normal Metabolizer	5	12	0.416667	no
+UGT1A1	EAS	Poor Metabolizer	1	12	0.083333	yes
+UGT1A1	EUR	Normal Metabolizer	8	15	0.533333	no
+UGT1A1	EUR	Intermediate Metabolizer	6	15	0.400000	yes
+UGT1A1	EUR	Poor Metabolizer	1	15	0.066667	yes
+UGT1A1	SAS	Intermediate Metabolizer	6	17	0.352941	yes
+UGT1A1	SAS	Normal Metabolizer	6	17	0.352941	no
+UGT1A1	SAS	Poor Metabolizer	5	17	0.294118	yes

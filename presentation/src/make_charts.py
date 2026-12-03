@@ -12,7 +12,7 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import pandas as pd
 
-ROOT = "/home/NASER/PHARMACOGENOMICS"
+ROOT = os.environ.get("PGX_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2])
 ACT = f"{ROOT}/report/actionable"
 POP = f"{ROOT}/report/population"
 OUT = f"{ROOT}/presentation/assets"

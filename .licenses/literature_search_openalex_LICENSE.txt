@@ -1,0 +1,2 @@
+NOTIFICATION (2026-12-01): User notified to check terms at https://help.openalex.org/
+and to always check the license of papers retrieved by this skill for restrictions.

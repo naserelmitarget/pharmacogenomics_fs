@@ -1,0 +1,4 @@
+Europe PMC usage notification
+Recorded: 2026-12-01
+User notified to review terms at https://europepmc.org/ and to always check the
+license of individual retrieved papers for restrictions.

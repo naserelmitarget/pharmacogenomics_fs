@@ -1,0 +1,33 @@
+# Core PGx environment. Verified to solve and install on Linux aarch64
+# (Kunpeng 920, Huawei Cloud EulerOS) on 2026-12-01.
+#
+# Create with:  bash pgx/env/00_create_env.sh
+# This file is the record of intent; the lock file produced by that script
+# (pgx/env/environment.lock.txt) is the version of record for a run.
+name: pgx
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.11
+  # htslib stack. PharmCAT 3.4.0 requires bcftools/samtools >= 1.18 and
+  # recommends >= 1.24; the preprocessor calls them directly.
+  - bcftools>=1.24
+  - samtools>=1.24
+  - htslib>=1.24          # provides bgzip and tabix
+  # PharmCAT 3.4.0 is built for Java 17+. The system JDK on this host is 11,
+  # which cannot run it, so the env carries its own JDK.
+  - openjdk>=17
+  # Read-backed phasing. Matters for TPMT *3A vs *3B/*3C and CYP2B6.
+  - whatshap>=2.0
+  # Analysis and scripting
+  - pandas
+  - pysam
+  - pyyaml
+  - requests
+  # Local reference database, charts and slide generation. Added after the
+  # first version of this file; without them the scripts in pgx/db,
+  # pgx/analysis and presentation/src fail on import.
+  - python-duckdb
+  - matplotlib
+  - python-pptx

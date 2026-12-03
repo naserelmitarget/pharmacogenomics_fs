@@ -14,7 +14,7 @@ from pptx.dml.color import RGBColor
 from pptx.enum.text import MSO_ANCHOR, PP_ALIGN
 from pptx.util import Emu, Inches, Pt
 
-ROOT = "/home/NASER/PHARMACOGENOMICS"
+ROOT = os.environ.get("PGX_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2])
 ASSETS = f"{ROOT}/presentation/assets"
 OUT = f"{ROOT}/presentation/PGx_Oman_Feasibility.pptx"
 

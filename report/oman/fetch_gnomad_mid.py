@@ -77,7 +77,8 @@ DEFAULT_DATASET = "gnomad_r4"
 # for individuals who did not fall into a labelled group.
 POPS = ["afr", "amr", "asj", "eas", "fin", "mid", "nfe", "sas", "remaining", "ami"]
 
-PHARMCAT_VCF = "/home/NASER/PHARMACOGENOMICS/PharmCAT/pharmcat_positions.vcf"
+PHARMCAT_VCF = os.path.join(os.environ.get("PGX_ROOT") or str(__import__("pathlib").Path(__file__).resolve().parents[2]),
+                            "PharmCAT", "pharmcat_positions.vcf")
 
 # ---------------------------------------------------------------------------
 # The built-in panel. (gene, rsid_or_variant_id, human-readable allele label)

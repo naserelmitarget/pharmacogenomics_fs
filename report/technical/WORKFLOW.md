@@ -137,24 +137,51 @@ unresolved. Never resolve them to the first listed option. `[judgement]`
 | PharmCAT | `pgkb/pharmcat:3.4.0`, native arm64, runs with `--network none`. |
 | gVCF preparation | 1 sample, DRAGEN WGS gVCF: 98,888 records in the PGx regions expanded to 1,546,424 per-base records in 12 s. |
 | Full pipeline | VCF to report in 67 s wall time for one sample. |
-| Calls obtained | 21 genes called from the VCF; the 4 not called were exactly CYP2D6, HLA-A, HLA-B and MT-RNR1. |
+| Genes attempted | 21 genes attempted from the VCF; CYP2D6, HLA-A, HLA-B and MT-RNR1 were not called, as expected. How often each of the 21 was cleanly called is measured across 99 genomes below. |
 | QC gate | 18,694 of 1,541,048 genotypes (1.2%) converted to no-calls at DP 20 / GQ 20. |
 | Reference data | ClinPGx bulk, 22 CPIC tables including population frequencies, PharmCAT positions. |
 | Local database | DuckDB, 92 tables, 1,100,311 rows, 69.5 MB, built in 9.1 s. |
 
-A cohort run across the 99 available 1000 Genomes samples was prepared but not
-executed: the permission system declined it. The manifest and the batch runner
-are ready, so it is a single command when authorised.
+**Cohort run, 99 genomes** (1000 Genomes demo set, DRAGEN gVCFs, five ancestries).
+All 99 completed with no failures, in 12 minutes 38 seconds.
+
+| Result | Value |
+|---|---|
+| Genes cleanly called in at least 90% of genomes | 12 of 21 (ABCG2, CACNA1S, CYP2C19, CYP3A5, CYP4F2, F2, F5, IFNL3, NUDT15, TPMT, UGT1A1, VKORC1) |
+| Cleanly called in 50 to 89% | 6 of 21 (CFTR, CYP2C9, CYP3A4, G6PD, NAT2, SLCO1B1) |
+| Cleanly called in under 50% | 3 of 21 (CYP2B6, DPYD, RYR1) |
+| Mean clean-call share across the 21 | 80% |
+| Agreement with CPIC allele frequencies by ancestry | 38 of 39 comparisons, once CYP4F2 `*3` and `*4` are counted together (`report/population/cohort_vs_cpic_validation.csv`) |
+
+"Cleanly called" excludes calls flagged as conditional or ambiguous. The causes
+of the lowest rates are only partly understood. DPYD returns no diplotype for
+unphased data by PharmCAT's design. For CYP2B6, G6PD, RYR1 and SLCO1B1 the cause
+was not identified: relaxing the depth gate from 20 to 10 helped NAT2 on one
+genome but not CYP2B6 or RYR1.
+
+**Two silent failures were found only because the run was done at cohort
+scale**, and both are now fixed in `run_pgx_from_vcf.sh`:
+
+1. A soft-masked reference gave lower-case REF bases that PharmCAT silently
+   dropped (VKORC1 uncalled in 56 of 99 genomes).
+2. `pharmcat_positions.vcf` carries a built-in all-reference sample named
+   `PharmCAT`; merging it produced a second report per genome, which the
+   collator then read in place of the real one.
+
+Neither raised an error. This is the strongest argument in the project for the
+validation phase: a single-genome test passed with both bugs present.
+
+The comparison with CPIC is a plausibility check, not validation. The cohort is
+small (8 to 30 individuals per ancestry), includes related people, and CPIC
+groups are pooled across studies.
 
 ## 7. Scale
 
-One sample takes roughly 80 s end to end from a gVCF, almost all of it in
-PharmCAT itself. On this host, 12 concurrent samples at 6 threads each is
-comfortable and leaves most of the machine free. That is of order 500 samples
-per hour, so throughput is not the constraint. `[judgement, extrapolated from
-one verified sample]`
+One sample takes roughly 80 s end to end from a gVCF. Measured: 99 genomes in
+12 minutes 38 seconds with 12 samples at 6 threads each, about 470 an hour, so
+throughput is not the constraint. `[measured]`
 
-The constraints are validation, the three missing callers, and reporting.
+The constraints are validation, the outside callers, and reporting.
 
 ## 8. Build order
 

@@ -1,0 +1,2476 @@
+sample_id	population	superpop	sex	gene	call_status	diplotype	phenotype	n_missing_positions	actionable
+HG00403	CHS	EAS	male	CYP2D6	not_called			0	no
+HG00403	CHS	EAS	male	HLA-A	not_called			0	no
+HG00403	CHS	EAS	male	HLA-B	not_called			0	no
+HG00403	CHS	EAS	male	MT-RNR1	not_called			0	no
+HG00403	CHS	EAS	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG00403	CHS	EAS	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG00403	CHS	EAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG00403	CHS	EAS	male	NUDT15	called_with_missing_positions	*1/*3	Intermediate Metabolizer	0	no
+HG00403	CHS	EAS	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG00403	CHS	EAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG00403	CHS	EAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00403	CHS	EAS	male	CYP2C19	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00403	CHS	EAS	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00403	CHS	EAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00403	CHS	EAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG00403	CHS	EAS	male	CYP4F2	called	*1/*3		0	no
+HG00403	CHS	EAS	male	DPYD	called	Reference/c.85T>C (*9A)	Normal Metabolizer	0	no
+HG00403	CHS	EAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00403	CHS	EAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00403	CHS	EAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG00403	CHS	EAS	male	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+HG00403	CHS	EAS	male	SLCO1B1	called	*1/*1	Normal Function	0	no
+HG00403	CHS	EAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00403	CHS	EAS	male	UGT1A1	called	*1/*6	Intermediate Metabolizer	0	yes
+HG00403	CHS	EAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG00404	CHS	EAS	female	CYP2D6	not_called			0	no
+HG00404	CHS	EAS	female	HLA-A	not_called			0	no
+HG00404	CHS	EAS	female	HLA-B	not_called			0	no
+HG00404	CHS	EAS	female	MT-RNR1	not_called			0	no
+HG00404	CHS	EAS	female	NAT2	not_called	no call		0	no
+HG00404	CHS	EAS	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG00404	CHS	EAS	female	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG00404	CHS	EAS	female	CYP3A5	called_with_missing_positions	*3/*3	Poor Metabolizer	0	no
+HG00404	CHS	EAS	female	DPYD	called_with_missing_positions	Reference/c.2194G>A (*6)	Normal Metabolizer	0	no
+HG00404	CHS	EAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG00404	CHS	EAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00404	CHS	EAS	female	CYP2C19	called	*2/*2	Poor Metabolizer	0	yes
+HG00404	CHS	EAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00404	CHS	EAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00404	CHS	EAS	female	CYP4F2	called	*1/*3		0	no
+HG00404	CHS	EAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00404	CHS	EAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00404	CHS	EAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG00404	CHS	EAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG00404	CHS	EAS	female	NUDT15	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00404	CHS	EAS	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00404	CHS	EAS	female	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG00404	CHS	EAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00404	CHS	EAS	female	UGT1A1	called	*1/*6	Intermediate Metabolizer	0	yes
+HG00404	CHS	EAS	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG00405	CHS	EAS	female	CYP2D6	not_called			0	no
+HG00405	CHS	EAS	female	DPYD	not_called	c.85T>C (*9A) AND c.2194G>A (*6)		0	no
+HG00405	CHS	EAS	female	HLA-A	not_called			0	no
+HG00405	CHS	EAS	female	HLA-B	not_called			0	no
+HG00405	CHS	EAS	female	MT-RNR1	not_called			0	no
+HG00405	CHS	EAS	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG00405	CHS	EAS	female	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG00405	CHS	EAS	female	CYP3A5	called_with_missing_positions	*3/*3	Poor Metabolizer	0	no
+HG00405	CHS	EAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG00405	CHS	EAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00405	CHS	EAS	female	CYP2C19	called	*2/*3	Poor Metabolizer	0	yes
+HG00405	CHS	EAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00405	CHS	EAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00405	CHS	EAS	female	CYP4F2	called	*1/*3		0	no
+HG00405	CHS	EAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00405	CHS	EAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00405	CHS	EAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG00405	CHS	EAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG00405	CHS	EAS	female	NAT2	called	*4/*4	Rapid Metabolizer	0	yes
+HG00405	CHS	EAS	female	NUDT15	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00405	CHS	EAS	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00405	CHS	EAS	female	SLCO1B1	called	*1/*37	Normal Function	0	no
+HG00405	CHS	EAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00405	CHS	EAS	female	UGT1A1	called	*1/*6	Intermediate Metabolizer	0	yes
+HG00405	CHS	EAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG00406	CHS	EAS	male	CYP2D6	not_called			0	no
+HG00406	CHS	EAS	male	HLA-A	not_called			0	no
+HG00406	CHS	EAS	male	HLA-B	not_called			0	no
+HG00406	CHS	EAS	male	MT-RNR1	not_called			0	no
+HG00406	CHS	EAS	male	CYP2B6	called_with_missing_positions	*1/*4	Rapid Metabolizer	0	no
+HG00406	CHS	EAS	male	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG00406	CHS	EAS	male	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+HG00406	CHS	EAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG00406	CHS	EAS	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG00406	CHS	EAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG00406	CHS	EAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00406	CHS	EAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG00406	CHS	EAS	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG00406	CHS	EAS	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00406	CHS	EAS	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00406	CHS	EAS	male	CYP4F2	called	*1/*4		0	no
+HG00406	CHS	EAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00406	CHS	EAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00406	CHS	EAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG00406	CHS	EAS	male	NAT2	called	*4/*4	Rapid Metabolizer	0	yes
+HG00406	CHS	EAS	male	NUDT15	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00406	CHS	EAS	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG00406	CHS	EAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00406	CHS	EAS	male	UGT1A1	called	*6/*80+*28	Poor Metabolizer	0	yes
+HG00406	CHS	EAS	male	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG00407	CHS	EAS	female	CYP2D6	not_called			0	no
+HG00407	CHS	EAS	female	HLA-A	not_called			0	no
+HG00407	CHS	EAS	female	HLA-B	not_called			0	no
+HG00407	CHS	EAS	female	MT-RNR1	not_called			0	no
+HG00407	CHS	EAS	female	SLCO1B1	ambiguous	*15/*37 OR *37/*45	Decreased Function / Decreased Function	0	no
+HG00407	CHS	EAS	female	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG00407	CHS	EAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG00407	CHS	EAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00407	CHS	EAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG00407	CHS	EAS	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG00407	CHS	EAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00407	CHS	EAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00407	CHS	EAS	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00407	CHS	EAS	female	CYP4F2	called	*1/*1		0	no
+HG00407	CHS	EAS	female	DPYD	called	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG00407	CHS	EAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00407	CHS	EAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00407	CHS	EAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG00407	CHS	EAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG00407	CHS	EAS	female	NAT2	called	*4/*7	Intermediate Metabolizer	0	yes
+HG00407	CHS	EAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG00407	CHS	EAS	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00407	CHS	EAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00407	CHS	EAS	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG00407	CHS	EAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG00408	CHS	EAS	female	CYP2D6	not_called			0	no
+HG00408	CHS	EAS	female	HLA-A	not_called			0	no
+HG00408	CHS	EAS	female	HLA-B	not_called			0	no
+HG00408	CHS	EAS	female	MT-RNR1	not_called			0	no
+HG00408	CHS	EAS	female	SLCO1B1	ambiguous	*15/*15 OR *15/*37 OR *15/*42 OR *15/*45 OR *37/*37 OR *37/*42 OR *37/*45 OR *42/*42 OR *42/*45 OR *45/*45	Poor Function / Decreased Function / Possible Decreased Function / Poor Function / Normal Function / Indeterminate / Decreased Function / Indeterminate / Possible Decreased Function / Poor Function	0	no
+HG00408	CHS	EAS	female	CYP2B6	called_with_missing_positions	*1/*4	Rapid Metabolizer	0	no
+HG00408	CHS	EAS	female	DPYD	called_with_missing_positions	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG00408	CHS	EAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG00408	CHS	EAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00408	CHS	EAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG00408	CHS	EAS	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG00408	CHS	EAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00408	CHS	EAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00408	CHS	EAS	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00408	CHS	EAS	female	CYP4F2	called	*1/*1		0	no
+HG00408	CHS	EAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00408	CHS	EAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00408	CHS	EAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG00408	CHS	EAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG00408	CHS	EAS	female	NAT2	called	*4/*7	Intermediate Metabolizer	0	yes
+HG00408	CHS	EAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG00408	CHS	EAS	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00408	CHS	EAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00408	CHS	EAS	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG00408	CHS	EAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG00551	PUR	AMR	female	CYP2D6	not_called			0	no
+HG00551	PUR	AMR	female	HLA-A	not_called			0	no
+HG00551	PUR	AMR	female	HLA-B	not_called			0	no
+HG00551	PUR	AMR	female	MT-RNR1	not_called			0	no
+HG00551	PUR	AMR	female	CYP2B6	called_with_missing_positions	*1/*5	Normal Metabolizer	0	no
+HG00551	PUR	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG00551	PUR	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00551	PUR	AMR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG00551	PUR	AMR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG00551	PUR	AMR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00551	PUR	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00551	PUR	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG00551	PUR	AMR	female	CYP4F2	called	*4/*4		0	no
+HG00551	PUR	AMR	female	DPYD	called	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG00551	PUR	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00551	PUR	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00551	PUR	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG00551	PUR	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG00551	PUR	AMR	female	NAT2	called	*5/*7	Poor Metabolizer	0	yes
+HG00551	PUR	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG00551	PUR	AMR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00551	PUR	AMR	female	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG00551	PUR	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00551	PUR	AMR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG00551	PUR	AMR	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG00552	PUR	AMR	male	CYP2D6	not_called			0	no
+HG00552	PUR	AMR	male	HLA-A	not_called			0	no
+HG00552	PUR	AMR	male	HLA-B	not_called			0	no
+HG00552	PUR	AMR	male	MT-RNR1	not_called			0	no
+HG00552	PUR	AMR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG00552	PUR	AMR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG00552	PUR	AMR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG00552	PUR	AMR	male	NAT2	called_with_missing_positions	*5/*7	Poor Metabolizer	0	no
+HG00552	PUR	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG00552	PUR	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG00552	PUR	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00552	PUR	AMR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG00552	PUR	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00552	PUR	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00552	PUR	AMR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG00552	PUR	AMR	male	CYP4F2	called	*1/*4		0	no
+HG00552	PUR	AMR	male	DPYD	called	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG00552	PUR	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00552	PUR	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00552	PUR	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG00552	PUR	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG00552	PUR	AMR	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG00552	PUR	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00552	PUR	AMR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG00552	PUR	AMR	male	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG00553	PUR	AMR	male	CYP2D6	not_called			0	no
+HG00553	PUR	AMR	male	HLA-A	not_called			0	no
+HG00553	PUR	AMR	male	HLA-B	not_called			0	no
+HG00553	PUR	AMR	male	MT-RNR1	not_called			0	no
+HG00553	PUR	AMR	male	NAT2	not_called	no call		0	no
+HG00553	PUR	AMR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG00553	PUR	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG00553	PUR	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG00553	PUR	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00553	PUR	AMR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG00553	PUR	AMR	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG00553	PUR	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG00553	PUR	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00553	PUR	AMR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00553	PUR	AMR	male	CYP4F2	called	*1/*3		0	no
+HG00553	PUR	AMR	male	DPYD	called	Reference/c.85T>C (*9A)	Normal Metabolizer	0	no
+HG00553	PUR	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00553	PUR	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00553	PUR	AMR	male	G6PD	called	B (reference)	Normal	0	no
+HG00553	PUR	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG00553	PUR	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG00553	PUR	AMR	male	SLCO1B1	called	*27/*37	Indeterminate	0	no
+HG00553	PUR	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00553	PUR	AMR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG00553	PUR	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG00554	PUR	AMR	female	CYP2D6	not_called			0	no
+HG00554	PUR	AMR	female	HLA-A	not_called			0	no
+HG00554	PUR	AMR	female	HLA-B	not_called			0	no
+HG00554	PUR	AMR	female	MT-RNR1	not_called			0	no
+HG00554	PUR	AMR	female	NAT2	not_called	no call		0	no
+HG00554	PUR	AMR	female	CYP2B6	ambiguous	*6/*17 OR *9/*17	Intermediate Metabolizer / Intermediate Metabolizer	0	no
+HG00554	PUR	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG00554	PUR	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00554	PUR	AMR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG00554	PUR	AMR	female	CYP2C19	called	*1/*38	Normal Metabolizer	0	no
+HG00554	PUR	AMR	female	CYP2C9	called	*2/*3	Poor Metabolizer	0	yes
+HG00554	PUR	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00554	PUR	AMR	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00554	PUR	AMR	female	CYP4F2	called	*1/*4		0	no
+HG00554	PUR	AMR	female	DPYD	called	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG00554	PUR	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00554	PUR	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00554	PUR	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG00554	PUR	AMR	female	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG00554	PUR	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG00554	PUR	AMR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00554	PUR	AMR	female	SLCO1B1	called	*1/*14	Normal Function	0	no
+HG00554	PUR	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00554	PUR	AMR	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG00554	PUR	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG00555	PUR	AMR	female	CYP2D6	not_called			0	no
+HG00555	PUR	AMR	female	HLA-A	not_called			0	no
+HG00555	PUR	AMR	female	HLA-B	not_called			0	no
+HG00555	PUR	AMR	female	MT-RNR1	not_called			0	no
+HG00555	PUR	AMR	female	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG00555	PUR	AMR	female	DPYD	called_with_missing_positions	Reference/c.85T>C (*9A)	Normal Metabolizer	0	no
+HG00555	PUR	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG00555	PUR	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00555	PUR	AMR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG00555	PUR	AMR	female	CYP2C19	called	*1/*38	Normal Metabolizer	0	no
+HG00555	PUR	AMR	female	CYP2C9	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00555	PUR	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG00555	PUR	AMR	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG00555	PUR	AMR	female	CYP4F2	called	*3/*4		0	no
+HG00555	PUR	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG00555	PUR	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG00555	PUR	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG00555	PUR	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG00555	PUR	AMR	female	NAT2	called	*5/*7	Poor Metabolizer	0	yes
+HG00555	PUR	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG00555	PUR	AMR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG00555	PUR	AMR	female	SLCO1B1	called	*14/*37	Normal Function	0	no
+HG00555	PUR	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG00555	PUR	AMR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG00555	PUR	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01075	PUR	AMR	male	CYP2D6	not_called			0	no
+HG01075	PUR	AMR	male	DPYD	not_called	c.1627A>G (*5) AND c.2194G>A (*6)		0	no
+HG01075	PUR	AMR	male	HLA-A	not_called			0	no
+HG01075	PUR	AMR	male	HLA-B	not_called			0	no
+HG01075	PUR	AMR	male	MT-RNR1	not_called			0	no
+HG01075	PUR	AMR	male	NAT2	not_called	no call		0	no
+HG01075	PUR	AMR	male	SLCO1B1	ambiguous	*15/*37 OR *37/*45	Decreased Function / Decreased Function	0	no
+HG01075	PUR	AMR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01075	PUR	AMR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01075	PUR	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01075	PUR	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01075	PUR	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01075	PUR	AMR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01075	PUR	AMR	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG01075	PUR	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01075	PUR	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01075	PUR	AMR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01075	PUR	AMR	male	CYP4F2	called	*1/*1		0	no
+HG01075	PUR	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01075	PUR	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01075	PUR	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01075	PUR	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01075	PUR	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01075	PUR	AMR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01075	PUR	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01112	CLM	AMR	male	CYP2D6	not_called			0	no
+HG01112	CLM	AMR	male	DPYD	not_called	c.1627A>G (*5) AND c.2194G>A (*6)		0	no
+HG01112	CLM	AMR	male	HLA-A	not_called			0	no
+HG01112	CLM	AMR	male	HLA-B	not_called			0	no
+HG01112	CLM	AMR	male	MT-RNR1	not_called			0	no
+HG01112	CLM	AMR	male	SLCO1B1	ambiguous	*15/*15 OR *15/*45 OR *45/*45	Poor Function / Poor Function / Poor Function	0	no
+HG01112	CLM	AMR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01112	CLM	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01112	CLM	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG01112	CLM	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01112	CLM	AMR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01112	CLM	AMR	male	CYP2B6	called	*6/*6	Poor Metabolizer	0	yes
+HG01112	CLM	AMR	male	CYP2C19	called	*17/*17	Ultrarapid Metabolizer	0	yes
+HG01112	CLM	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01112	CLM	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01112	CLM	AMR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01112	CLM	AMR	male	CYP4F2	called	*1/*4		0	no
+HG01112	CLM	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01112	CLM	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01112	CLM	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01112	CLM	AMR	male	NAT2	called	*5/*5	Poor Metabolizer	0	yes
+HG01112	CLM	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01112	CLM	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01112	CLM	AMR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01112	CLM	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01113	CLM	AMR	female	CYP2D6	not_called			0	no
+HG01113	CLM	AMR	female	HLA-A	not_called			0	no
+HG01113	CLM	AMR	female	HLA-B	not_called			0	no
+HG01113	CLM	AMR	female	MT-RNR1	not_called			0	no
+HG01113	CLM	AMR	female	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG01113	CLM	AMR	female	DPYD	called_with_missing_positions	Reference/c.85T>C (*9A)	Normal Metabolizer	0	no
+HG01113	CLM	AMR	female	RYR1	called_with_missing_positions	Reference/c.11266C>G	Uncertain Susceptibility	0	no
+HG01113	CLM	AMR	female	SLCO1B1	called_with_missing_positions	*1/*5	Decreased Function	0	no
+HG01113	CLM	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01113	CLM	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01113	CLM	AMR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01113	CLM	AMR	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG01113	CLM	AMR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01113	CLM	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01113	CLM	AMR	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG01113	CLM	AMR	female	CYP4F2	called	*1/*1		0	no
+HG01113	CLM	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01113	CLM	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01113	CLM	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01113	CLM	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01113	CLM	AMR	female	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+HG01113	CLM	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01113	CLM	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01113	CLM	AMR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG01113	CLM	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01114	CLM	AMR	female	CYP2D6	not_called			0	no
+HG01114	CLM	AMR	female	HLA-A	not_called			0	no
+HG01114	CLM	AMR	female	HLA-B	not_called			0	no
+HG01114	CLM	AMR	female	MT-RNR1	not_called			0	no
+HG01114	CLM	AMR	female	CYP2B6	ambiguous	*1/*6 OR *1/*9	Intermediate Metabolizer / Intermediate Metabolizer	0	no
+HG01114	CLM	AMR	female	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+HG01114	CLM	AMR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG01114	CLM	AMR	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01114	CLM	AMR	female	RYR1	called_with_missing_positions	Reference/c.11266C>G	Uncertain Susceptibility	0	no
+HG01114	CLM	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01114	CLM	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01114	CLM	AMR	female	CYP2C19	called	*2/*17	Intermediate Metabolizer	0	yes
+HG01114	CLM	AMR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01114	CLM	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01114	CLM	AMR	female	CYP4F2	called	*1/*1		0	no
+HG01114	CLM	AMR	female	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG01114	CLM	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01114	CLM	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01114	CLM	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01114	CLM	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01114	CLM	AMR	female	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG01114	CLM	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01114	CLM	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01114	CLM	AMR	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01114	CLM	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01124	CLM	AMR	male	CYP2D6	not_called			0	no
+HG01124	CLM	AMR	male	HLA-A	not_called			0	no
+HG01124	CLM	AMR	male	HLA-B	not_called			0	no
+HG01124	CLM	AMR	male	MT-RNR1	not_called			0	no
+HG01124	CLM	AMR	male	NAT2	not_called	no call		0	no
+HG01124	CLM	AMR	male	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+HG01124	CLM	AMR	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG01124	CLM	AMR	male	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+HG01124	CLM	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01124	CLM	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01124	CLM	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01124	CLM	AMR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01124	CLM	AMR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01124	CLM	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01124	CLM	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01124	CLM	AMR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01124	CLM	AMR	male	CYP4F2	called	*1/*1		0	no
+HG01124	CLM	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01124	CLM	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01124	CLM	AMR	male	G6PD	called	B (reference)	Normal	0	no
+HG01124	CLM	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01124	CLM	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01124	CLM	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01124	CLM	AMR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01124	CLM	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01125	CLM	AMR	female	CYP2D6	not_called			0	no
+HG01125	CLM	AMR	female	HLA-A	not_called			0	no
+HG01125	CLM	AMR	female	HLA-B	not_called			0	no
+HG01125	CLM	AMR	female	MT-RNR1	not_called			0	no
+HG01125	CLM	AMR	female	NAT2	not_called	no call		0	no
+HG01125	CLM	AMR	female	CYP2B6	ambiguous	*1/*6 OR *1/*9	Intermediate Metabolizer / Intermediate Metabolizer	0	no
+HG01125	CLM	AMR	female	CYP4F2	ambiguous	*3/*3 OR *3/*4 OR *4/*4		0	no
+HG01125	CLM	AMR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01125	CLM	AMR	female	SLCO1B1	called_with_missing_positions	*1/*1	Normal Function	0	no
+HG01125	CLM	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01125	CLM	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01125	CLM	AMR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01125	CLM	AMR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01125	CLM	AMR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01125	CLM	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01125	CLM	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01125	CLM	AMR	female	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG01125	CLM	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01125	CLM	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01125	CLM	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01125	CLM	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01125	CLM	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01125	CLM	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01125	CLM	AMR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG01125	CLM	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01126	CLM	AMR	male	CYP2D6	not_called			0	no
+HG01126	CLM	AMR	male	HLA-A	not_called			0	no
+HG01126	CLM	AMR	male	HLA-B	not_called			0	no
+HG01126	CLM	AMR	male	MT-RNR1	not_called			0	no
+HG01126	CLM	AMR	male	NAT2	not_called	no call		0	no
+HG01126	CLM	AMR	male	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+HG01126	CLM	AMR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01126	CLM	AMR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01126	CLM	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01126	CLM	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01126	CLM	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01126	CLM	AMR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01126	CLM	AMR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01126	CLM	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01126	CLM	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01126	CLM	AMR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01126	CLM	AMR	male	CYP4F2	called	*1/*4		0	no
+HG01126	CLM	AMR	male	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG01126	CLM	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01126	CLM	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01126	CLM	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01126	CLM	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01126	CLM	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01126	CLM	AMR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01126	CLM	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01500	IBS	EUR	male	CYP2D6	not_called			0	no
+HG01500	IBS	EUR	male	HLA-A	not_called			0	no
+HG01500	IBS	EUR	male	HLA-B	not_called			0	no
+HG01500	IBS	EUR	male	MT-RNR1	not_called			0	no
+HG01500	IBS	EUR	male	SLCO1B1	ambiguous	*15/*20 OR *20/*45	Decreased Function / Decreased Function	0	no
+HG01500	IBS	EUR	male	CFTR	called_with_missing_positions	G576A/R668C	ivacaftor responsive in CF patients	0	no
+HG01500	IBS	EUR	male	CYP2C9	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01500	IBS	EUR	male	DPYD	called_with_missing_positions	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG01500	IBS	EUR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01500	IBS	EUR	male	RYR1	called_with_missing_positions	Reference/c.4999C>T	Uncertain Susceptibility	0	no
+HG01500	IBS	EUR	male	TPMT	called_with_missing_positions	*1/*3A	Intermediate Metabolizer	0	no
+HG01500	IBS	EUR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01500	IBS	EUR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01500	IBS	EUR	male	CYP2B6	called	*1/*5	Normal Metabolizer	0	no
+HG01500	IBS	EUR	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG01500	IBS	EUR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01500	IBS	EUR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG01500	IBS	EUR	male	CYP4F2	called	*4/*4		0	no
+HG01500	IBS	EUR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01500	IBS	EUR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01500	IBS	EUR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01500	IBS	EUR	male	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG01500	IBS	EUR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01500	IBS	EUR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01500	IBS	EUR	male	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG01501	IBS	EUR	female	CYP2D6	not_called			0	no
+HG01501	IBS	EUR	female	HLA-A	not_called			0	no
+HG01501	IBS	EUR	female	HLA-B	not_called			0	no
+HG01501	IBS	EUR	female	MT-RNR1	not_called			0	no
+HG01501	IBS	EUR	female	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01501	IBS	EUR	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01501	IBS	EUR	female	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+HG01501	IBS	EUR	female	SLCO1B1	called_with_missing_positions	*1/*1	Normal Function	0	no
+HG01501	IBS	EUR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01501	IBS	EUR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01501	IBS	EUR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01501	IBS	EUR	female	CYP2C19	called	*2/*17	Intermediate Metabolizer	0	yes
+HG01501	IBS	EUR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01501	IBS	EUR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01501	IBS	EUR	female	CYP4F2	called	*3/*4		0	no
+HG01501	IBS	EUR	female	F2	called	rs1799963 Prothrombin 20210A/rs1799963 reference (G)		0	no
+HG01501	IBS	EUR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01501	IBS	EUR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01501	IBS	EUR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01501	IBS	EUR	female	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+HG01501	IBS	EUR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01501	IBS	EUR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01501	IBS	EUR	female	TPMT	called	*1/*3A	Intermediate Metabolizer	0	yes
+HG01501	IBS	EUR	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01501	IBS	EUR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01502	IBS	EUR	male	CYP2D6	not_called			0	no
+HG01502	IBS	EUR	male	HLA-A	not_called			0	no
+HG01502	IBS	EUR	male	HLA-B	not_called			0	no
+HG01502	IBS	EUR	male	MT-RNR1	not_called			0	no
+HG01502	IBS	EUR	male	NAT2	not_called	no call		0	no
+HG01502	IBS	EUR	male	CYP2B6	called_with_missing_positions	*1/*5	Normal Metabolizer	0	no
+HG01502	IBS	EUR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01502	IBS	EUR	male	RYR1	called_with_missing_positions	Reference/c.4999C>T	Uncertain Susceptibility	0	no
+HG01502	IBS	EUR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01502	IBS	EUR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01502	IBS	EUR	male	CFTR	called	G576A/R668C	ivacaftor responsive in CF patients	0	yes
+HG01502	IBS	EUR	male	CYP2C19	called	*2/*17	Intermediate Metabolizer	0	yes
+HG01502	IBS	EUR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01502	IBS	EUR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01502	IBS	EUR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01502	IBS	EUR	male	CYP4F2	called	*4/*4		0	no
+HG01502	IBS	EUR	male	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG01502	IBS	EUR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01502	IBS	EUR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01502	IBS	EUR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01502	IBS	EUR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01502	IBS	EUR	male	SLCO1B1	called	*1/*20	Normal Function	0	no
+HG01502	IBS	EUR	male	TPMT	called	*3A/*3A	Poor Metabolizer	0	yes
+HG01502	IBS	EUR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01502	IBS	EUR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01503	IBS	EUR	male	CYP2D6	not_called			0	no
+HG01503	IBS	EUR	male	DPYD	not_called	c.85T>C (*9A) AND c.496A>G		0	no
+HG01503	IBS	EUR	male	HLA-A	not_called			0	no
+HG01503	IBS	EUR	male	HLA-B	not_called			0	no
+HG01503	IBS	EUR	male	MT-RNR1	not_called			0	no
+HG01503	IBS	EUR	male	NAT2	not_called	no call		0	no
+HG01503	IBS	EUR	male	CYP2B6	called_with_missing_positions	*1/*2	Normal Metabolizer	0	no
+HG01503	IBS	EUR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01503	IBS	EUR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01503	IBS	EUR	male	TPMT	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01503	IBS	EUR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01503	IBS	EUR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01503	IBS	EUR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01503	IBS	EUR	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG01503	IBS	EUR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01503	IBS	EUR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01503	IBS	EUR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01503	IBS	EUR	male	CYP4F2	called	*1/*1		0	no
+HG01503	IBS	EUR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01503	IBS	EUR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01503	IBS	EUR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG01503	IBS	EUR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01503	IBS	EUR	male	SLCO1B1	called	*14/*15	Decreased Function	0	yes
+HG01503	IBS	EUR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01503	IBS	EUR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01504	IBS	EUR	female	CYP2D6	not_called			0	no
+HG01504	IBS	EUR	female	DPYD	not_called	c.85T>C (*9A) AND c.496A>G AND c.1627A>G (*5)		0	no
+HG01504	IBS	EUR	female	HLA-A	not_called			0	no
+HG01504	IBS	EUR	female	HLA-B	not_called			0	no
+HG01504	IBS	EUR	female	MT-RNR1	not_called			0	no
+HG01504	IBS	EUR	female	NAT2	not_called	no call		0	no
+HG01504	IBS	EUR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG01504	IBS	EUR	female	CYP2B6	called_with_missing_positions	*2/*6	Intermediate Metabolizer	0	no
+HG01504	IBS	EUR	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01504	IBS	EUR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01504	IBS	EUR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01504	IBS	EUR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01504	IBS	EUR	female	CYP2C19	called	*1/*38	Normal Metabolizer	0	no
+HG01504	IBS	EUR	female	CYP2C9	called	*1/*3	Intermediate Metabolizer	0	yes
+HG01504	IBS	EUR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01504	IBS	EUR	female	CYP4F2	called	*1/*4		0	no
+HG01504	IBS	EUR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01504	IBS	EUR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01504	IBS	EUR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01504	IBS	EUR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01504	IBS	EUR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01504	IBS	EUR	female	SLCO1B1	called	*1/*20	Normal Function	0	no
+HG01504	IBS	EUR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01504	IBS	EUR	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01504	IBS	EUR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01505	IBS	EUR	male	CYP2D6	not_called			0	no
+HG01505	IBS	EUR	male	DPYD	not_called	c.85T>C (*9A) AND c.496A>G		0	no
+HG01505	IBS	EUR	male	G6PD	not_called			0	no
+HG01505	IBS	EUR	male	HLA-A	not_called			0	no
+HG01505	IBS	EUR	male	HLA-B	not_called			0	no
+HG01505	IBS	EUR	male	MT-RNR1	not_called			0	no
+HG01505	IBS	EUR	male	NAT2	not_called	no call		0	no
+HG01505	IBS	EUR	male	CYP2B6	called_with_missing_positions	*2/*2	Normal Metabolizer	0	no
+HG01505	IBS	EUR	male	CYP2C9	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01505	IBS	EUR	male	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01505	IBS	EUR	male	CYP4F2	called_with_missing_positions	*1/*4		0	no
+HG01505	IBS	EUR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01505	IBS	EUR	male	TPMT	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01505	IBS	EUR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01505	IBS	EUR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01505	IBS	EUR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01505	IBS	EUR	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG01505	IBS	EUR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01505	IBS	EUR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01505	IBS	EUR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01505	IBS	EUR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01505	IBS	EUR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01505	IBS	EUR	male	SLCO1B1	called	*14/*20	Increased Function	0	yes
+HG01505	IBS	EUR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01505	IBS	EUR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01565	PEL	AMR	male	CYP2D6	not_called			0	no
+HG01565	PEL	AMR	male	HLA-A	not_called			0	no
+HG01565	PEL	AMR	male	HLA-B	not_called			0	no
+HG01565	PEL	AMR	male	MT-RNR1	not_called			0	no
+HG01565	PEL	AMR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG01565	PEL	AMR	male	CYP4F2	called_with_missing_positions	*1/*1		0	no
+HG01565	PEL	AMR	male	DPYD	called_with_missing_positions	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG01565	PEL	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01565	PEL	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01565	PEL	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01565	PEL	AMR	male	CYP2B6	called	*1/*6	Intermediate Metabolizer	0	yes
+HG01565	PEL	AMR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01565	PEL	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01565	PEL	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01565	PEL	AMR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01565	PEL	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01565	PEL	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01565	PEL	AMR	male	G6PD	called	B (reference)	Normal	0	no
+HG01565	PEL	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG01565	PEL	AMR	male	NAT2	called	*7/*7	Poor Metabolizer	0	yes
+HG01565	PEL	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01565	PEL	AMR	male	SLCO1B1	called	*1/*37	Normal Function	0	no
+HG01565	PEL	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01565	PEL	AMR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG01565	PEL	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01566	PEL	AMR	female	CYP2D6	not_called			0	no
+HG01566	PEL	AMR	female	HLA-A	not_called			0	no
+HG01566	PEL	AMR	female	HLA-B	not_called			0	no
+HG01566	PEL	AMR	female	MT-RNR1	not_called			0	no
+HG01566	PEL	AMR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG01566	PEL	AMR	female	CYP2B6	called_with_missing_positions	*1/*22	Indeterminate	0	no
+HG01566	PEL	AMR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01566	PEL	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01566	PEL	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01566	PEL	AMR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01566	PEL	AMR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01566	PEL	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01566	PEL	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01566	PEL	AMR	female	CYP4F2	called	*1/*3		0	no
+HG01566	PEL	AMR	female	DPYD	called	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG01566	PEL	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01566	PEL	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01566	PEL	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01566	PEL	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG01566	PEL	AMR	female	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG01566	PEL	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01566	PEL	AMR	female	SLCO1B1	called	*1/*14	Normal Function	0	no
+HG01566	PEL	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01566	PEL	AMR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG01566	PEL	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01567	PEL	AMR	female	CYP2D6	not_called			0	no
+HG01567	PEL	AMR	female	HLA-A	not_called			0	no
+HG01567	PEL	AMR	female	HLA-B	not_called			0	no
+HG01567	PEL	AMR	female	MT-RNR1	not_called			0	no
+HG01567	PEL	AMR	female	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01567	PEL	AMR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01567	PEL	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01567	PEL	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01567	PEL	AMR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01567	PEL	AMR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01567	PEL	AMR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01567	PEL	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01567	PEL	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01567	PEL	AMR	female	CYP4F2	called	*1/*1		0	no
+HG01567	PEL	AMR	female	DPYD	called	c.1627A>G (*5)/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG01567	PEL	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01567	PEL	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01567	PEL	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01567	PEL	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG01567	PEL	AMR	female	NAT2	called	*5/*7	Poor Metabolizer	0	yes
+HG01567	PEL	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01567	PEL	AMR	female	SLCO1B1	called	*1/*1	Normal Function	0	no
+HG01567	PEL	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01567	PEL	AMR	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG01567	PEL	AMR	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG01571	PEL	AMR	male	CYP2D6	not_called			0	no
+HG01571	PEL	AMR	male	HLA-A	not_called			0	no
+HG01571	PEL	AMR	male	HLA-B	not_called			0	no
+HG01571	PEL	AMR	male	MT-RNR1	not_called			0	no
+HG01571	PEL	AMR	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG01571	PEL	AMR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01571	PEL	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01571	PEL	AMR	male	SLCO1B1	called_with_missing_positions	*1/*37	Normal Function	0	no
+HG01571	PEL	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01571	PEL	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01571	PEL	AMR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01571	PEL	AMR	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG01571	PEL	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01571	PEL	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01571	PEL	AMR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01571	PEL	AMR	male	CYP4F2	called	*1/*1		0	no
+HG01571	PEL	AMR	male	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG01571	PEL	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01571	PEL	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01571	PEL	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01571	PEL	AMR	male	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG01571	PEL	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01571	PEL	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01571	PEL	AMR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG01571	PEL	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01572	PEL	AMR	female	CYP2D6	not_called			0	no
+HG01572	PEL	AMR	female	HLA-A	not_called			0	no
+HG01572	PEL	AMR	female	HLA-B	not_called			0	no
+HG01572	PEL	AMR	female	MT-RNR1	not_called			0	no
+HG01572	PEL	AMR	female	NAT2	not_called	no call		0	no
+HG01572	PEL	AMR	female	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+HG01572	PEL	AMR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG01572	PEL	AMR	female	CYP2C9	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01572	PEL	AMR	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01572	PEL	AMR	female	DPYD	called_with_missing_positions	c.1627A>G (*5)/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG01572	PEL	AMR	female	RYR1	called_with_missing_positions	Reference/c.11266C>G	Uncertain Susceptibility	0	no
+HG01572	PEL	AMR	female	TPMT	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01572	PEL	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01572	PEL	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01572	PEL	AMR	female	CYP2B6	called	*1/*6	Intermediate Metabolizer	0	yes
+HG01572	PEL	AMR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01572	PEL	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01572	PEL	AMR	female	CYP4F2	called	*1/*1		0	no
+HG01572	PEL	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01572	PEL	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01572	PEL	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01572	PEL	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01572	PEL	AMR	female	NUDT15	called	*1/*6	Intermediate Metabolizer	0	yes
+HG01572	PEL	AMR	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG01572	PEL	AMR	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG01573	PEL	AMR	female	CYP2D6	not_called			0	no
+HG01573	PEL	AMR	female	HLA-A	not_called			0	no
+HG01573	PEL	AMR	female	HLA-B	not_called			0	no
+HG01573	PEL	AMR	female	MT-RNR1	not_called			0	no
+HG01573	PEL	AMR	female	NAT2	ambiguous	*5/*5 OR *5/*33 OR *33/*33	Poor Metabolizer / Poor Metabolizer / Poor Metabolizer	0	no
+HG01573	PEL	AMR	female	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+HG01573	PEL	AMR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG01573	PEL	AMR	female	CYP2B6	called_with_missing_positions	*6/*6	Poor Metabolizer	0	no
+HG01573	PEL	AMR	female	CYP2C9	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01573	PEL	AMR	female	DPYD	called_with_missing_positions	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG01573	PEL	AMR	female	RYR1	called_with_missing_positions	Reference/c.11266C>G	Uncertain Susceptibility	0	no
+HG01573	PEL	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01573	PEL	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01573	PEL	AMR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01573	PEL	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01573	PEL	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01573	PEL	AMR	female	CYP4F2	called	*1/*1		0	no
+HG01573	PEL	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01573	PEL	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01573	PEL	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01573	PEL	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG01573	PEL	AMR	female	NUDT15	called	*1/*6	Intermediate Metabolizer	0	yes
+HG01573	PEL	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01573	PEL	AMR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG01573	PEL	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01879	ACB	AFR	male	CYP2D6	not_called			0	no
+HG01879	ACB	AFR	male	DPYD	not_called	c.1371C>T AND c.1627A>G (*5)		0	no
+HG01879	ACB	AFR	male	HLA-A	not_called			0	no
+HG01879	ACB	AFR	male	HLA-B	not_called			0	no
+HG01879	ACB	AFR	male	MT-RNR1	not_called			0	no
+HG01879	ACB	AFR	male	CACNA1S	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01879	ACB	AFR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01879	ACB	AFR	male	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01879	ACB	AFR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01879	ACB	AFR	male	RYR1	called_with_missing_positions	Reference/c.4024A>G	Uncertain Susceptibility	0	no
+HG01879	ACB	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01879	ACB	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01879	ACB	AFR	male	CYP2C19	called	*17/*17	Ultrarapid Metabolizer	0	yes
+HG01879	ACB	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01879	ACB	AFR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG01879	ACB	AFR	male	CYP4F2	called	*2/*2		0	no
+HG01879	ACB	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01879	ACB	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01879	ACB	AFR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG01879	ACB	AFR	male	NAT2	called	*6/*14	Poor Metabolizer	0	yes
+HG01879	ACB	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01879	ACB	AFR	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG01879	ACB	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01879	ACB	AFR	male	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG01879	ACB	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01880	ACB	AFR	female	CYP2D6	not_called			0	no
+HG01880	ACB	AFR	female	HLA-A	not_called			0	no
+HG01880	ACB	AFR	female	HLA-B	not_called			0	no
+HG01880	ACB	AFR	female	MT-RNR1	not_called			0	no
+HG01880	ACB	AFR	female	NAT2	ambiguous	*4/*6 OR *4/*36 OR *4/*52 OR *4/*62 OR *6/*10 OR *6/*21 OR *6/*60 OR *6/*61 OR *10/*36 OR *10/*52 OR *10/*62 OR *21/*36 OR *21/*52 OR *21/*62 OR *36/*60 OR *36/*61 OR *52/*60 OR *52/*61 OR *60/*62 OR *61/*62	Intermediate Metabolizer / Intermediate Metabolizer / Intermediate Metabolizer / Intermediate Metabolizer / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate / Indeterminate	0	no
+HG01880	ACB	AFR	female	CYP2B6	called_with_missing_positions	*1/*17	Normal Metabolizer	0	no
+HG01880	ACB	AFR	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01880	ACB	AFR	female	G6PD	called_with_missing_positions	B (reference)/B (reference)	Normal	0	no
+HG01880	ACB	AFR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG01880	ACB	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01880	ACB	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01880	ACB	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01880	ACB	AFR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG01880	ACB	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01880	ACB	AFR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG01880	ACB	AFR	female	CYP4F2	called	*1/*1		0	no
+HG01880	ACB	AFR	female	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG01880	ACB	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01880	ACB	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01880	ACB	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG01880	ACB	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01880	ACB	AFR	female	SLCO1B1	called	*1/*31	Decreased Function	0	yes
+HG01880	ACB	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01880	ACB	AFR	female	UGT1A1	called	*36/*80+*28	Intermediate Metabolizer	0	yes
+HG01880	ACB	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01881	ACB	AFR	female	CYP2D6	not_called			0	no
+HG01881	ACB	AFR	female	HLA-A	not_called			0	no
+HG01881	ACB	AFR	female	HLA-B	not_called			0	no
+HG01881	ACB	AFR	female	MT-RNR1	not_called			0	no
+HG01881	ACB	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01881	ACB	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01881	ACB	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01881	ACB	AFR	female	CYP2B6	called	*1/*17	Normal Metabolizer	0	no
+HG01881	ACB	AFR	female	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG01881	ACB	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01881	ACB	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01881	ACB	AFR	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG01881	ACB	AFR	female	CYP4F2	called	*1/*2		0	no
+HG01881	ACB	AFR	female	DPYD	called	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG01881	ACB	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01881	ACB	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01881	ACB	AFR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG01881	ACB	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG01881	ACB	AFR	female	NAT2	called	*4/*14	Intermediate Metabolizer	0	yes
+HG01881	ACB	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01881	ACB	AFR	female	RYR1	called	Reference/c.4024A>G	Uncertain Susceptibility	0	yes
+HG01881	ACB	AFR	female	SLCO1B1	called	*31/*37	Decreased Function	0	yes
+HG01881	ACB	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01881	ACB	AFR	female	UGT1A1	called	*36/*80+*28	Intermediate Metabolizer	0	yes
+HG01881	ACB	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG01884	ACB	AFR	female	CYP2D6	not_called			0	no
+HG01884	ACB	AFR	female	HLA-A	not_called			0	no
+HG01884	ACB	AFR	female	HLA-B	not_called			0	no
+HG01884	ACB	AFR	female	MT-RNR1	not_called			0	no
+HG01884	ACB	AFR	female	SLCO1B1	ambiguous	*14/*44 OR *37/*43	Indeterminate / Indeterminate	0	no
+HG01884	ACB	AFR	female	CYP2B6	called_with_missing_positions	*6/*6	Poor Metabolizer	0	no
+HG01884	ACB	AFR	female	DPYD	called_with_missing_positions	Reference/c.1218G>A	Normal Metabolizer	0	no
+HG01884	ACB	AFR	female	NUDT15	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG01884	ACB	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01884	ACB	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01884	ACB	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01884	ACB	AFR	female	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG01884	ACB	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01884	ACB	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01884	ACB	AFR	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG01884	ACB	AFR	female	CYP4F2	called	*1/*1		0	no
+HG01884	ACB	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01884	ACB	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01884	ACB	AFR	female	G6PD	called	A- 202A_376G/B (reference)	Variable	0	yes
+HG01884	ACB	AFR	female	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG01884	ACB	AFR	female	NAT2	called	*14/*44	Indeterminate	0	no
+HG01884	ACB	AFR	female	RYR1	called	Reference/c.4024A>G	Uncertain Susceptibility	0	yes
+HG01884	ACB	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01884	ACB	AFR	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG01884	ACB	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01885	ACB	AFR	male	CYP2D6	not_called			0	no
+HG01885	ACB	AFR	male	HLA-A	not_called			0	no
+HG01885	ACB	AFR	male	HLA-B	not_called			0	no
+HG01885	ACB	AFR	male	MT-RNR1	not_called			0	no
+HG01885	ACB	AFR	male	NAT2	ambiguous	*5/*44 OR *33/*44	Indeterminate / Indeterminate	0	no
+HG01885	ACB	AFR	male	SLCO1B1	ambiguous	*37/*37 OR *37/*57 OR *57/*57	Normal Function /   /	0	no
+HG01885	ACB	AFR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG01885	ACB	AFR	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG01885	ACB	AFR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG01885	ACB	AFR	male	RYR1	called_with_missing_positions	c.4024A>G/c.4024A>G	Uncertain Susceptibility	0	no
+HG01885	ACB	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01885	ACB	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01885	ACB	AFR	male	CYP2C19	called	*17/*35	Intermediate Metabolizer	0	yes
+HG01885	ACB	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01885	ACB	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01885	ACB	AFR	male	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG01885	ACB	AFR	male	CYP4F2	called	*1/*1		0	no
+HG01885	ACB	AFR	male	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG01885	ACB	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG01885	ACB	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01885	ACB	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG01885	ACB	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01885	ACB	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01885	ACB	AFR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG01885	ACB	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG01956	ACB	AFR	female	CYP2D6	not_called			0	no
+HG01956	ACB	AFR	female	F2	not_called			0	no
+HG01956	ACB	AFR	female	HLA-A	not_called			0	no
+HG01956	ACB	AFR	female	HLA-B	not_called			0	no
+HG01956	ACB	AFR	female	MT-RNR1	not_called			0	no
+HG01956	ACB	AFR	female	SLCO1B1	ambiguous	*14/*44 OR *37/*43	Indeterminate / Indeterminate	0	no
+HG01956	ACB	AFR	female	CYP3A5	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG01956	ACB	AFR	female	DPYD	called_with_missing_positions	Reference/c.1218G>A	Normal Metabolizer	0	no
+HG01956	ACB	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG01956	ACB	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01956	ACB	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG01956	ACB	AFR	female	CYP2B6	called	*1/*6	Intermediate Metabolizer	0	yes
+HG01956	ACB	AFR	female	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG01956	ACB	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG01956	ACB	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG01956	ACB	AFR	female	CYP4F2	called	*1/*1		0	no
+HG01956	ACB	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG01956	ACB	AFR	female	G6PD	called	A- 202A_376G/B (reference)	Variable	0	yes
+HG01956	ACB	AFR	female	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG01956	ACB	AFR	female	NAT2	called	*7/*14	Poor Metabolizer	0	yes
+HG01956	ACB	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG01956	ACB	AFR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG01956	ACB	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG01956	ACB	AFR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG01956	ACB	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02015	KHV	EAS	male	CYP2D6	not_called			0	no
+HG02015	KHV	EAS	male	HLA-A	not_called			0	no
+HG02015	KHV	EAS	male	HLA-B	not_called			0	no
+HG02015	KHV	EAS	male	MT-RNR1	not_called			0	no
+HG02015	KHV	EAS	male	NAT2	not_called	no call		0	no
+HG02015	KHV	EAS	male	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+HG02015	KHV	EAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG02015	KHV	EAS	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG02015	KHV	EAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02015	KHV	EAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02015	KHV	EAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02015	KHV	EAS	male	CYP2B6	called	*1/*6	Intermediate Metabolizer	0	yes
+HG02015	KHV	EAS	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG02015	KHV	EAS	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02015	KHV	EAS	male	CYP3A4	called	*1/*4		0	no
+HG02015	KHV	EAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02015	KHV	EAS	male	CYP4F2	called	*1/*3		0	no
+HG02015	KHV	EAS	male	DPYD	called	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG02015	KHV	EAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02015	KHV	EAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02015	KHV	EAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG02015	KHV	EAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02015	KHV	EAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02015	KHV	EAS	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02015	KHV	EAS	male	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG02016	KHV	EAS	female	CYP2D6	not_called			0	no
+HG02016	KHV	EAS	female	HLA-A	not_called			0	no
+HG02016	KHV	EAS	female	HLA-B	not_called			0	no
+HG02016	KHV	EAS	female	MT-RNR1	not_called			0	no
+HG02016	KHV	EAS	female	NAT2	not_called	no call		0	no
+HG02016	KHV	EAS	female	SLCO1B1	ambiguous	*15/*37 OR *37/*45	Decreased Function / Decreased Function	0	no
+HG02016	KHV	EAS	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG02016	KHV	EAS	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02016	KHV	EAS	female	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+HG02016	KHV	EAS	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG02016	KHV	EAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02016	KHV	EAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02016	KHV	EAS	female	CYP2B6	called	*1/*6	Intermediate Metabolizer	0	yes
+HG02016	KHV	EAS	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG02016	KHV	EAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02016	KHV	EAS	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02016	KHV	EAS	female	CYP4F2	called	*3/*3		0	no
+HG02016	KHV	EAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02016	KHV	EAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02016	KHV	EAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG02016	KHV	EAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG02016	KHV	EAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02016	KHV	EAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02016	KHV	EAS	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02016	KHV	EAS	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG02017	KHV	EAS	male	CYP2D6	not_called			0	no
+HG02017	KHV	EAS	male	HLA-A	not_called			0	no
+HG02017	KHV	EAS	male	HLA-B	not_called			0	no
+HG02017	KHV	EAS	male	MT-RNR1	not_called			0	no
+HG02017	KHV	EAS	male	NAT2	not_called	no call		0	no
+HG02017	KHV	EAS	male	SLCO1B1	ambiguous	*1/*29 OR *1/*37	Indeterminate / Normal Function	0	no
+HG02017	KHV	EAS	male	CYP2B6	called_with_missing_positions	*1/*2	Normal Metabolizer	0	no
+HG02017	KHV	EAS	male	CYP3A4	called_with_missing_positions	*1/*4		0	no
+HG02017	KHV	EAS	male	DPYD	called_with_missing_positions	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG02017	KHV	EAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG02017	KHV	EAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG02017	KHV	EAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02017	KHV	EAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02017	KHV	EAS	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG02017	KHV	EAS	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02017	KHV	EAS	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG02017	KHV	EAS	male	CYP4F2	called	*1/*1		0	no
+HG02017	KHV	EAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02017	KHV	EAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02017	KHV	EAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG02017	KHV	EAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02017	KHV	EAS	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02017	KHV	EAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02017	KHV	EAS	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02017	KHV	EAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG02018	KHV	EAS	female	CYP2D6	not_called			0	no
+HG02018	KHV	EAS	female	DPYD	not_called	c.85T>C (*9A) AND c.1627A>G (*5)		0	no
+HG02018	KHV	EAS	female	HLA-A	not_called			0	no
+HG02018	KHV	EAS	female	HLA-B	not_called			0	no
+HG02018	KHV	EAS	female	MT-RNR1	not_called			0	no
+HG02018	KHV	EAS	female	SLCO1B1	ambiguous	*1/*30 OR *1/*37	Indeterminate / Normal Function	0	no
+HG02018	KHV	EAS	female	CYP2B6	called_with_missing_positions	*1/*4	Rapid Metabolizer	0	no
+HG02018	KHV	EAS	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG02018	KHV	EAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02018	KHV	EAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02018	KHV	EAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02018	KHV	EAS	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG02018	KHV	EAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02018	KHV	EAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02018	KHV	EAS	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02018	KHV	EAS	female	CYP4F2	called	*1/*3		0	no
+HG02018	KHV	EAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02018	KHV	EAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02018	KHV	EAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG02018	KHV	EAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG02018	KHV	EAS	female	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+HG02018	KHV	EAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02018	KHV	EAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02018	KHV	EAS	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02018	KHV	EAS	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG02019	KHV	EAS	female	CYP2D6	not_called			0	no
+HG02019	KHV	EAS	female	DPYD	not_called	c.85T>C (*9A) AND c.1627A>G (*5)		0	no
+HG02019	KHV	EAS	female	HLA-A	not_called			0	no
+HG02019	KHV	EAS	female	HLA-B	not_called			0	no
+HG02019	KHV	EAS	female	MT-RNR1	not_called			0	no
+HG02019	KHV	EAS	female	NAT2	ambiguous	*4/*6 OR *4/*62 OR *6/*57 OR *57/*62	Intermediate Metabolizer / Intermediate Metabolizer / Indeterminate / Indeterminate	0	no
+HG02019	KHV	EAS	female	SLCO1B1	ambiguous	*1/*15 OR *1/*37 OR *1/*42 OR *1/*45	Decreased Function / Normal Function / Indeterminate / Decreased Function	0	no
+HG02019	KHV	EAS	female	CYP2C19	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02019	KHV	EAS	female	CYP3A4	called_with_missing_positions	*1/*4		0	no
+HG02019	KHV	EAS	female	NUDT15	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02019	KHV	EAS	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG02019	KHV	EAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02019	KHV	EAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02019	KHV	EAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02019	KHV	EAS	female	CYP2B6	called	*4/*6	Intermediate Metabolizer	0	yes
+HG02019	KHV	EAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02019	KHV	EAS	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02019	KHV	EAS	female	CYP4F2	called	*3/*3		0	no
+HG02019	KHV	EAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02019	KHV	EAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02019	KHV	EAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG02019	KHV	EAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG02019	KHV	EAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02019	KHV	EAS	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02019	KHV	EAS	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG02020	KHV	EAS	male	CYP2D6	not_called			0	no
+HG02020	KHV	EAS	male	HLA-A	not_called			0	no
+HG02020	KHV	EAS	male	HLA-B	not_called			0	no
+HG02020	KHV	EAS	male	MT-RNR1	not_called			0	no
+HG02020	KHV	EAS	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02020	KHV	EAS	male	DPYD	called_with_missing_positions	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG02020	KHV	EAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG02020	KHV	EAS	male	SLCO1B1	called_with_missing_positions	*1/*37	Normal Function	0	no
+HG02020	KHV	EAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02020	KHV	EAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02020	KHV	EAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02020	KHV	EAS	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG02020	KHV	EAS	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02020	KHV	EAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02020	KHV	EAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02020	KHV	EAS	male	CYP4F2	called	*1/*1		0	no
+HG02020	KHV	EAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02020	KHV	EAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02020	KHV	EAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG02020	KHV	EAS	male	NAT2	called	*4/*4	Rapid Metabolizer	0	yes
+HG02020	KHV	EAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02020	KHV	EAS	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02020	KHV	EAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02020	KHV	EAS	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02020	KHV	EAS	male	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG02461	GWD	AFR	male	CYP2D6	not_called			0	no
+HG02461	GWD	AFR	male	HLA-A	not_called			0	no
+HG02461	GWD	AFR	male	HLA-B	not_called			0	no
+HG02461	GWD	AFR	male	MT-RNR1	not_called			0	no
+HG02461	GWD	AFR	male	CYP2B6	ambiguous	*1/*6 OR *1/*9	Intermediate Metabolizer / Intermediate Metabolizer	0	no
+HG02461	GWD	AFR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG02461	GWD	AFR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG02461	GWD	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02461	GWD	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02461	GWD	AFR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG02461	GWD	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02461	GWD	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02461	GWD	AFR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG02461	GWD	AFR	male	CYP4F2	called	*1/*1		0	no
+HG02461	GWD	AFR	male	DPYD	called	c.85T>C (*9A)/[c.85T>C (*9A) + c.1218G>A]	Indeterminate	0	no
+HG02461	GWD	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02461	GWD	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02461	GWD	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02461	GWD	AFR	male	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+HG02461	GWD	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02461	GWD	AFR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02461	GWD	AFR	male	SLCO1B1	called	*37/*41	Decreased Function	0	yes
+HG02461	GWD	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02461	GWD	AFR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02461	GWD	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02462	GWD	AFR	female	CYP2D6	not_called			0	no
+HG02462	GWD	AFR	female	DPYD	not_called	c.85T>C (*9A) AND c.1218G>A		0	no
+HG02462	GWD	AFR	female	HLA-A	not_called			0	no
+HG02462	GWD	AFR	female	HLA-B	not_called			0	no
+HG02462	GWD	AFR	female	MT-RNR1	not_called			0	no
+HG02462	GWD	AFR	female	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02462	GWD	AFR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG02462	GWD	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02462	GWD	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02462	GWD	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02462	GWD	AFR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG02462	GWD	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02462	GWD	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02462	GWD	AFR	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG02462	GWD	AFR	female	CYP4F2	called	*1/*4		0	no
+HG02462	GWD	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02462	GWD	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02462	GWD	AFR	female	G6PD	called	A/A- 968C_376G	Variable	0	yes
+HG02462	GWD	AFR	female	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02462	GWD	AFR	female	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG02462	GWD	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02462	GWD	AFR	female	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG02462	GWD	AFR	female	TPMT	called	*1/*3C	Intermediate Metabolizer	0	yes
+HG02462	GWD	AFR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02462	GWD	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02463	GWD	AFR	male	CYP2D6	not_called			0	no
+HG02463	GWD	AFR	male	HLA-A	not_called			0	no
+HG02463	GWD	AFR	male	HLA-B	not_called			0	no
+HG02463	GWD	AFR	male	MT-RNR1	not_called			0	no
+HG02463	GWD	AFR	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG02463	GWD	AFR	male	G6PD	called_with_missing_positions	A- 968C_376G	Deficient	0	no
+HG02463	GWD	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02463	GWD	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02463	GWD	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02463	GWD	AFR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG02463	GWD	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02463	GWD	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02463	GWD	AFR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG02463	GWD	AFR	male	CYP4F2	called	*1/*4		0	no
+HG02463	GWD	AFR	male	DPYD	called	[c.85T>C (*9A) + c.1218G>A]/[c.85T>C (*9A) + c.1218G>A]	Indeterminate	0	no
+HG02463	GWD	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02463	GWD	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02463	GWD	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02463	GWD	AFR	male	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG02463	GWD	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02463	GWD	AFR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02463	GWD	AFR	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG02463	GWD	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02463	GWD	AFR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02463	GWD	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02464	GWD	AFR	male	CYP2D6	not_called			0	no
+HG02464	GWD	AFR	male	DPYD	not_called	c.85T>C (*9A) AND c.557A>G AND c.1627A>G (*5)		0	no
+HG02464	GWD	AFR	male	G6PD	not_called			0	no
+HG02464	GWD	AFR	male	HLA-A	not_called			0	no
+HG02464	GWD	AFR	male	HLA-B	not_called			0	no
+HG02464	GWD	AFR	male	MT-RNR1	not_called			0	no
+HG02464	GWD	AFR	male	NAT2	not_called	no call		0	no
+HG02464	GWD	AFR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG02464	GWD	AFR	male	CYP2C9	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02464	GWD	AFR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG02464	GWD	AFR	male	SLCO1B1	called_with_missing_positions	*1/*37	Normal Function	0	no
+HG02464	GWD	AFR	male	TPMT	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02464	GWD	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02464	GWD	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02464	GWD	AFR	male	CYP2B6	called	*1/*50		0	no
+HG02464	GWD	AFR	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG02464	GWD	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02464	GWD	AFR	male	CYP3A5	called	*1/*7	Intermediate Metabolizer	0	yes
+HG02464	GWD	AFR	male	CYP4F2	called	*1/*1		0	no
+HG02464	GWD	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02464	GWD	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02464	GWD	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02464	GWD	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02464	GWD	AFR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02464	GWD	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02465	GWD	AFR	female	CYP2D6	not_called			0	no
+HG02465	GWD	AFR	female	HLA-A	not_called			0	no
+HG02465	GWD	AFR	female	HLA-B	not_called			0	no
+HG02465	GWD	AFR	female	MT-RNR1	not_called			0	no
+HG02465	GWD	AFR	female	NAT2	not_called	no call		0	no
+HG02465	GWD	AFR	female	CYP4F2	called_with_missing_positions	*1/*4		0	no
+HG02465	GWD	AFR	female	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+HG02465	GWD	AFR	female	NUDT15	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02465	GWD	AFR	female	RYR1	called_with_missing_positions	Reference/c.4024A>G	Uncertain Susceptibility	0	no
+HG02465	GWD	AFR	female	TPMT	called_with_missing_positions	*1/*24	Indeterminate	0	no
+HG02465	GWD	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02465	GWD	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02465	GWD	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02465	GWD	AFR	female	CYP2B6	called	*4/*6	Intermediate Metabolizer	0	yes
+HG02465	GWD	AFR	female	CYP2C19	called	*1/*35	Intermediate Metabolizer	0	yes
+HG02465	GWD	AFR	female	CYP2C9	called	*5/*11	Intermediate Metabolizer	0	yes
+HG02465	GWD	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02465	GWD	AFR	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG02465	GWD	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02465	GWD	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02465	GWD	AFR	female	G6PD	called	A/B (reference)	Normal	0	no
+HG02465	GWD	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG02465	GWD	AFR	female	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG02465	GWD	AFR	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG02465	GWD	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02466	GWD	AFR	male	CYP2D6	not_called			0	no
+HG02466	GWD	AFR	male	DPYD	not_called	c.85T>C (*9A) AND c.557A>G		0	no
+HG02466	GWD	AFR	male	HLA-A	not_called			0	no
+HG02466	GWD	AFR	male	HLA-B	not_called			0	no
+HG02466	GWD	AFR	male	MT-RNR1	not_called			0	no
+HG02466	GWD	AFR	male	CYP2B6	called_with_missing_positions	*6/*50		0	no
+HG02466	GWD	AFR	male	RYR1	called_with_missing_positions	Reference/c.4024A>G	Uncertain Susceptibility	0	no
+HG02466	GWD	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02466	GWD	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02466	GWD	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02466	GWD	AFR	male	CYP2C19	called	*17/*35	Intermediate Metabolizer	0	yes
+HG02466	GWD	AFR	male	CYP2C9	called	*1/*11	Intermediate Metabolizer	0	yes
+HG02466	GWD	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02466	GWD	AFR	male	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG02466	GWD	AFR	male	CYP4F2	called	*1/*1		0	no
+HG02466	GWD	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02466	GWD	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02466	GWD	AFR	male	G6PD	called	A	Normal	0	no
+HG02466	GWD	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02466	GWD	AFR	male	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG02466	GWD	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02466	GWD	AFR	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG02466	GWD	AFR	male	TPMT	called	*1/*24	Indeterminate	0	no
+HG02466	GWD	AFR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02466	GWD	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02490	PJL	SAS	male	CYP2D6	not_called			0	no
+HG02490	PJL	SAS	male	HLA-A	not_called			0	no
+HG02490	PJL	SAS	male	HLA-B	not_called			0	no
+HG02490	PJL	SAS	male	MT-RNR1	not_called			0	no
+HG02490	PJL	SAS	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG02490	PJL	SAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG02490	PJL	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02490	PJL	SAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02490	PJL	SAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02490	PJL	SAS	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG02490	PJL	SAS	male	CYP2C9	called	*1/*2	Intermediate Metabolizer	0	yes
+HG02490	PJL	SAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02490	PJL	SAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02490	PJL	SAS	male	CYP4F2	called	*1/*4		0	no
+HG02490	PJL	SAS	male	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG02490	PJL	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02490	PJL	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02490	PJL	SAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG02490	PJL	SAS	male	NAT2	called	*5/*6	Poor Metabolizer	0	yes
+HG02490	PJL	SAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02490	PJL	SAS	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02490	PJL	SAS	male	SLCO1B1	called	*1/*1	Normal Function	0	no
+HG02490	PJL	SAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02490	PJL	SAS	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02490	PJL	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02491	PJL	SAS	female	CYP2D6	not_called			0	no
+HG02491	PJL	SAS	female	HLA-A	not_called			0	no
+HG02491	PJL	SAS	female	HLA-B	not_called			0	no
+HG02491	PJL	SAS	female	MT-RNR1	not_called			0	no
+HG02491	PJL	SAS	female	SLCO1B1	ambiguous	*1/*15 OR *1/*45 OR *1/*47	Decreased Function / Decreased Function / Decreased Function	0	no
+HG02491	PJL	SAS	female	RYR1	called_with_missing_positions	c.6178G>T/[c.5360C>T + c.6178G>T]		0	no
+HG02491	PJL	SAS	female	UGT1A1	called_with_missing_positions	*1/*80+*28	Intermediate Metabolizer	0	no
+HG02491	PJL	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG02491	PJL	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02491	PJL	SAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02491	PJL	SAS	female	CYP2B6	called	*1/*22	Indeterminate	0	no
+HG02491	PJL	SAS	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG02491	PJL	SAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02491	PJL	SAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02491	PJL	SAS	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02491	PJL	SAS	female	CYP4F2	called	*1/*5		0	no
+HG02491	PJL	SAS	female	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG02491	PJL	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02491	PJL	SAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02491	PJL	SAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG02491	PJL	SAS	female	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02491	PJL	SAS	female	NAT2	called	*6/*7	Poor Metabolizer	0	yes
+HG02491	PJL	SAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02491	PJL	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02491	PJL	SAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02492	PJL	SAS	male	CYP2D6	not_called			0	no
+HG02492	PJL	SAS	male	HLA-A	not_called			0	no
+HG02492	PJL	SAS	male	HLA-B	not_called			0	no
+HG02492	PJL	SAS	male	MT-RNR1	not_called			0	no
+HG02492	PJL	SAS	male	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+HG02492	PJL	SAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG02492	PJL	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG02492	PJL	SAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02492	PJL	SAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02492	PJL	SAS	male	CYP2B6	called	*1/*36	Intermediate Metabolizer	0	yes
+HG02492	PJL	SAS	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG02492	PJL	SAS	male	CYP2C9	called	*1/*2	Intermediate Metabolizer	0	yes
+HG02492	PJL	SAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02492	PJL	SAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02492	PJL	SAS	male	CYP4F2	called	*1/*5		0	no
+HG02492	PJL	SAS	male	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG02492	PJL	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02492	PJL	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02492	PJL	SAS	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02492	PJL	SAS	male	NAT2	called	*5/*6	Poor Metabolizer	0	yes
+HG02492	PJL	SAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02492	PJL	SAS	male	RYR1	called	Reference/c.6178G>T	Uncertain Susceptibility	0	yes
+HG02492	PJL	SAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02492	PJL	SAS	male	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG02492	PJL	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02493	PJL	SAS	male	CYP2D6	not_called			0	no
+HG02493	PJL	SAS	male	DPYD	not_called	c.85T>C (*9A) AND c.496A>G AND c.1627A>G (*5)		0	no
+HG02493	PJL	SAS	male	HLA-A	not_called			0	no
+HG02493	PJL	SAS	male	HLA-B	not_called			0	no
+HG02493	PJL	SAS	male	MT-RNR1	not_called			0	no
+HG02493	PJL	SAS	male	NAT2	not_called	no call		0	no
+HG02493	PJL	SAS	male	CYP2B6	ambiguous	*4/*6 OR *6/*18	Intermediate Metabolizer / Poor Metabolizer	0	no
+HG02493	PJL	SAS	male	SLCO1B1	ambiguous	*15/*30 OR *15/*37 OR *15/*52 OR *30/*45 OR *37/*45 OR *45/*52	Possible Decreased Function / Decreased Function /   / Possible Decreased Function / Decreased Function /	0	no
+HG02493	PJL	SAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG02493	PJL	SAS	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG02493	PJL	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02493	PJL	SAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02493	PJL	SAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02493	PJL	SAS	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG02493	PJL	SAS	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02493	PJL	SAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02493	PJL	SAS	male	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG02493	PJL	SAS	male	CYP4F2	called	*3/*4		0	no
+HG02493	PJL	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02493	PJL	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02493	PJL	SAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG02493	PJL	SAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02493	PJL	SAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02493	PJL	SAS	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02493	PJL	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02494	PJL	SAS	female	CYP2D6	not_called			0	no
+HG02494	PJL	SAS	female	DPYD	not_called	c.85T>C (*9A) AND c.1627A>G (*5) AND c.2194G>A (*6)/c.2194G>A (*6)		0	no
+HG02494	PJL	SAS	female	HLA-A	not_called			0	no
+HG02494	PJL	SAS	female	HLA-B	not_called			0	no
+HG02494	PJL	SAS	female	MT-RNR1	not_called			0	no
+HG02494	PJL	SAS	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG02494	PJL	SAS	female	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG02494	PJL	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02494	PJL	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02494	PJL	SAS	female	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG02494	PJL	SAS	female	CYP2C9	called	*1/*2	Intermediate Metabolizer	0	yes
+HG02494	PJL	SAS	female	CYP3A4	called	*1/*22	Intermediate Metabolizer	0	yes
+HG02494	PJL	SAS	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG02494	PJL	SAS	female	CYP4F2	called	*1/*14		0	no
+HG02494	PJL	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02494	PJL	SAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02494	PJL	SAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG02494	PJL	SAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG02494	PJL	SAS	female	NAT2	called	*5/*6	Poor Metabolizer	0	yes
+HG02494	PJL	SAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02494	PJL	SAS	female	RYR1	called	Reference/c.6178G>T	Uncertain Susceptibility	0	yes
+HG02494	PJL	SAS	female	SLCO1B1	called	*1/*1	Normal Function	0	no
+HG02494	PJL	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02494	PJL	SAS	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02494	PJL	SAS	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+HG02495	PJL	SAS	female	CYP2D6	not_called			0	no
+HG02495	PJL	SAS	female	DPYD	not_called	c.85T>C (*9A) AND c.496A>G AND c.2194G>A (*6)		0	no
+HG02495	PJL	SAS	female	HLA-A	not_called			0	no
+HG02495	PJL	SAS	female	HLA-B	not_called			0	no
+HG02495	PJL	SAS	female	MT-RNR1	not_called			0	no
+HG02495	PJL	SAS	female	CYP3A4	called_with_missing_positions	*1/*22	Intermediate Metabolizer	0	no
+HG02495	PJL	SAS	female	RYR1	called_with_missing_positions	Reference/c.6178G>T	Uncertain Susceptibility	0	no
+HG02495	PJL	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02495	PJL	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02495	PJL	SAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02495	PJL	SAS	female	CYP2B6	called	*1/*6	Intermediate Metabolizer	0	yes
+HG02495	PJL	SAS	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG02495	PJL	SAS	female	CYP2C9	called	*1/*2	Intermediate Metabolizer	0	yes
+HG02495	PJL	SAS	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG02495	PJL	SAS	female	CYP4F2	called	*1/*3		0	no
+HG02495	PJL	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02495	PJL	SAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02495	PJL	SAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG02495	PJL	SAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG02495	PJL	SAS	female	NAT2	called	*6/*6	Poor Metabolizer	0	yes
+HG02495	PJL	SAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02495	PJL	SAS	female	SLCO1B1	called	*1/*15	Decreased Function	0	yes
+HG02495	PJL	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02495	PJL	SAS	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02495	PJL	SAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG02922	ESN	AFR	female	CYP2D6	not_called			0	no
+HG02922	ESN	AFR	female	DPYD	not_called	c.85T>C (*9A) AND c.3067C>A		0	no
+HG02922	ESN	AFR	female	HLA-A	not_called			0	no
+HG02922	ESN	AFR	female	HLA-B	not_called			0	no
+HG02922	ESN	AFR	female	MT-RNR1	not_called			0	no
+HG02922	ESN	AFR	female	SLCO1B1	ambiguous	*14/*31 OR *14/*37	Decreased Function / Normal Function	0	no
+HG02922	ESN	AFR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG02922	ESN	AFR	female	CYP2B6	called_with_missing_positions	*1/*18	Intermediate Metabolizer	0	no
+HG02922	ESN	AFR	female	RYR1	called_with_missing_positions	Reference/c.4024A>G	Uncertain Susceptibility	0	no
+HG02922	ESN	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02922	ESN	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02922	ESN	AFR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG02922	ESN	AFR	female	CYP2C9	called	*5/*8	Intermediate Metabolizer	0	yes
+HG02922	ESN	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02922	ESN	AFR	female	CYP3A5	called	*1/*6	Intermediate Metabolizer	0	yes
+HG02922	ESN	AFR	female	CYP4F2	called	*1/*2		0	no
+HG02922	ESN	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02922	ESN	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02922	ESN	AFR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG02922	ESN	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG02922	ESN	AFR	female	NAT2	called	*1/*4	Rapid Metabolizer	0	yes
+HG02922	ESN	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02922	ESN	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02922	ESN	AFR	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02922	ESN	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02923	ESN	AFR	male	CYP2D6	not_called			0	no
+HG02923	ESN	AFR	male	DPYD	not_called	c.85T>C (*9A) AND c.3067C>A		0	no
+HG02923	ESN	AFR	male	HLA-A	not_called			0	no
+HG02923	ESN	AFR	male	HLA-B	not_called			0	no
+HG02923	ESN	AFR	male	MT-RNR1	not_called			0	no
+HG02923	ESN	AFR	male	G6PD	ambiguous	A/A OR A/A- 968C_376G OR A/Ananindeua OR A/Mt Sinai OR A- 968C_376G/A- 968C_376G OR A- 968C_376G/Ananindeua OR A- 968C_376G/Mt Sinai OR Ananindeua/Ananindeua OR Ananindeua/Mt Sinai OR Mt Sinai/Mt Sinai	Normal / Variable / Variable / Variable / Deficient / Deficient / Deficient / Deficient / Deficient / Deficient with CNSHA	0	no
+HG02923	ESN	AFR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG02923	ESN	AFR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02923	ESN	AFR	male	RYR1	called_with_missing_positions	Reference/c.4024A>G	Uncertain Susceptibility	0	no
+HG02923	ESN	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02923	ESN	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02923	ESN	AFR	male	CYP2C19	called	*2/*17	Intermediate Metabolizer	0	yes
+HG02923	ESN	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02923	ESN	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02923	ESN	AFR	male	CYP3A5	called	*1/*7	Intermediate Metabolizer	0	yes
+HG02923	ESN	AFR	male	CYP4F2	called	*5/*5		0	no
+HG02923	ESN	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02923	ESN	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02923	ESN	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02923	ESN	AFR	male	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG02923	ESN	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02923	ESN	AFR	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG02923	ESN	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02923	ESN	AFR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02923	ESN	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02924	ESN	AFR	male	CYP2D6	not_called			0	no
+HG02924	ESN	AFR	male	DPYD	not_called	c.85T>C (*9A) AND c.3067C>A		0	no
+HG02924	ESN	AFR	male	HLA-A	not_called			0	no
+HG02924	ESN	AFR	male	HLA-B	not_called			0	no
+HG02924	ESN	AFR	male	MT-RNR1	not_called			0	no
+HG02924	ESN	AFR	male	NAT2	ambiguous	*1/*4 OR *1/*61	Rapid Metabolizer / Indeterminate	0	no
+HG02924	ESN	AFR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG02924	ESN	AFR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02924	ESN	AFR	male	RYR1	called_with_missing_positions	c.4024A>G/c.4024A>G	Uncertain Susceptibility	0	no
+HG02924	ESN	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02924	ESN	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02924	ESN	AFR	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG02924	ESN	AFR	male	CYP2C9	called	*1/*5	Intermediate Metabolizer	0	yes
+HG02924	ESN	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02924	ESN	AFR	male	CYP3A5	called	*1/*7	Intermediate Metabolizer	0	yes
+HG02924	ESN	AFR	male	CYP4F2	called	*2/*5		0	no
+HG02924	ESN	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02924	ESN	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02924	ESN	AFR	male	G6PD	called	B (reference)	Normal	0	no
+HG02924	ESN	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02924	ESN	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02924	ESN	AFR	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG02924	ESN	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02924	ESN	AFR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG02924	ESN	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02943	ESN	AFR	female	CYP2D6	not_called			0	no
+HG02943	ESN	AFR	female	DPYD	not_called	c.85T>C (*9A) AND c.1218G>A		0	no
+HG02943	ESN	AFR	female	HLA-A	not_called			0	no
+HG02943	ESN	AFR	female	HLA-B	not_called			0	no
+HG02943	ESN	AFR	female	MT-RNR1	not_called			0	no
+HG02943	ESN	AFR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG02943	ESN	AFR	female	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG02943	ESN	AFR	female	G6PD	called_with_missing_positions	B (reference)/B (reference)	Normal	0	no
+HG02943	ESN	AFR	female	SLCO1B1	called_with_missing_positions	*1/*27	Indeterminate	0	no
+HG02943	ESN	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02943	ESN	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02943	ESN	AFR	female	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG02943	ESN	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02943	ESN	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02943	ESN	AFR	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG02943	ESN	AFR	female	CYP4F2	called	*1/*2		0	no
+HG02943	ESN	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02943	ESN	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02943	ESN	AFR	female	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG02943	ESN	AFR	female	NAT2	called	*14/*39	Poor Metabolizer	0	yes
+HG02943	ESN	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02943	ESN	AFR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02943	ESN	AFR	female	TPMT	called	*1/*3C	Intermediate Metabolizer	0	yes
+HG02943	ESN	AFR	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG02943	ESN	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02944	ESN	AFR	male	CYP2D6	not_called			0	no
+HG02944	ESN	AFR	male	HLA-A	not_called			0	no
+HG02944	ESN	AFR	male	HLA-B	not_called			0	no
+HG02944	ESN	AFR	male	MT-RNR1	not_called			0	no
+HG02944	ESN	AFR	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG02944	ESN	AFR	male	NUDT15	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG02944	ESN	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG02944	ESN	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02944	ESN	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02944	ESN	AFR	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG02944	ESN	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02944	ESN	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02944	ESN	AFR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG02944	ESN	AFR	male	CYP4F2	called	*2/*5		0	no
+HG02944	ESN	AFR	male	DPYD	called	c.1627A>G (*5)/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG02944	ESN	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02944	ESN	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02944	ESN	AFR	male	G6PD	called	B (reference)	Normal	0	no
+HG02944	ESN	AFR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG02944	ESN	AFR	male	NAT2	called	*5/*14	Poor Metabolizer	0	yes
+HG02944	ESN	AFR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02944	ESN	AFR	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG02944	ESN	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02944	ESN	AFR	male	UGT1A1	called	*1/*80+*37	Intermediate Metabolizer	0	yes
+HG02944	ESN	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG02945	ESN	AFR	female	ABCG2	not_called			0	no
+HG02945	ESN	AFR	female	CYP2D6	not_called			0	no
+HG02945	ESN	AFR	female	HLA-A	not_called			0	no
+HG02945	ESN	AFR	female	HLA-B	not_called			0	no
+HG02945	ESN	AFR	female	MT-RNR1	not_called			0	no
+HG02945	ESN	AFR	female	SLCO1B1	ambiguous	*27/*27 OR *27/*37 OR *37/*37	Indeterminate / Indeterminate / Normal Function	0	no
+HG02945	ESN	AFR	female	CYP2B6	called_with_missing_positions	*6/*6	Poor Metabolizer	0	no
+HG02945	ESN	AFR	female	DPYD	called_with_missing_positions	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG02945	ESN	AFR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG02945	ESN	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG02945	ESN	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG02945	ESN	AFR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG02945	ESN	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG02945	ESN	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG02945	ESN	AFR	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG02945	ESN	AFR	female	CYP4F2	called	*1/*5		0	no
+HG02945	ESN	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG02945	ESN	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG02945	ESN	AFR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG02945	ESN	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG02945	ESN	AFR	female	NAT2	called	*14/*39	Poor Metabolizer	0	yes
+HG02945	ESN	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG02945	ESN	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG02945	ESN	AFR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG02945	ESN	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03006	BEB	SAS	male	CYP2D6	not_called			0	no
+HG03006	BEB	SAS	male	HLA-A	not_called			0	no
+HG03006	BEB	SAS	male	HLA-B	not_called			0	no
+HG03006	BEB	SAS	male	MT-RNR1	not_called			0	no
+HG03006	BEB	SAS	male	CYP2B6	called_with_missing_positions	*1/*7	Intermediate Metabolizer	0	no
+HG03006	BEB	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03006	BEB	SAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03006	BEB	SAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03006	BEB	SAS	male	CYP2C19	called	*2/*2	Poor Metabolizer	0	yes
+HG03006	BEB	SAS	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG03006	BEB	SAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03006	BEB	SAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG03006	BEB	SAS	male	CYP4F2	called	*1/*4		0	no
+HG03006	BEB	SAS	male	DPYD	called	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+HG03006	BEB	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03006	BEB	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03006	BEB	SAS	male	G6PD	called	B (reference)	Normal	0	no
+HG03006	BEB	SAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG03006	BEB	SAS	male	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+HG03006	BEB	SAS	male	NUDT15	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03006	BEB	SAS	male	RYR1	called	Reference/c.11266C>G	Uncertain Susceptibility	0	yes
+HG03006	BEB	SAS	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG03006	BEB	SAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03006	BEB	SAS	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG03006	BEB	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03007	BEB	SAS	female	CYP2D6	not_called			0	no
+HG03007	BEB	SAS	female	DPYD	not_called	c.85T>C (*9A) AND c.496A>G		0	no
+HG03007	BEB	SAS	female	HLA-A	not_called			0	no
+HG03007	BEB	SAS	female	HLA-B	not_called			0	no
+HG03007	BEB	SAS	female	MT-RNR1	not_called			0	no
+HG03007	BEB	SAS	female	NAT2	not_called	no call		0	no
+HG03007	BEB	SAS	female	RYR1	not_called	c.5360C>T AND c.6178G>T		0	no
+HG03007	BEB	SAS	female	CYP4F2	ambiguous	*1/*3 OR *1/*22		0	no
+HG03007	BEB	SAS	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG03007	BEB	SAS	female	G6PD	called_with_missing_positions	B (reference)/B (reference)	Normal	0	no
+HG03007	BEB	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03007	BEB	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03007	BEB	SAS	female	CYP2B6	called	*2/*6	Intermediate Metabolizer	0	yes
+HG03007	BEB	SAS	female	CYP2C19	called	*1/*38	Normal Metabolizer	0	no
+HG03007	BEB	SAS	female	CYP2C9	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03007	BEB	SAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03007	BEB	SAS	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG03007	BEB	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03007	BEB	SAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03007	BEB	SAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG03007	BEB	SAS	female	NUDT15	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03007	BEB	SAS	female	SLCO1B1	called	*1/*37	Normal Function	0	no
+HG03007	BEB	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03007	BEB	SAS	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG03007	BEB	SAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03008	BEB	SAS	male	CYP2D6	not_called			0	no
+HG03008	BEB	SAS	male	G6PD	not_called			0	no
+HG03008	BEB	SAS	male	HLA-A	not_called			0	no
+HG03008	BEB	SAS	male	HLA-B	not_called			0	no
+HG03008	BEB	SAS	male	MT-RNR1	not_called			0	no
+HG03008	BEB	SAS	male	RYR1	not_called	c.5360C>T AND c.6178G>T AND c.11266C>G		0	no
+HG03008	BEB	SAS	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG03008	BEB	SAS	male	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+HG03008	BEB	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03008	BEB	SAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03008	BEB	SAS	male	CYP2B6	called	*1/*7	Intermediate Metabolizer	0	yes
+HG03008	BEB	SAS	male	CYP2C19	called	*2/*38	Intermediate Metabolizer	0	yes
+HG03008	BEB	SAS	male	CYP2C9	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03008	BEB	SAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03008	BEB	SAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG03008	BEB	SAS	male	CYP4F2	called	*1/*1		0	no
+HG03008	BEB	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03008	BEB	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03008	BEB	SAS	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+HG03008	BEB	SAS	male	NAT2	called	*4/*4	Rapid Metabolizer	0	yes
+HG03008	BEB	SAS	male	NUDT15	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03008	BEB	SAS	male	SLCO1B1	called	*37/*37	Normal Function	0	no
+HG03008	BEB	SAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03008	BEB	SAS	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG03008	BEB	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03054	MSL	AFR	male	CYP2D6	not_called			0	no
+HG03054	MSL	AFR	male	DPYD	not_called	c.85T>C (*9A)/c.85T>C (*9A) AND c.1627A>G (*5) AND c.3067C>A		0	no
+HG03054	MSL	AFR	male	HLA-A	not_called			0	no
+HG03054	MSL	AFR	male	HLA-B	not_called			0	no
+HG03054	MSL	AFR	male	MT-RNR1	not_called			0	no
+HG03054	MSL	AFR	male	SLCO1B1	not_called	no call		0	no
+HG03054	MSL	AFR	male	CYP2B6	ambiguous	*6/*18 OR *9/*18	Poor Metabolizer / Poor Metabolizer	0	no
+HG03054	MSL	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03054	MSL	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03054	MSL	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03054	MSL	AFR	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG03054	MSL	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG03054	MSL	AFR	male	CYP3A4	called	*1/*23		0	no
+HG03054	MSL	AFR	male	CYP3A5	called	*1/*6	Intermediate Metabolizer	0	yes
+HG03054	MSL	AFR	male	CYP4F2	called	*1/*2		0	no
+HG03054	MSL	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03054	MSL	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03054	MSL	AFR	male	G6PD	called	B (reference)	Normal	0	no
+HG03054	MSL	AFR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG03054	MSL	AFR	male	NAT2	called	*6/*7	Poor Metabolizer	0	yes
+HG03054	MSL	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03054	MSL	AFR	male	RYR1	called	Reference/c.4024A>G	Uncertain Susceptibility	0	yes
+HG03054	MSL	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03054	MSL	AFR	male	UGT1A1	called	*80+*28/*80+*37	Poor Metabolizer	0	yes
+HG03054	MSL	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03055	MSL	AFR	female	CYP2D6	not_called			0	no
+HG03055	MSL	AFR	female	DPYD	not_called	c.85T>C (*9A) AND c.1218G>A		0	no
+HG03055	MSL	AFR	female	HLA-A	not_called			0	no
+HG03055	MSL	AFR	female	HLA-B	not_called			0	no
+HG03055	MSL	AFR	female	MT-RNR1	not_called			0	no
+HG03055	MSL	AFR	female	CYP2B6	ambiguous	*1/*6 OR *1/*9	Intermediate Metabolizer / Intermediate Metabolizer	0	no
+HG03055	MSL	AFR	female	SLCO1B1	ambiguous	*24/*41 OR *28/*41 OR *37/*41 OR *39/*41	Possible Decreased Function / Possible Decreased Function / Decreased Function / Poor Function	0	no
+HG03055	MSL	AFR	female	G6PD	called_with_missing_positions	A/B (reference)	Normal	0	no
+HG03055	MSL	AFR	female	NAT2	called_with_missing_positions	*5/*6	Poor Metabolizer	0	no
+HG03055	MSL	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03055	MSL	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03055	MSL	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03055	MSL	AFR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG03055	MSL	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG03055	MSL	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03055	MSL	AFR	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG03055	MSL	AFR	female	CYP4F2	called	*5/*5		0	no
+HG03055	MSL	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03055	MSL	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03055	MSL	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG03055	MSL	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03055	MSL	AFR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03055	MSL	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03055	MSL	AFR	female	UGT1A1	called	*36/*80+*28	Intermediate Metabolizer	0	yes
+HG03055	MSL	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03056	MSL	AFR	male	CYP2D6	not_called			0	no
+HG03056	MSL	AFR	male	DPYD	not_called	c.85T>C (*9A) AND c.3067C>A		0	no
+HG03056	MSL	AFR	male	HLA-A	not_called			0	no
+HG03056	MSL	AFR	male	HLA-B	not_called			0	no
+HG03056	MSL	AFR	male	MT-RNR1	not_called			0	no
+HG03056	MSL	AFR	male	NAT2	not_called	no call		0	no
+HG03056	MSL	AFR	male	CYP2B6	called_with_missing_positions	*1/*18	Intermediate Metabolizer	0	no
+HG03056	MSL	AFR	male	CYP2C9	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG03056	MSL	AFR	male	CYP3A4	called_with_missing_positions	*1/*23		0	no
+HG03056	MSL	AFR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG03056	MSL	AFR	male	SLCO1B1	called_with_missing_positions	*41/*43	Possible Decreased Function	0	no
+HG03056	MSL	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03056	MSL	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03056	MSL	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03056	MSL	AFR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+HG03056	MSL	AFR	male	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG03056	MSL	AFR	male	CYP4F2	called	*1/*5		0	no
+HG03056	MSL	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03056	MSL	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03056	MSL	AFR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG03056	MSL	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03056	MSL	AFR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03056	MSL	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03056	MSL	AFR	male	UGT1A1	called	*36/*80+*28	Intermediate Metabolizer	0	yes
+HG03056	MSL	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03594	BEB	SAS	male	CYP2D6	not_called			0	no
+HG03594	BEB	SAS	male	HLA-A	not_called			0	no
+HG03594	BEB	SAS	male	HLA-B	not_called			0	no
+HG03594	BEB	SAS	male	MT-RNR1	not_called			0	no
+HG03594	BEB	SAS	male	SLCO1B1	ambiguous	*15/*37 OR *37/*45	Decreased Function / Decreased Function	0	no
+HG03594	BEB	SAS	male	CACNA1S	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG03594	BEB	SAS	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG03594	BEB	SAS	male	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+HG03594	BEB	SAS	male	RYR1	called_with_missing_positions	Reference/c.6670C>T	Uncertain Susceptibility	0	no
+HG03594	BEB	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03594	BEB	SAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03594	BEB	SAS	male	CYP2C19	called	*2/*38	Intermediate Metabolizer	0	yes
+HG03594	BEB	SAS	male	CYP2C9	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03594	BEB	SAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03594	BEB	SAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG03594	BEB	SAS	male	CYP4F2	called	*1/*4		0	no
+HG03594	BEB	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03594	BEB	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03594	BEB	SAS	male	G6PD	called	B (reference)	Normal	0	no
+HG03594	BEB	SAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG03594	BEB	SAS	male	NAT2	called	*6/*7	Poor Metabolizer	0	yes
+HG03594	BEB	SAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03594	BEB	SAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03594	BEB	SAS	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG03594	BEB	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG03595	BEB	SAS	female	CYP2D6	not_called			0	no
+HG03595	BEB	SAS	female	HLA-A	not_called			0	no
+HG03595	BEB	SAS	female	HLA-B	not_called			0	no
+HG03595	BEB	SAS	female	MT-RNR1	not_called			0	no
+HG03595	BEB	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03595	BEB	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03595	BEB	SAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03595	BEB	SAS	female	CYP2B6	called	*1/*1	Normal Metabolizer	0	no
+HG03595	BEB	SAS	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG03595	BEB	SAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG03595	BEB	SAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03595	BEB	SAS	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03595	BEB	SAS	female	CYP4F2	called	*1/*3		0	no
+HG03595	BEB	SAS	female	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG03595	BEB	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03595	BEB	SAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03595	BEB	SAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG03595	BEB	SAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG03595	BEB	SAS	female	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+HG03595	BEB	SAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03595	BEB	SAS	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03595	BEB	SAS	female	SLCO1B1	called	*1/*37	Normal Function	0	no
+HG03595	BEB	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03595	BEB	SAS	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG03595	BEB	SAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03596	BEB	SAS	male	CYP2D6	not_called			0	no
+HG03596	BEB	SAS	male	HLA-A	not_called			0	no
+HG03596	BEB	SAS	male	HLA-B	not_called			0	no
+HG03596	BEB	SAS	male	MT-RNR1	not_called			0	no
+HG03596	BEB	SAS	male	NAT2	not_called	no call		0	no
+HG03596	BEB	SAS	male	SLCO1B1	ambiguous	*1/*5 OR *1/*15 OR *1/*45	Decreased Function / Decreased Function / Decreased Function	0	no
+HG03596	BEB	SAS	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG03596	BEB	SAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG03596	BEB	SAS	male	TPMT	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG03596	BEB	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03596	BEB	SAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03596	BEB	SAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03596	BEB	SAS	male	CYP2C19	called	*1/*38	Normal Metabolizer	0	no
+HG03596	BEB	SAS	male	CYP2C9	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03596	BEB	SAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03596	BEB	SAS	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03596	BEB	SAS	male	CYP4F2	called	*1/*1		0	no
+HG03596	BEB	SAS	male	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG03596	BEB	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03596	BEB	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03596	BEB	SAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG03596	BEB	SAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03596	BEB	SAS	male	RYR1	called	Reference/c.6670C>T	Uncertain Susceptibility	0	yes
+HG03596	BEB	SAS	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG03596	BEB	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03682	STU	SAS	male	CYP2D6	not_called			0	no
+HG03682	STU	SAS	male	HLA-A	not_called			0	no
+HG03682	STU	SAS	male	HLA-B	not_called			0	no
+HG03682	STU	SAS	male	MT-RNR1	not_called			0	no
+HG03682	STU	SAS	male	NAT2	not_called	no call		0	no
+HG03682	STU	SAS	male	CYP2B6	ambiguous	*6/*6 OR *6/*19 OR *6/*37 OR *19/*19 OR *19/*37 OR *37/*37	Poor Metabolizer / Poor Metabolizer / Poor Metabolizer / Poor Metabolizer / Poor Metabolizer / Poor Metabolizer	0	no
+HG03682	STU	SAS	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG03682	STU	SAS	male	CYP2C9	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG03682	STU	SAS	male	CYP3A4	called_with_missing_positions	*1/*22	Intermediate Metabolizer	0	no
+HG03682	STU	SAS	male	DPYD	called_with_missing_positions	Reference/c.85T>C (*9A)	Normal Metabolizer	0	no
+HG03682	STU	SAS	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+HG03682	STU	SAS	male	RYR1	called_with_missing_positions	Reference/c.6178G>T	Uncertain Susceptibility	0	no
+HG03682	STU	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03682	STU	SAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03682	STU	SAS	male	CYP2C19	called	*2/*17	Intermediate Metabolizer	0	yes
+HG03682	STU	SAS	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+HG03682	STU	SAS	male	CYP4F2	called	*1/*1		0	no
+HG03682	STU	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03682	STU	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03682	STU	SAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG03682	STU	SAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03682	STU	SAS	male	SLCO1B1	called	*1/*37	Normal Function	0	no
+HG03682	STU	SAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03682	STU	SAS	male	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG03682	STU	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG03683	STU	SAS	female	CYP2D6	not_called			0	no
+HG03683	STU	SAS	female	HLA-A	not_called			0	no
+HG03683	STU	SAS	female	HLA-B	not_called			0	no
+HG03683	STU	SAS	female	MT-RNR1	not_called			0	no
+HG03683	STU	SAS	female	CYP2B6	called_with_missing_positions	*6/*6	Poor Metabolizer	0	no
+HG03683	STU	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03683	STU	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03683	STU	SAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03683	STU	SAS	female	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+HG03683	STU	SAS	female	CYP2C9	called	*1/*2	Intermediate Metabolizer	0	yes
+HG03683	STU	SAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03683	STU	SAS	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG03683	STU	SAS	female	CYP4F2	called	*1/*3		0	no
+HG03683	STU	SAS	female	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+HG03683	STU	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03683	STU	SAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03683	STU	SAS	female	G6PD	called	B (reference)/Gond	Indeterminate	0	no
+HG03683	STU	SAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG03683	STU	SAS	female	NAT2	called	*5/*6	Poor Metabolizer	0	yes
+HG03683	STU	SAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03683	STU	SAS	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03683	STU	SAS	female	SLCO1B1	called	*1/*37	Normal Function	0	no
+HG03683	STU	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03683	STU	SAS	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG03683	STU	SAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+HG03684	STU	SAS	female	CYP2D6	not_called			0	no
+HG03684	STU	SAS	female	HLA-A	not_called			0	no
+HG03684	STU	SAS	female	HLA-B	not_called			0	no
+HG03684	STU	SAS	female	MT-RNR1	not_called			0	no
+HG03684	STU	SAS	female	NAT2	not_called	no call		0	no
+HG03684	STU	SAS	female	RYR1	not_called	c.5360C>T AND c.6178G>T		0	no
+HG03684	STU	SAS	female	CYP2B6	called_with_missing_positions	*6/*6	Poor Metabolizer	0	no
+HG03684	STU	SAS	female	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+HG03684	STU	SAS	female	SLCO1B1	called_with_missing_positions	*1/*37	Normal Function	0	no
+HG03684	STU	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG03684	STU	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03684	STU	SAS	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03684	STU	SAS	female	CYP2C19	called	*1/*38	Normal Metabolizer	0	no
+HG03684	STU	SAS	female	CYP2C9	called	*2/*3	Poor Metabolizer	0	yes
+HG03684	STU	SAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03684	STU	SAS	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+HG03684	STU	SAS	female	CYP4F2	called	*3/*3		0	no
+HG03684	STU	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03684	STU	SAS	female	F5	called	rs6025 Factor V Leiden (T)/rs6025 reference (C)		0	no
+HG03684	STU	SAS	female	G6PD	called	B (reference)/Gond	Indeterminate	0	no
+HG03684	STU	SAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG03684	STU	SAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03684	STU	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03684	STU	SAS	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG03684	STU	SAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03719	ITU	SAS	female	CYP2D6	not_called			0	no
+HG03719	ITU	SAS	female	HLA-A	not_called			0	no
+HG03719	ITU	SAS	female	HLA-B	not_called			0	no
+HG03719	ITU	SAS	female	MT-RNR1	not_called			0	no
+HG03719	ITU	SAS	female	RYR1	not_called	c.5360C>T AND c.6178G>T		0	no
+HG03719	ITU	SAS	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG03719	ITU	SAS	female	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+HG03719	ITU	SAS	female	DPYD	called_with_missing_positions	Reference/c.1896T>C	Normal Metabolizer	0	no
+HG03719	ITU	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03719	ITU	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03719	ITU	SAS	female	CYP2C19	called	*2/*17	Intermediate Metabolizer	0	yes
+HG03719	ITU	SAS	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG03719	ITU	SAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03719	ITU	SAS	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG03719	ITU	SAS	female	CYP4F2	called	*1/*3		0	no
+HG03719	ITU	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03719	ITU	SAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03719	ITU	SAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG03719	ITU	SAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG03719	ITU	SAS	female	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+HG03719	ITU	SAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03719	ITU	SAS	female	SLCO1B1	called	*1/*37	Normal Function	0	no
+HG03719	ITU	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03719	ITU	SAS	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+HG03719	ITU	SAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03722	ITU	SAS	female	CYP2D6	not_called			0	no
+HG03722	ITU	SAS	female	DPYD	not_called	c.85T>C (*9A) AND c.496A>G AND c.1896T>C		0	no
+HG03722	ITU	SAS	female	HLA-A	not_called			0	no
+HG03722	ITU	SAS	female	HLA-B	not_called			0	no
+HG03722	ITU	SAS	female	MT-RNR1	not_called			0	no
+HG03722	ITU	SAS	female	NAT2	not_called	no call		0	no
+HG03722	ITU	SAS	female	RYR1	not_called	c.5360C>T AND c.6178G>T		0	no
+HG03722	ITU	SAS	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+HG03722	ITU	SAS	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+HG03722	ITU	SAS	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03722	ITU	SAS	female	CYP2B6	called	*1/*1	Normal Metabolizer	0	no
+HG03722	ITU	SAS	female	CYP2C19	called	*17/*40		0	no
+HG03722	ITU	SAS	female	CYP2C9	called	*1/*14	Intermediate Metabolizer	0	yes
+HG03722	ITU	SAS	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03722	ITU	SAS	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG03722	ITU	SAS	female	CYP4F2	called	*1/*4		0	no
+HG03722	ITU	SAS	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03722	ITU	SAS	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03722	ITU	SAS	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+HG03722	ITU	SAS	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+HG03722	ITU	SAS	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03722	ITU	SAS	female	SLCO1B1	called	*1/*37	Normal Function	0	no
+HG03722	ITU	SAS	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03722	ITU	SAS	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+HG03722	ITU	SAS	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+HG03725	ITU	SAS	male	CYP2D6	not_called			0	no
+HG03725	ITU	SAS	male	HLA-A	not_called			0	no
+HG03725	ITU	SAS	male	HLA-B	not_called			0	no
+HG03725	ITU	SAS	male	MT-RNR1	not_called			0	no
+HG03725	ITU	SAS	male	SLCO1B1	ambiguous	*15/*15 OR *15/*31 OR *15/*37 OR *15/*42 OR *31/*31 OR *31/*37 OR *31/*42 OR *37/*37 OR *37/*42 OR *42/*42	Poor Function / Poor Function / Decreased Function / Possible Decreased Function / Poor Function / Decreased Function / Possible Decreased Function / Normal Function / Indeterminate / Indeterminate	0	no
+HG03725	ITU	SAS	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+HG03725	ITU	SAS	male	DPYD	called_with_missing_positions	Reference/c.85T>C (*9A)	Normal Metabolizer	0	no
+HG03725	ITU	SAS	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+HG03725	ITU	SAS	male	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+HG03725	ITU	SAS	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+HG03725	ITU	SAS	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+HG03725	ITU	SAS	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+HG03725	ITU	SAS	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+HG03725	ITU	SAS	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+HG03725	ITU	SAS	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+HG03725	ITU	SAS	male	CYP4F2	called	*1/*3		0	no
+HG03725	ITU	SAS	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+HG03725	ITU	SAS	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+HG03725	ITU	SAS	male	G6PD	called	B (reference)	Normal	0	no
+HG03725	ITU	SAS	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+HG03725	ITU	SAS	male	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+HG03725	ITU	SAS	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+HG03725	ITU	SAS	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+HG03725	ITU	SAS	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+HG03725	ITU	SAS	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA06985	CEU	EUR	female	CYP2D6	not_called			0	no
+NA06985	CEU	EUR	female	HLA-A	not_called			0	no
+NA06985	CEU	EUR	female	HLA-B	not_called			0	no
+NA06985	CEU	EUR	female	MT-RNR1	not_called			0	no
+NA06985	CEU	EUR	female	CYP2B6	ambiguous	*1/*6 OR *1/*9	Intermediate Metabolizer / Intermediate Metabolizer	0	no
+NA06985	CEU	EUR	female	SLCO1B1	ambiguous	*14/*15 OR *14/*45	Decreased Function / Decreased Function	0	no
+NA06985	CEU	EUR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+NA06985	CEU	EUR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA06985	CEU	EUR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA06985	CEU	EUR	female	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+NA06985	CEU	EUR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA06985	CEU	EUR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA06985	CEU	EUR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA06985	CEU	EUR	female	CYP4F2	called	*1/*1		0	no
+NA06985	CEU	EUR	female	DPYD	called	Reference/c.2846A>T	Intermediate Metabolizer	0	yes
+NA06985	CEU	EUR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA06985	CEU	EUR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA06985	CEU	EUR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA06985	CEU	EUR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+NA06985	CEU	EUR	female	NAT2	called	*5/*5	Poor Metabolizer	0	yes
+NA06985	CEU	EUR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA06985	CEU	EUR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA06985	CEU	EUR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA06985	CEU	EUR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA06985	CEU	EUR	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+NA06991	CEU	EUR	female	CYP2D6	not_called			0	no
+NA06991	CEU	EUR	female	DPYD	not_called	c.1601G>A (*4) AND c.2846A>T		0	no
+NA06991	CEU	EUR	female	HLA-A	not_called			0	no
+NA06991	CEU	EUR	female	HLA-B	not_called			0	no
+NA06991	CEU	EUR	female	MT-RNR1	not_called			0	no
+NA06991	CEU	EUR	female	NAT2	not_called	no call		0	no
+NA06991	CEU	EUR	female	CYP2B6	ambiguous	*1/*6 OR *1/*9	Intermediate Metabolizer / Intermediate Metabolizer	0	no
+NA06991	CEU	EUR	female	SLCO1B1	ambiguous	*15/*15 OR *15/*45 OR *45/*45	Poor Function / Poor Function / Poor Function	0	no
+NA06991	CEU	EUR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+NA06991	CEU	EUR	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA06991	CEU	EUR	female	RYR1	called_with_missing_positions	Reference/c.10747G>C	Uncertain Susceptibility	0	no
+NA06991	CEU	EUR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA06991	CEU	EUR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA06991	CEU	EUR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+NA06991	CEU	EUR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA06991	CEU	EUR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA06991	CEU	EUR	female	CYP4F2	called	*1/*1		0	no
+NA06991	CEU	EUR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA06991	CEU	EUR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA06991	CEU	EUR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA06991	CEU	EUR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+NA06991	CEU	EUR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA06991	CEU	EUR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA06991	CEU	EUR	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+NA06991	CEU	EUR	female	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+NA06993	CEU	EUR	male	CYP2D6	not_called			0	no
+NA06993	CEU	EUR	male	DPYD	not_called	c.1601G>A (*4) AND c.1627A>G (*5)		0	no
+NA06993	CEU	EUR	male	HLA-A	not_called			0	no
+NA06993	CEU	EUR	male	HLA-B	not_called			0	no
+NA06993	CEU	EUR	male	MT-RNR1	not_called			0	no
+NA06993	CEU	EUR	male	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+NA06993	CEU	EUR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA06993	CEU	EUR	male	RYR1	called_with_missing_positions	Reference/c.10747G>C	Uncertain Susceptibility	0	no
+NA06993	CEU	EUR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA06993	CEU	EUR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA06993	CEU	EUR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA06993	CEU	EUR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+NA06993	CEU	EUR	male	CYP2C9	called	*1/*2	Intermediate Metabolizer	0	yes
+NA06993	CEU	EUR	male	CYP3A4	called	*1/*22	Intermediate Metabolizer	0	yes
+NA06993	CEU	EUR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA06993	CEU	EUR	male	CYP4F2	called	*1/*1		0	no
+NA06993	CEU	EUR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA06993	CEU	EUR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA06993	CEU	EUR	male	G6PD	called	B (reference)	Normal	0	no
+NA06993	CEU	EUR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+NA06993	CEU	EUR	male	NAT2	called	*1/*6	Intermediate Metabolizer	0	yes
+NA06993	CEU	EUR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA06993	CEU	EUR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA06993	CEU	EUR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA06993	CEU	EUR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+NA12877	CEU	EUR	male	CYP2D6	not_called			0	no
+NA12877	CEU	EUR	male	HLA-A	not_called			0	no
+NA12877	CEU	EUR	male	HLA-B	not_called			0	no
+NA12877	CEU	EUR	male	MT-RNR1	not_called			0	no
+NA12877	CEU	EUR	male	NAT2	not_called	no call		0	no
+NA12877	CEU	EUR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA12877	CEU	EUR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA12877	CEU	EUR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12877	CEU	EUR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA12877	CEU	EUR	male	CYP2B6	called	*1/*5	Normal Metabolizer	0	no
+NA12877	CEU	EUR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+NA12877	CEU	EUR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA12877	CEU	EUR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA12877	CEU	EUR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA12877	CEU	EUR	male	CYP4F2	called	*1/*1		0	no
+NA12877	CEU	EUR	male	DPYD	called	c.1627A>G (*5)/c.1627A>G (*5)	Normal Metabolizer	0	no
+NA12877	CEU	EUR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA12877	CEU	EUR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA12877	CEU	EUR	male	G6PD	called	B (reference)	Normal	0	no
+NA12877	CEU	EUR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA12877	CEU	EUR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA12877	CEU	EUR	male	SLCO1B1	called	*1/*1	Normal Function	0	no
+NA12877	CEU	EUR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA12877	CEU	EUR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA12877	CEU	EUR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+NA12878	CEU	EUR	female	CYP2D6	not_called			0	no
+NA12878	CEU	EUR	female	DPYD	not_called	c.1601G>A (*4) AND c.1627A>G (*5)		0	no
+NA12878	CEU	EUR	female	HLA-A	not_called			0	no
+NA12878	CEU	EUR	female	HLA-B	not_called			0	no
+NA12878	CEU	EUR	female	MT-RNR1	not_called			0	no
+NA12878	CEU	EUR	female	SLCO1B1	ambiguous	*1/*15 OR *1/*37 OR *1/*42 OR *1/*45	Decreased Function / Normal Function / Indeterminate / Decreased Function	0	no
+NA12878	CEU	EUR	female	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA12878	CEU	EUR	female	CYP2C9	called_with_missing_positions	*1/*2	Intermediate Metabolizer	0	no
+NA12878	CEU	EUR	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA12878	CEU	EUR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA12878	CEU	EUR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12878	CEU	EUR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA12878	CEU	EUR	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+NA12878	CEU	EUR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA12878	CEU	EUR	female	CYP4F2	called	*1/*1		0	no
+NA12878	CEU	EUR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA12878	CEU	EUR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA12878	CEU	EUR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA12878	CEU	EUR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA12878	CEU	EUR	female	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+NA12878	CEU	EUR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA12878	CEU	EUR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12878	CEU	EUR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA12878	CEU	EUR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA12878	CEU	EUR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+NA12889	CEU	EUR	male	CYP2D6	not_called			0	no
+NA12889	CEU	EUR	male	DPYD	not_called	c.1403C>A AND c.1627A>G (*5) AND c.2194G>A (*6)		0	no
+NA12889	CEU	EUR	male	HLA-A	not_called			0	no
+NA12889	CEU	EUR	male	HLA-B	not_called			0	no
+NA12889	CEU	EUR	male	MT-RNR1	not_called			0	no
+NA12889	CEU	EUR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA12889	CEU	EUR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12889	CEU	EUR	male	CFTR	called	R75Q/ivacaftor non-responsive CFTR sequence	ivacaftor responsive in CF patients	0	yes
+NA12889	CEU	EUR	male	CYP2B6	called	*1/*6	Intermediate Metabolizer	0	yes
+NA12889	CEU	EUR	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+NA12889	CEU	EUR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA12889	CEU	EUR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA12889	CEU	EUR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA12889	CEU	EUR	male	CYP4F2	called	*1/*4		0	no
+NA12889	CEU	EUR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA12889	CEU	EUR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA12889	CEU	EUR	male	G6PD	called	B (reference)	Normal	0	no
+NA12889	CEU	EUR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA12889	CEU	EUR	male	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+NA12889	CEU	EUR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA12889	CEU	EUR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12889	CEU	EUR	male	SLCO1B1	called	*1/*1	Normal Function	0	no
+NA12889	CEU	EUR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA12889	CEU	EUR	male	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+NA12889	CEU	EUR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA12890	CEU	EUR	female	CYP2D6	not_called			0	no
+NA12890	CEU	EUR	female	HLA-A	not_called			0	no
+NA12890	CEU	EUR	female	HLA-B	not_called			0	no
+NA12890	CEU	EUR	female	MT-RNR1	not_called			0	no
+NA12890	CEU	EUR	female	NAT2	not_called	no call		0	no
+NA12890	CEU	EUR	female	CYP2B6	called_with_missing_positions	*5/*5	Normal Metabolizer	0	no
+NA12890	CEU	EUR	female	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA12890	CEU	EUR	female	DPYD	called_with_missing_positions	c.1627A>G (*5)/c.1627A>G (*5)	Normal Metabolizer	0	no
+NA12890	CEU	EUR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA12890	CEU	EUR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA12890	CEU	EUR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12890	CEU	EUR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA12890	CEU	EUR	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+NA12890	CEU	EUR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA12890	CEU	EUR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA12890	CEU	EUR	female	CYP4F2	called	*1/*4		0	no
+NA12890	CEU	EUR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA12890	CEU	EUR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA12890	CEU	EUR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA12890	CEU	EUR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+NA12890	CEU	EUR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA12890	CEU	EUR	female	SLCO1B1	called	*1/*14	Normal Function	0	no
+NA12890	CEU	EUR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA12890	CEU	EUR	female	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+NA12890	CEU	EUR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+NA12891	CEU	EUR	male	CYP2D6	not_called			0	no
+NA12891	CEU	EUR	male	HLA-A	not_called			0	no
+NA12891	CEU	EUR	male	HLA-B	not_called			0	no
+NA12891	CEU	EUR	male	MT-RNR1	not_called			0	no
+NA12891	CEU	EUR	male	CYP2B6	called_with_missing_positions	*1/*5	Normal Metabolizer	0	no
+NA12891	CEU	EUR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+NA12891	CEU	EUR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+NA12891	CEU	EUR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12891	CEU	EUR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA12891	CEU	EUR	male	CYP2C19	called	*2/*2	Poor Metabolizer	0	yes
+NA12891	CEU	EUR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA12891	CEU	EUR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA12891	CEU	EUR	male	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA12891	CEU	EUR	male	CYP4F2	called	*1/*5		0	no
+NA12891	CEU	EUR	male	DPYD	called	Reference/c.1601G>A (*4)	Normal Metabolizer	0	no
+NA12891	CEU	EUR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA12891	CEU	EUR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA12891	CEU	EUR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA12891	CEU	EUR	male	NAT2	called	*5/*6	Poor Metabolizer	0	yes
+NA12891	CEU	EUR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA12891	CEU	EUR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12891	CEU	EUR	male	SLCO1B1	called	*1/*1	Normal Function	0	no
+NA12891	CEU	EUR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA12891	CEU	EUR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA12891	CEU	EUR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA12892	CEU	EUR	female	CYP2D6	not_called			0	no
+NA12892	CEU	EUR	female	HLA-A	not_called			0	no
+NA12892	CEU	EUR	female	HLA-B	not_called			0	no
+NA12892	CEU	EUR	female	MT-RNR1	not_called			0	no
+NA12892	CEU	EUR	female	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+NA12892	CEU	EUR	female	DPYD	called_with_missing_positions	Reference/c.1627A>G (*5)	Normal Metabolizer	0	no
+NA12892	CEU	EUR	female	TPMT	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA12892	CEU	EUR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA12892	CEU	EUR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12892	CEU	EUR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA12892	CEU	EUR	female	CYP2B6	called	*1/*5	Normal Metabolizer	0	no
+NA12892	CEU	EUR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+NA12892	CEU	EUR	female	CYP2C9	called	*1/*2	Intermediate Metabolizer	0	yes
+NA12892	CEU	EUR	female	CYP3A4	called	*1/*22	Intermediate Metabolizer	0	yes
+NA12892	CEU	EUR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA12892	CEU	EUR	female	CYP4F2	called	*1/*5		0	no
+NA12892	CEU	EUR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA12892	CEU	EUR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA12892	CEU	EUR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA12892	CEU	EUR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA12892	CEU	EUR	female	NAT2	called	*4/*4	Rapid Metabolizer	0	yes
+NA12892	CEU	EUR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA12892	CEU	EUR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA12892	CEU	EUR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA12892	CEU	EUR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+NA18484	YRI	AFR	female	CYP2D6	not_called			0	no
+NA18484	YRI	AFR	female	HLA-A	not_called			0	no
+NA18484	YRI	AFR	female	HLA-B	not_called			0	no
+NA18484	YRI	AFR	female	MT-RNR1	not_called			0	no
+NA18484	YRI	AFR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+NA18484	YRI	AFR	female	CYP2B6	called_with_missing_positions	*1/*18	Intermediate Metabolizer	0	no
+NA18484	YRI	AFR	female	DPYD	called_with_missing_positions	Reference/c.85T>C (*9A)	Normal Metabolizer	0	no
+NA18484	YRI	AFR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA18484	YRI	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA18484	YRI	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18484	YRI	AFR	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+NA18484	YRI	AFR	female	CYP2C9	called	*1/*9	Normal Metabolizer	0	no
+NA18484	YRI	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA18484	YRI	AFR	female	CYP3A5	called	*1/*7	Intermediate Metabolizer	0	yes
+NA18484	YRI	AFR	female	CYP4F2	called	*1/*2		0	no
+NA18484	YRI	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA18484	YRI	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA18484	YRI	AFR	female	G6PD	called	A- 202A_376G/A- 202A_376G	Deficient	0	yes
+NA18484	YRI	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA18484	YRI	AFR	female	NAT2	called	*4/*14	Intermediate Metabolizer	0	yes
+NA18484	YRI	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA18484	YRI	AFR	female	SLCO1B1	called	*37/*41	Decreased Function	0	yes
+NA18484	YRI	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA18484	YRI	AFR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA18484	YRI	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA18485	YRI	AFR	male	CYP2D6	not_called			0	no
+NA18485	YRI	AFR	male	HLA-A	not_called			0	no
+NA18485	YRI	AFR	male	HLA-B	not_called			0	no
+NA18485	YRI	AFR	male	MT-RNR1	not_called			0	no
+NA18485	YRI	AFR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+NA18485	YRI	AFR	male	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+NA18485	YRI	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA18485	YRI	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18485	YRI	AFR	male	CYP2B6	called	*1/*18	Intermediate Metabolizer	0	yes
+NA18485	YRI	AFR	male	CYP2C19	called	*17/*35	Intermediate Metabolizer	0	yes
+NA18485	YRI	AFR	male	CYP2C9	called	*1/*11	Intermediate Metabolizer	0	yes
+NA18485	YRI	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA18485	YRI	AFR	male	CYP3A5	called	*3/*6	Poor Metabolizer	0	yes
+NA18485	YRI	AFR	male	CYP4F2	called	*1/*2		0	no
+NA18485	YRI	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA18485	YRI	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA18485	YRI	AFR	male	G6PD	called	B (reference)	Normal	0	no
+NA18485	YRI	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+NA18485	YRI	AFR	male	NAT2	called	*6/*14	Poor Metabolizer	0	yes
+NA18485	YRI	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA18485	YRI	AFR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18485	YRI	AFR	male	SLCO1B1	called	*1/*37	Normal Function	0	no
+NA18485	YRI	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA18485	YRI	AFR	male	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+NA18485	YRI	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA18486	YRI	AFR	male	CYP2D6	not_called			0	no
+NA18486	YRI	AFR	male	HLA-A	not_called			0	no
+NA18486	YRI	AFR	male	HLA-B	not_called			0	no
+NA18486	YRI	AFR	male	MT-RNR1	not_called			0	no
+NA18486	YRI	AFR	male	SLCO1B1	ambiguous	*1/*14 OR *1/*37	Normal Function / Normal Function	0	no
+NA18486	YRI	AFR	male	CYP2B6	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA18486	YRI	AFR	male	CYP2C9	called_with_missing_positions	*1/*9	Normal Metabolizer	0	no
+NA18486	YRI	AFR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+NA18486	YRI	AFR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA18486	YRI	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA18486	YRI	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18486	YRI	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA18486	YRI	AFR	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+NA18486	YRI	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA18486	YRI	AFR	male	CYP3A5	called	*3/*7	Poor Metabolizer	0	yes
+NA18486	YRI	AFR	male	CYP4F2	called	*1/*1		0	no
+NA18486	YRI	AFR	male	DPYD	called	c.85T>C (*9A)/c.85T>C (*9A)	Normal Metabolizer	0	no
+NA18486	YRI	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA18486	YRI	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA18486	YRI	AFR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA18486	YRI	AFR	male	NAT2	called	*4/*14	Intermediate Metabolizer	0	yes
+NA18486	YRI	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA18486	YRI	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA18486	YRI	AFR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA18486	YRI	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA18487	YRI	AFR	male	CYP2D6	not_called			0	no
+NA18487	YRI	AFR	male	HLA-A	not_called			0	no
+NA18487	YRI	AFR	male	HLA-B	not_called			0	no
+NA18487	YRI	AFR	male	MT-RNR1	not_called			0	no
+NA18487	YRI	AFR	male	NAT2	not_called	no call		0	no
+NA18487	YRI	AFR	male	DPYD	called_with_missing_positions	Reference/Reference	Normal Metabolizer	0	no
+NA18487	YRI	AFR	male	G6PD	called_with_missing_positions	A- 202A_376G	Deficient	0	no
+NA18487	YRI	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA18487	YRI	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18487	YRI	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA18487	YRI	AFR	male	CYP2B6	called	*1/*2	Normal Metabolizer	0	no
+NA18487	YRI	AFR	male	CYP2C19	called	*2/*17	Intermediate Metabolizer	0	yes
+NA18487	YRI	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA18487	YRI	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA18487	YRI	AFR	male	CYP3A5	called	*3/*6	Poor Metabolizer	0	yes
+NA18487	YRI	AFR	male	CYP4F2	called	*1/*2		0	no
+NA18487	YRI	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA18487	YRI	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA18487	YRI	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+NA18487	YRI	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA18487	YRI	AFR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18487	YRI	AFR	male	SLCO1B1	called	*1/*37	Normal Function	0	no
+NA18487	YRI	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA18487	YRI	AFR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA18487	YRI	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA18488	YRI	AFR	female	CYP2D6	not_called			0	no
+NA18488	YRI	AFR	female	HLA-A	not_called			0	no
+NA18488	YRI	AFR	female	HLA-B	not_called			0	no
+NA18488	YRI	AFR	female	MT-RNR1	not_called			0	no
+NA18488	YRI	AFR	female	CYP2B6	ambiguous	*6/*18 OR *9/*18	Poor Metabolizer / Poor Metabolizer	0	no
+NA18488	YRI	AFR	female	CYP2C19	called_with_missing_positions	*1/*2	Intermediate Metabolizer	0	no
+NA18488	YRI	AFR	female	DPYD	called_with_missing_positions	Reference/c.85T>C (*9A)	Normal Metabolizer	0	no
+NA18488	YRI	AFR	female	NUDT15	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA18488	YRI	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA18488	YRI	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18488	YRI	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA18488	YRI	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA18488	YRI	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA18488	YRI	AFR	female	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+NA18488	YRI	AFR	female	CYP4F2	called	*2/*4		0	no
+NA18488	YRI	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA18488	YRI	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA18488	YRI	AFR	female	G6PD	called	A- 202A_376G/B (reference)	Variable	0	yes
+NA18488	YRI	AFR	female	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+NA18488	YRI	AFR	female	NAT2	called	*6/*14	Poor Metabolizer	0	yes
+NA18488	YRI	AFR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18488	YRI	AFR	female	SLCO1B1	called	*27/*37	Indeterminate	0	no
+NA18488	YRI	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA18488	YRI	AFR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA18488	YRI	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA18489	YRI	AFR	female	CYP2D6	not_called			0	no
+NA18489	YRI	AFR	female	DPYD	not_called	c.85T>C (*9A) AND c.557A>G		0	no
+NA18489	YRI	AFR	female	HLA-A	not_called			0	no
+NA18489	YRI	AFR	female	HLA-B	not_called			0	no
+NA18489	YRI	AFR	female	MT-RNR1	not_called			0	no
+NA18489	YRI	AFR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA18489	YRI	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA18489	YRI	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA18489	YRI	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA18489	YRI	AFR	female	CYP2B6	called	*2/*18	Intermediate Metabolizer	0	yes
+NA18489	YRI	AFR	female	CYP2C19	called	*1/*35	Intermediate Metabolizer	0	yes
+NA18489	YRI	AFR	female	CYP2C9	called	*1/*11	Intermediate Metabolizer	0	yes
+NA18489	YRI	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA18489	YRI	AFR	female	CYP3A5	called	*3/*7	Poor Metabolizer	0	yes
+NA18489	YRI	AFR	female	CYP4F2	called	*1/*1		0	no
+NA18489	YRI	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA18489	YRI	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA18489	YRI	AFR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA18489	YRI	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA18489	YRI	AFR	female	NAT2	called	*4/*6	Intermediate Metabolizer	0	yes
+NA18489	YRI	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA18489	YRI	AFR	female	SLCO1B1	called	*37/*37	Normal Function	0	no
+NA18489	YRI	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA18489	YRI	AFR	female	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+NA18489	YRI	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA19648	MXL	AMR	female	CYP2D6	not_called			0	no
+NA19648	MXL	AMR	female	HLA-A	not_called			0	no
+NA19648	MXL	AMR	female	HLA-B	not_called			0	no
+NA19648	MXL	AMR	female	MT-RNR1	not_called			0	no
+NA19648	MXL	AMR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+NA19648	MXL	AMR	female	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA19648	MXL	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA19648	MXL	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19648	MXL	AMR	female	CYP2B6	called	*1/*1	Normal Metabolizer	0	no
+NA19648	MXL	AMR	female	CYP2C19	called	*17/*17	Ultrarapid Metabolizer	0	yes
+NA19648	MXL	AMR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA19648	MXL	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA19648	MXL	AMR	female	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+NA19648	MXL	AMR	female	CYP4F2	called	*4/*4		0	no
+NA19648	MXL	AMR	female	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+NA19648	MXL	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19648	MXL	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19648	MXL	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA19648	MXL	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA19648	MXL	AMR	female	NAT2	called	*5/*5	Poor Metabolizer	0	yes
+NA19648	MXL	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19648	MXL	AMR	female	SLCO1B1	called	*1/*14	Normal Function	0	no
+NA19648	MXL	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA19648	MXL	AMR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA19648	MXL	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+NA19649	MXL	AMR	male	CYP2D6	not_called			0	no
+NA19649	MXL	AMR	male	DPYD	not_called	c.1129-5923C>G, c.1236G>A (HapB3) AND c.1601G>A (*4) AND c.1627A>G (*5)		0	no
+NA19649	MXL	AMR	male	G6PD	not_called			0	no
+NA19649	MXL	AMR	male	HLA-A	not_called			0	no
+NA19649	MXL	AMR	male	HLA-B	not_called			0	no
+NA19649	MXL	AMR	male	MT-RNR1	not_called			0	no
+NA19649	MXL	AMR	male	NAT2	not_called	no call		0	no
+NA19649	MXL	AMR	male	SLCO1B1	ambiguous	*1/*4 OR *1/*14	Indeterminate / Normal Function	0	no
+NA19649	MXL	AMR	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+NA19649	MXL	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA19649	MXL	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 variant (T)	Decreased Function	0	yes
+NA19649	MXL	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19649	MXL	AMR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA19649	MXL	AMR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+NA19649	MXL	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA19649	MXL	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA19649	MXL	AMR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+NA19649	MXL	AMR	male	CYP4F2	called	*1/*1		0	no
+NA19649	MXL	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19649	MXL	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19649	MXL	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA19649	MXL	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19649	MXL	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA19649	MXL	AMR	male	UGT1A1	called	*80+*28/*80+*28	Poor Metabolizer	0	yes
+NA19649	MXL	AMR	male	VKORC1	called	rs9923231 variant (T)/rs9923231 variant (T)		0	no
+NA19650	MXL	AMR	male	CYP2D6	not_called			0	no
+NA19650	MXL	AMR	male	DPYD	not_called	c.1129-5923C>G, c.1236G>A (HapB3) AND c.1601G>A (*4)		0	no
+NA19650	MXL	AMR	male	HLA-A	not_called			0	no
+NA19650	MXL	AMR	male	HLA-B	not_called			0	no
+NA19650	MXL	AMR	male	MT-RNR1	not_called			0	no
+NA19650	MXL	AMR	male	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+NA19650	MXL	AMR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+NA19650	MXL	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA19650	MXL	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19650	MXL	AMR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA19650	MXL	AMR	male	CYP2C19	called	*1/*17	Rapid Metabolizer	0	yes
+NA19650	MXL	AMR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA19650	MXL	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA19650	MXL	AMR	male	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+NA19650	MXL	AMR	male	CYP4F2	called	*1/*4		0	no
+NA19650	MXL	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19650	MXL	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19650	MXL	AMR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+NA19650	MXL	AMR	male	NAT2	called	*5/*5	Poor Metabolizer	0	yes
+NA19650	MXL	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19650	MXL	AMR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19650	MXL	AMR	male	SLCO1B1	called	*14/*14	Increased Function	0	yes
+NA19650	MXL	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA19650	MXL	AMR	male	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA19650	MXL	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 variant (T)		0	no
+NA19651	MXL	AMR	female	CYP2D6	not_called			0	no
+NA19651	MXL	AMR	female	DPYD	not_called	c.1896T>C AND c.2194G>A (*6)		0	no
+NA19651	MXL	AMR	female	HLA-A	not_called			0	no
+NA19651	MXL	AMR	female	HLA-B	not_called			0	no
+NA19651	MXL	AMR	female	MT-RNR1	not_called			0	no
+NA19651	MXL	AMR	female	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+NA19651	MXL	AMR	female	RYR1	called_with_missing_positions	Reference/c.11266C>G	Uncertain Susceptibility	0	no
+NA19651	MXL	AMR	female	SLCO1B1	called_with_missing_positions	*1/*1	Normal Function	0	no
+NA19651	MXL	AMR	female	UGT1A1	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA19651	MXL	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA19651	MXL	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19651	MXL	AMR	female	CYP2B6	called	*1/*1	Normal Metabolizer	0	no
+NA19651	MXL	AMR	female	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+NA19651	MXL	AMR	female	CYP2C9	called	*1/*2	Intermediate Metabolizer	0	yes
+NA19651	MXL	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA19651	MXL	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA19651	MXL	AMR	female	CYP4F2	called	*1/*1		0	no
+NA19651	MXL	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19651	MXL	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19651	MXL	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA19651	MXL	AMR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA19651	MXL	AMR	female	NAT2	called	*4/*5	Intermediate Metabolizer	0	yes
+NA19651	MXL	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19651	MXL	AMR	female	TPMT	called	*1/*3A	Intermediate Metabolizer	0	yes
+NA19651	MXL	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA19652	MXL	AMR	male	CYP2D6	not_called			0	no
+NA19652	MXL	AMR	male	HLA-A	not_called			0	no
+NA19652	MXL	AMR	male	HLA-B	not_called			0	no
+NA19652	MXL	AMR	male	MT-RNR1	not_called			0	no
+NA19652	MXL	AMR	male	NAT2	not_called	no call		0	no
+NA19652	MXL	AMR	male	CYP2B6	ambiguous	*6/*6 OR *6/*9 OR *9/*9	Poor Metabolizer / Poor Metabolizer / Poor Metabolizer	0	no
+NA19652	MXL	AMR	male	SLCO1B1	ambiguous	*1/*15 OR *1/*45	Decreased Function / Decreased Function	0	no
+NA19652	MXL	AMR	male	CYP2C9	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA19652	MXL	AMR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+NA19652	MXL	AMR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA19652	MXL	AMR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA19652	MXL	AMR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19652	MXL	AMR	male	CFTR	called	G576A/R668C	ivacaftor responsive in CF patients	0	yes
+NA19652	MXL	AMR	male	CYP2C19	called	*2/*17	Intermediate Metabolizer	0	yes
+NA19652	MXL	AMR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA19652	MXL	AMR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+NA19652	MXL	AMR	male	CYP4F2	called	*1/*5		0	no
+NA19652	MXL	AMR	male	DPYD	called	Reference/Reference	Normal Metabolizer	0	no
+NA19652	MXL	AMR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19652	MXL	AMR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19652	MXL	AMR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA19652	MXL	AMR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19652	MXL	AMR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA19652	MXL	AMR	male	UGT1A1	called	*1/*6	Intermediate Metabolizer	0	yes
+NA19652	MXL	AMR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA19653	MXL	AMR	female	CYP2D6	not_called			0	no
+NA19653	MXL	AMR	female	HLA-A	not_called			0	no
+NA19653	MXL	AMR	female	HLA-B	not_called			0	no
+NA19653	MXL	AMR	female	MT-RNR1	not_called			0	no
+NA19653	MXL	AMR	female	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+NA19653	MXL	AMR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA19653	MXL	AMR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19653	MXL	AMR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA19653	MXL	AMR	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+NA19653	MXL	AMR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA19653	MXL	AMR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA19653	MXL	AMR	female	CYP3A5	called	*3/*3	Poor Metabolizer	0	yes
+NA19653	MXL	AMR	female	CYP4F2	called	*1/*5		0	no
+NA19653	MXL	AMR	female	DPYD	called	Reference/c.1896T>C	Normal Metabolizer	0	no
+NA19653	MXL	AMR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19653	MXL	AMR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19653	MXL	AMR	female	G6PD	called	B (reference)/B (reference)	Normal	0	no
+NA19653	MXL	AMR	female	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+NA19653	MXL	AMR	female	NAT2	called	*5/*6	Poor Metabolizer	0	yes
+NA19653	MXL	AMR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19653	MXL	AMR	female	RYR1	called	Reference/c.11266C>G	Uncertain Susceptibility	0	yes
+NA19653	MXL	AMR	female	SLCO1B1	called	*1/*37	Normal Function	0	no
+NA19653	MXL	AMR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA19653	MXL	AMR	female	UGT1A1	called	*1/*6	Intermediate Metabolizer	0	yes
+NA19653	MXL	AMR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA19700	ASW	AFR	male	CYP2D6	not_called			0	no
+NA19700	ASW	AFR	male	HLA-A	not_called			0	no
+NA19700	ASW	AFR	male	HLA-B	not_called			0	no
+NA19700	ASW	AFR	male	MT-RNR1	not_called			0	no
+NA19700	ASW	AFR	male	CFTR	called_with_missing_positions	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	no
+NA19700	ASW	AFR	male	CYP2B6	called_with_missing_positions	*1/*36	Intermediate Metabolizer	0	no
+NA19700	ASW	AFR	male	CYP3A4	called_with_missing_positions	*1/*1	Normal Metabolizer	0	no
+NA19700	ASW	AFR	male	DPYD	called_with_missing_positions	c.85T>C (*9A)/[c.85T>C (*9A) + c.496A>G]	Indeterminate	0	no
+NA19700	ASW	AFR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+NA19700	ASW	AFR	male	RYR1	called_with_missing_positions	Reference/Reference	Uncertain Susceptibility	0	no
+NA19700	ASW	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA19700	ASW	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19700	ASW	AFR	male	CYP2C19	called	*1/*1	Normal Metabolizer	0	no
+NA19700	ASW	AFR	male	CYP2C9	called	*1/*9	Normal Metabolizer	0	no
+NA19700	ASW	AFR	male	CYP3A5	called	*1/*3	Intermediate Metabolizer	0	yes
+NA19700	ASW	AFR	male	CYP4F2	called	*1/*2		0	no
+NA19700	ASW	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19700	ASW	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19700	ASW	AFR	male	IFNL3	called	rs12979860 variant (T)/rs12979860 variant (T)		0	no
+NA19700	ASW	AFR	male	NAT2	called	*6/*14	Poor Metabolizer	0	yes
+NA19700	ASW	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19700	ASW	AFR	male	SLCO1B1	called	*37/*41	Decreased Function	0	yes
+NA19700	ASW	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA19700	ASW	AFR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+NA19700	ASW	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA19701	ASW	AFR	female	CYP2D6	not_called			0	no
+NA19701	ASW	AFR	female	HLA-A	not_called			0	no
+NA19701	ASW	AFR	female	HLA-B	not_called			0	no
+NA19701	ASW	AFR	female	MT-RNR1	not_called			0	no
+NA19701	ASW	AFR	female	CYP2B6	called_with_missing_positions	*1/*6	Intermediate Metabolizer	0	no
+NA19701	ASW	AFR	female	DPYD	called_with_missing_positions	c.85T>C (*9A)/c.85T>C (*9A)	Normal Metabolizer	0	no
+NA19701	ASW	AFR	female	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA19701	ASW	AFR	female	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19701	ASW	AFR	female	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA19701	ASW	AFR	female	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+NA19701	ASW	AFR	female	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA19701	ASW	AFR	female	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA19701	ASW	AFR	female	CYP3A5	called	*1/*7	Intermediate Metabolizer	0	yes
+NA19701	ASW	AFR	female	CYP4F2	called	*1/*5		0	no
+NA19701	ASW	AFR	female	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19701	ASW	AFR	female	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19701	ASW	AFR	female	G6PD	called	A- 202A_376G/B (reference)	Variable	0	yes
+NA19701	ASW	AFR	female	IFNL3	called	rs12979860 reference (C)/rs12979860 reference (C)		0	no
+NA19701	ASW	AFR	female	NAT2	called	*4/*4	Rapid Metabolizer	0	yes
+NA19701	ASW	AFR	female	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19701	ASW	AFR	female	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19701	ASW	AFR	female	SLCO1B1	called	*1/*43	Indeterminate	0	no
+NA19701	ASW	AFR	female	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA19701	ASW	AFR	female	UGT1A1	called	*1/*80+*28	Intermediate Metabolizer	0	yes
+NA19701	ASW	AFR	female	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
+NA19702	ASW	AFR	male	CYP2D6	not_called			0	no
+NA19702	ASW	AFR	male	HLA-A	not_called			0	no
+NA19702	ASW	AFR	male	HLA-B	not_called			0	no
+NA19702	ASW	AFR	male	MT-RNR1	not_called			0	no
+NA19702	ASW	AFR	male	CYP2B6	called_with_missing_positions	*6/*6	Poor Metabolizer	0	no
+NA19702	ASW	AFR	male	G6PD	called_with_missing_positions	B (reference)	Normal	0	no
+NA19702	ASW	AFR	male	SLCO1B1	called_with_missing_positions	*1/*41	Decreased Function	0	no
+NA19702	ASW	AFR	male	ABCG2	called	rs2231142 reference (G)/rs2231142 reference (G)	Normal Function	0	no
+NA19702	ASW	AFR	male	CACNA1S	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19702	ASW	AFR	male	CFTR	called	ivacaftor non-responsive CFTR sequence/ivacaftor non-responsive CFTR sequence	ivacaftor non-responsive in CF patients	0	yes
+NA19702	ASW	AFR	male	CYP2C19	called	*1/*2	Intermediate Metabolizer	0	yes
+NA19702	ASW	AFR	male	CYP2C9	called	*1/*1	Normal Metabolizer	0	no
+NA19702	ASW	AFR	male	CYP3A4	called	*1/*1	Normal Metabolizer	0	no
+NA19702	ASW	AFR	male	CYP3A5	called	*1/*1	Normal Metabolizer	0	no
+NA19702	ASW	AFR	male	CYP4F2	called	*1/*5		0	no
+NA19702	ASW	AFR	male	DPYD	called	c.85T>C (*9A)/c.85T>C (*9A)	Normal Metabolizer	0	no
+NA19702	ASW	AFR	male	F2	called	rs1799963 reference (G)/rs1799963 reference (G)		0	no
+NA19702	ASW	AFR	male	F5	called	rs6025 reference (C)/rs6025 reference (C)		0	no
+NA19702	ASW	AFR	male	IFNL3	called	rs12979860 reference (C)/rs12979860 variant (T)		0	no
+NA19702	ASW	AFR	male	NAT2	called	*4/*14	Intermediate Metabolizer	0	yes
+NA19702	ASW	AFR	male	NUDT15	called	*1/*1	Normal Metabolizer	0	no
+NA19702	ASW	AFR	male	RYR1	called	Reference/Reference	Uncertain Susceptibility	0	yes
+NA19702	ASW	AFR	male	TPMT	called	*1/*1	Normal Metabolizer	0	no
+NA19702	ASW	AFR	male	UGT1A1	called	*1/*1	Normal Metabolizer	0	no
+NA19702	ASW	AFR	male	VKORC1	called	rs9923231 reference (C)/rs9923231 reference (C)		0	no
